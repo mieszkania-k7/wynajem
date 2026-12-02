@@ -207,7 +207,7 @@
    "source_id": "ID4DSKQ",
    "url": "https://www.otodom.pl/pl/oferta/sloneczne-2-pokoje-60-m-balkon-10-m-osiedle-z-ochrona-ID4DSKQ",
    "title": "Słoneczne 2 pokoje | 60 m² | balkon 10 m² | osiedle z ochroną",
-   "price": 3000.0,
+   "price": 2700.0,
    "rent": 1300.0,
    "rent_evidence": "pole „czynsz” w Otodom",
    "area": 60.0,
@@ -221,14 +221,15 @@
    "date_created": "2026-11-07T00:20:21+00:00",
    "agency": "APT Sp. z o.o.",
    "private_owner": false,
-   "photo": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImNxdGhyMGh6cG5yeDEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.RYrAAQx9sqHucRIc9Q9yjf2UypA9xLVyfOqCXughlDE/image;s=655x491;q=80",
+   "photo": null,
+   "photos": [],
    "pets": null,
    "pets_evidence": null,
    "commission": true,
    "commission_evidence": "ogłoszenie biura: APT Sp. z o.o.",
    "detail_ok": true,
    "label": "Otodom",
-   "total": 4300.0,
+   "total": 4000.0,
    "area_label": "Praga-Południe · Gocław",
    "zone": "praga_poludnie",
    "star": false,
@@ -241,22 +242,11 @@
    "status": "ok",
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
-   "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
-   "active": true,
    "group": "otodom-ID4DSKQ",
-   "photos": [
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImNxdGhyMGh6cG5yeDEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.RYrAAQx9sqHucRIc9Q9yjf2UypA9xLVyfOqCXughlDE/image;s=655x491;q=80",
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjIycnB0eHRyeGs0NTEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.ODU8L3q6IJqjhxOMGHa1-wObk5g9-B9lYA8Z7_6SSaA/image;s=655x491;q=80",
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InRlYjVlcWpxenRycjItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.OnfsQ4HAE-xQNA8pzk8fHMwtjIWqYsqgmOXRYzDlCr4/image;s=655x491;q=80",
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im5rc3V2M2tzZHc1dDMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.8k0uP6y_I11M_rhCKC1By8RroFCdroZX3wNyeuE-CbU/image;s=655x491;q=80",
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ink5Mzc1Z2RjNGhtMTMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.NNbVNNiIGXL_ONjvbBOSKSmPjhUhixb5cNxTRIQ_PJw/image;s=655x491;q=80",
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imd6ZnJtdDI5aDhrbzEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.gY1eSqzXZM2FyqAboKv3WTEeYoFo7PlqV9pbJpbmzw8/image;s=655x491;q=80",
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InZ5dHo0Ym5vZmZxdjItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.YPWgVlFQYxFXsYKZB02glb0DjBzTkEucZztJnrUiwz4/image;s=655x491;q=80",
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjM5cjgwam1ib3BqbjMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.yFNZKZNiESknDZ0um_g0nd31r1YRY0CfPnP5qNECJVc/image;s=655x491;q=80",
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InlwYjBkZDA3eDdhbjEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.uWDVHK3MURmRrWTJiG4I9dTDhpcHG2mqle5GFu5_iHo/image;s=655x491;q=80",
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImUxZDJsazE3ODA5NjEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.DJur-_DNi7rVD76Zf0KROohVZ6EM4CT8J3uTkgJ54zg/image;s=655x491;q=80"
-   ]
+   "price_before": 3000.0,
+   "last_seen": "2026-12-02T15:05:05+01:00",
+   "missing": 0,
+   "active": true
   },
   "otodom-ID4DSdR": {
    "source": "otodom",
@@ -1134,7 +1124,7 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID4DO4a": {
@@ -1643,8 +1633,9 @@
    "group": "otodom-ID4DMhs",
    "price_before": 2700.0,
    "last_seen": "2026-11-10T08:05:49+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "otodom-ID4DM7K": {
    "source": "otodom",
@@ -2857,8 +2848,8 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true,
+   "missing": 2,
+   "active": false,
    "group": "otodom-ID4DEu7",
    "photos": [
     "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InAxN2tmN2hnN3E5czEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.E9wWHedW5Zf3Qou9GIbzy7xZgSqyOPezTcgWu9uQnGo/image;s=655x491;q=80",
@@ -2871,7 +2862,8 @@
     "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImxuN2M2c3NvcmEyMDItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.wkWH5OGwpKYfuwP5GZgvxdl1w-ENUP9-JiyuLCuBSvk/image;s=655x491;q=80",
     "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InpmNG1tdGZ5Z3B3ajMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.hQeNd_jkkIzcqb51iZfO5kYzpfGcd-O3GZs2kQYfkeg/image;s=655x491;q=80",
     "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjNzZnZ4NW5jMGkxeDItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.e_tx3YhfNjQ1Gwkw24uyrHmTSx5RAn4w1Nr3L9tndeM/image;s=655x491;q=80"
-   ]
+   ],
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "otodom-ID4DE5O": {
    "source": "otodom",
@@ -3074,7 +3066,7 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID4DDHb",
    "photos": [
@@ -4212,7 +4204,7 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID4DuIv",
    "photos": [
@@ -5309,7 +5301,7 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID4DgyT": {
@@ -5386,7 +5378,7 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID4Dfjk",
    "photos": [
@@ -6866,7 +6858,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID4BJr8": {
@@ -7369,8 +7361,8 @@
    "status": "odrzucona",
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-08T13:10:49+01:00",
-   "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
+   "last_seen": "2026-12-02T15:05:05+01:00",
+   "missing": 0,
    "active": true
   },
   "otodom-ID4n1J4": {
@@ -8457,8 +8449,9 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "otodom-ID4DxXF": {
    "source": "otodom",
@@ -9988,7 +9981,7 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-11T20:36:45+01:00",
    "last_seen": "2026-11-11T20:36:45+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID4DOAj": {
@@ -12095,7 +12088,7 @@
    "group": "otodom-ID4klnC",
    "price_before": 4500.0,
    "last_seen": "2026-11-25T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID4cPMq": {
@@ -13183,8 +13176,8 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true,
+   "missing": 2,
+   "active": false,
    "group": "otodom-ID4DPWF",
    "photos": [
     "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im85dnEzNHNyZWUwODMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.ndIwMMDNkIuZ1ApkkCLNl1naVKgbnLP824yzLYPZEWk/image;s=655x491;q=80",
@@ -13197,7 +13190,8 @@
     "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjdmM3h2M2pjYnIxbTEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.QQZqrHG8lZ6wOgKALgHBaSpXechBaXtUXAHOyb7bzqo/image;s=655x491;q=80",
     "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im54Y2sxOHNkaXJjaDItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.ySEzH1jC9aiVYgczmHSuuiBsg_Ki4Jw_2G34AIOiy7s/image;s=655x491;q=80",
     "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImJoMjViY3VjbXpheTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.KKozM2EbIP96YO5VkPq2YLmL02hgXJSHsO70VBFrhyc/image;s=655x491;q=80"
-   ]
+   ],
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "otodom-ID4DPQd": {
    "source": "otodom",
@@ -13625,7 +13619,7 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID4DQ9X",
    "photos": [
@@ -13772,7 +13766,7 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID4DMxk": {
@@ -13815,7 +13809,7 @@
    "reason": "Ursynów: metro 610 m (limit 500 m)",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID4DMlA": {
@@ -14511,7 +14505,7 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID4DHrD": {
@@ -15245,8 +15239,8 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true,
+   "missing": 2,
+   "active": false,
    "group": "otodom-ID4DDTJ",
    "photos": [
     "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InVlbGptZnZ4NnczZC1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.Y0rgC3nFJO8OOJ9zf_Xri7J8m8f0jIKJ1M28a3NRgsg/image;s=655x491;q=80",
@@ -15259,7 +15253,8 @@
     "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImF6NXE0MG5tMXk1eTEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.SsllJmWLulN69v_3PE-uDU2kUPK_qZSRAdBrAaZh_Bw/image;s=655x491;q=80",
     "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImMzdDlpNXFnZWdoczEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.nCxgT5m5St4FGCvxEHnCgvjLeFHIfMsH234tDN2aUpM/image;s=655x491;q=80",
     "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imx6a2VtMTAwMm04ajItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.YByVu-y8-zk7KOd8DEWYNDt8HPJDhhxbmEv_RskaXl8/image;s=655x491;q=80"
-   ]
+   ],
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "otodom-ID4DDNd": {
    "source": "otodom",
@@ -16286,7 +16281,7 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID4Dw5x",
    "photos": [
@@ -16711,8 +16706,9 @@
    "reason": "Ursynów: metro 2346 m (limit 500 m)",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "otodom-ID4Dq7Q": {
    "source": "otodom",
@@ -18249,7 +18245,7 @@
    "group": "otodom-ID4CzPM",
    "price_before": 3800.0,
    "last_seen": "2026-11-09T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID4CxJm": {
@@ -19045,8 +19041,9 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "otodom-ID4lJir": {
    "source": "otodom",
@@ -19542,8 +19539,8 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true,
+   "missing": 2,
+   "active": false,
    "group": "otodom-ID4DMoj",
    "photos": [
     "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjF2eWw5MHYxNTNqczItQVBMIn0.zxyLxHfhOcJuboKizEKQP1h5-PnOppeKuma7OUlQNas/image;s=655x491;q=80",
@@ -19554,7 +19551,8 @@
     "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im43YWtvd3g5ZzZsMDMtQVBMIn0.4cNABGxUGfjMmRvM2bfsPy3NU0H1XSNLiWM0id6QnIQ/image;s=655x491;q=80",
     "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImIyNGRzdGpzMXI3NjMtQVBMIn0.Jz3859caA60c6tlCeCarp2SOhZa-zylWxBP-yZKYUTE/image;s=655x491;q=80",
     "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImxkY2owNXNucW1xdjItQVBMIn0.4k2B1dtr6B-CQ8YXC0ERt7v9AoHXeQBDA1f9y0OihGc/image;s=655x491;q=80"
-   ]
+   ],
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "otodom-ID4DJHv": {
    "source": "otodom",
@@ -21089,7 +21087,7 @@
    "reason": "koszt 5650 zł",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048326443": {
@@ -21233,7 +21231,7 @@
    "group": "morizon-mzn2048318293",
    "price_before": 2700.0,
    "last_seen": "2026-11-18T15:05:06+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048318239": {
@@ -21276,8 +21274,8 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true,
+   "missing": 2,
+   "active": false,
    "group": "morizon-mzn2048318239",
    "photos": [
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/fe/d7/49516307_1640057277_mieszkanie-warszawa-goclaw-ul-bora-komorowskiego.jpg",
@@ -21290,7 +21288,8 @@
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/fe/d7/49516307_1640057421_mieszkanie-warszawa-goclaw-ul-bora-komorowskiego.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/fe/d7/49516307_1640057587_mieszkanie-warszawa-goclaw-ul-bora-komorowskiego.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/fe/d7/49516307_1640057677_mieszkanie-warszawa-goclaw-ul-bora-komorowskiego.jpg"
-   ]
+   ],
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048315213": {
    "source": "morizon",
@@ -21332,7 +21331,7 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID4DPwY",
    "photos": [
@@ -21402,7 +21401,7 @@
    "group": null,
    "price_before": 4500.0,
    "last_seen": "2026-11-24T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048310661": {
@@ -21445,7 +21444,7 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-16T15:05:06+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "morizon-mzn2048310661",
    "photos": [
@@ -21515,7 +21514,7 @@
    "group": "otodom-ID4DMhs",
    "price_before": 2500.0,
    "last_seen": "2026-12-01T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048302359": {
@@ -21558,8 +21557,8 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true,
+   "missing": 2,
+   "active": false,
    "group": "morizon-mzn2048302359",
    "photos": [
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/83/dc/49479453_1637711837_mieszkanie-warszawa-goclaw-ul-jugoslawianska.jpg",
@@ -21572,7 +21571,8 @@
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/83/dc/49479453_1637711977_mieszkanie-warszawa-goclaw-ul-jugoslawianska.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/83/dc/49479453_1637711979_mieszkanie-warszawa-goclaw-ul-jugoslawianska.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/83/dc/49479453_1637712005_mieszkanie-warszawa-goclaw-ul-jugoslawianska.jpg"
-   ]
+   ],
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048279626": {
    "source": "morizon",
@@ -21766,7 +21766,7 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID4DGWC",
    "photos": [
@@ -21836,7 +21836,7 @@
    "group": "otodom-ID4DF6n",
    "price_before": 3700.0,
    "last_seen": "2026-11-27T15:17:47+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048255668": {
@@ -21879,8 +21879,8 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true,
+   "missing": 2,
+   "active": false,
    "group": "otodom-ID4DEXY",
    "photos": [
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/39/3f/49385263_1631609265_mieszkanie-warszawa-saska-kepa-ul-zwyciezcow.jpg",
@@ -21893,7 +21893,8 @@
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/39/3f/49385263_1631609427_mieszkanie-warszawa-saska-kepa-ul-zwyciezcow.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/39/3f/49385263_1631609437_mieszkanie-warszawa-saska-kepa-ul-zwyciezcow.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/39/3f/49385263_1631609451_mieszkanie-warszawa-saska-kepa-ul-zwyciezcow.jpg"
-   ]
+   ],
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048253232": {
    "source": "morizon",
@@ -22007,7 +22008,7 @@
    "group": null,
    "price_before": 4500.0,
    "last_seen": "2026-11-24T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048252860": {
@@ -22050,8 +22051,8 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true,
+   "missing": 2,
+   "active": false,
    "group": "otodom-ID4DEu7",
    "photos": [
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/d0/cc/49378095_1645438783_mieszkanie-warszawa-praga-poludnie-ul-zupnicza.jpg",
@@ -22064,7 +22065,8 @@
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/d0/cc/49378095_1645438949_mieszkanie-warszawa-praga-poludnie-ul-zupnicza.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/d0/cc/49378095_1645438955_mieszkanie-warszawa-praga-poludnie-ul-zupnicza.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/d0/cc/49378095_1645438957_mieszkanie-warszawa-praga-poludnie-ul-zupnicza.jpg"
-   ]
+   ],
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048252610": {
    "source": "morizon",
@@ -22221,7 +22223,7 @@
    "reason": "koszt 6250 zł",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048238307": {
@@ -22550,7 +22552,7 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID4DxGT",
    "photos": [
@@ -22751,7 +22753,7 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "morizon-mzn2048202464",
    "photos": [
@@ -22807,7 +22809,7 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID4DwNq",
    "photos": [
@@ -22863,7 +22865,7 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID4DuIv",
    "photos": [
@@ -22919,7 +22921,7 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "morizon-mzn2048197975",
    "photos": [
@@ -23134,7 +23136,7 @@
    "reason": "koszt 5694 zł",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048149171": {
@@ -23177,7 +23179,7 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID4DmQO",
    "photos": [
@@ -23234,8 +23236,8 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true,
+   "missing": 2,
+   "active": false,
    "group": "morizon-mzn2048144028",
    "photos": [
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/0c/12/49161717_1638100647_mieszkanie-warszawa-kamionek-ul-lubelska.jpg",
@@ -23248,7 +23250,8 @@
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/0c/12/49161717_1638100671_mieszkanie-warszawa-kamionek-ul-lubelska.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/0c/12/49161717_1638100677_mieszkanie-warszawa-kamionek-ul-lubelska.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/0c/12/49161717_1638100685_mieszkanie-warszawa-kamionek-ul-lubelska.jpg"
-   ]
+   ],
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048143798": {
    "source": "morizon",
@@ -23290,7 +23293,7 @@
    "reason": "koszt 6500 zł",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048143173": {
@@ -23449,7 +23452,7 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID4DkQZ",
    "photos": [
@@ -23505,7 +23508,7 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "morizon-mzn2048119273",
    "photos": [
@@ -23619,7 +23622,7 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "morizon-mzn2048078415",
    "photos": [
@@ -23674,8 +23677,8 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true,
+   "missing": 2,
+   "active": false,
    "group": "otodom-ID4DaTK",
    "photos": [
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/9b/7d/49030495_1590181923_mieszkanie-warszawa-praga-poludnie-ul-kobielska.jpg",
@@ -23686,7 +23689,8 @@
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/9b/7d/49030495_1590182153_mieszkanie-warszawa-praga-poludnie-ul-kobielska.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/9b/7d/49030495_1590182161_mieszkanie-warszawa-praga-poludnie-ul-kobielska.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/9b/7d/49030495_1590182183_mieszkanie-warszawa-praga-poludnie-ul-kobielska.jpg"
-   ]
+   ],
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048061006": {
    "source": "morizon",
@@ -23728,7 +23732,7 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "morizon-mzn2048061006",
    "photos": [
@@ -23784,7 +23788,7 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID4D6Em",
    "photos": [
@@ -23840,7 +23844,7 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "morizon-mzn2047047123",
    "photos": [
@@ -23896,7 +23900,7 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "morizon-mzn2047039210",
    "photos": [
@@ -23976,7 +23980,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2047006098": {
@@ -24009,7 +24013,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2047996431": {
@@ -24042,7 +24046,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2047989616": {
@@ -24109,7 +24113,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2047943529": {
@@ -24142,7 +24146,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2047933205": {
@@ -24175,7 +24179,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2047917016": {
@@ -24297,7 +24301,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2047856741": {
@@ -24330,8 +24334,9 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2047849901": {
    "source": "morizon",
@@ -24363,7 +24368,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2047801997": {
@@ -24430,8 +24435,9 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2047606613": {
    "source": "morizon",
@@ -24463,7 +24469,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2047590924": {
@@ -24496,8 +24502,9 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2047457309": {
    "source": "morizon",
@@ -24529,7 +24536,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2047448806": {
@@ -24630,7 +24637,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2046286600": {
@@ -24663,7 +24670,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2044177148": {
@@ -24721,7 +24728,7 @@
    "group": "morizon-mzn2044177148",
    "price_before": 2750.0,
    "last_seen": "2026-11-24T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048338017": {
@@ -25294,8 +25301,9 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048328933": {
    "source": "morizon",
@@ -25395,7 +25403,7 @@
    "group": null,
    "price_before": 4900.0,
    "last_seen": "2026-11-11T20:36:45+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048326611": {
@@ -25438,7 +25446,7 @@
    "reason": "Targówek (nie Mieszkaniowy): stacja Zacisze-Wilno 2723 m",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048301657": {
@@ -25481,8 +25489,8 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true,
+   "missing": 2,
+   "active": false,
    "group": "morizon-mzn2048301657",
    "photos": [
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/ba/c3/49477375_1637557417.jpg",
@@ -25494,7 +25502,8 @@
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/ba/c3/49477375_1637575223_mieszkanie-3-pokojowe-60-m2-warszawa-osiedle-wilno.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/ba/c3/49477375_1637575915_mieszkanie-3-pokojowe-60-m2-warszawa-osiedle-wilno.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/ba/c3/49477375_1637577073_mieszkanie-3-pokojowe-60-m2-warszawa-osiedle-wilno.jpg"
-   ]
+   ],
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048297891": {
    "source": "morizon",
@@ -25786,7 +25795,7 @@
    "reason": "Targówek (nie Mieszkaniowy): stacja Zacisze-Wilno 717 m",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "morizon-mzn2048202506"
   },
@@ -25945,7 +25954,7 @@
    "reason": "Targówek (nie Mieszkaniowy): stacja Zacisze-Wilno 4279 m",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048102445": {
@@ -25988,7 +25997,7 @@
    "reason": "Targówek (nie Mieszkaniowy): stacja Zacisze-Wilno 2170 m",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048096319": {
@@ -26032,7 +26041,7 @@
    "reason": "Targówek (nie Mieszkaniowy): stacja Zacisze-Wilno 4526 m",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048077964": {
@@ -26180,7 +26189,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2047979300": {
@@ -26247,7 +26256,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2047695000": {
@@ -26280,7 +26289,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2047695001": {
@@ -26313,7 +26322,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2047522241": {
@@ -26346,7 +26355,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2046517711": {
@@ -26379,7 +26388,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2043798911": {
@@ -26437,7 +26446,7 @@
    "group": null,
    "price_before": 3800.0,
    "last_seen": "2026-11-13T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048357356": {
@@ -27385,8 +27394,9 @@
    "reason": "poza lokalizacjami: Osiedle Sadyba, Mokotów, Czerniaków",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048318795": {
    "source": "morizon",
@@ -27558,8 +27568,9 @@
    "reason": "poza lokalizacjami: Mokotów, Osiedle Wierzbno, Wierzbno",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048309685": {
    "source": "morizon",
@@ -28151,7 +28162,7 @@
    "reason": "koszt 5645 zł",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048270024": {
@@ -28281,8 +28292,9 @@
    "reason": "koszt 6300 zł",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048271511": {
    "source": "morizon",
@@ -28698,8 +28710,9 @@
    "reason": "poza lokalizacjami: Ksawerów, Mokotów, Warszawa",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048253158": {
    "source": "morizon",
@@ -28971,8 +28984,9 @@
    "group": null,
    "price_before": 2900.0,
    "last_seen": "2026-11-18T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048239397": {
    "source": "morizon",
@@ -29014,8 +29028,9 @@
    "reason": "poza lokalizacjami: Mokotów, Sielce, Warszawa",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048239388": {
    "source": "morizon",
@@ -29276,8 +29291,9 @@
    "reason": "poza lokalizacjami: Służew, Mokotów, Warszawa",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048213223": {
    "source": "morizon",
@@ -30575,8 +30591,9 @@
    "reason": "poza lokalizacjami: Stegny, Mokotów, Warszawa",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048137104": {
    "source": "morizon",
@@ -31009,8 +31026,9 @@
    "reason": "poza lokalizacjami: Mokotów, Stary Mokotów, Warszawa",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048096067": {
    "source": "morizon",
@@ -31053,7 +31071,7 @@
    "reason": "poza lokalizacjami: Mokotów, Warszawa, Warszawa",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048086390": {
@@ -32266,7 +32284,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2047919859": {
@@ -32597,7 +32615,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2047864703": {
@@ -32963,7 +32981,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2047790959": {
@@ -33547,7 +33565,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2047102884": {
@@ -33620,32 +33638,56 @@
    "source": "morizon",
    "source_id": "mzn2046038909",
    "url": "https://www.morizon.pl/oferta/wynajem-mieszkanie-warszawa-mokotow-bukowinska-70m2-mzn2046038909",
-   "title": "Mieszkanie do wynajęcia, 70 m², 3 pokoje Warszawa Mokotów",
-   "price": 4650.0,
-   "rent": null,
-   "rent_evidence": null,
+   "title": "bez mebli, balkon, metro",
+   "price": 4000.0,
+   "rent": 1500.0,
+   "rent_evidence": "…ernetu. Cena: czynsz 4000 PLN+ opłaty administracyjne 1500PLN ( zawiera zaliczki na wodę i ogrzewanie…",
    "area": 70.0,
    "rooms": 3,
    "floor": "9/14",
    "street": "Bukowińska",
    "district_hint": "Warszawa, Mokotów",
-   "lat": null,
-   "lng": null,
-   "approx_m": null,
+   "lat": 52.181306436597815,
+   "lng": 21.026152680430567,
+   "approx_m": 1500,
    "date_created": "2026-03-05",
    "agency": "OPTYMIST NIERUCHOMOŚCI Sp. z o.o.",
    "private_owner": false,
    "photo": "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/f4/00/46234465_1627823017_mieszkanie-warszawa-mokotow-ul-bukowinska.jpg",
+   "photos": [
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/f4/00/46234465_1627823017_mieszkanie-warszawa-mokotow-ul-bukowinska.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/f4/00/46234465_1627823031_mieszkanie-warszawa-mokotow-ul-bukowinska.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/f4/00/46234465_1627823033_mieszkanie-warszawa-mokotow-ul-bukowinska.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/f4/00/46234465_1627823037_mieszkanie-warszawa-mokotow-ul-bukowinska.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/f4/00/46234465_1627823041_mieszkanie-warszawa-mokotow-ul-bukowinska.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/f4/00/46234465_1627823045_mieszkanie-warszawa-mokotow-ul-bukowinska.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/f4/00/46234465_1627823047_mieszkanie-warszawa-mokotow-ul-bukowinska.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/f4/00/46234465_1627823051_mieszkanie-warszawa-mokotow-ul-bukowinska.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/f4/00/46234465_1627823055_mieszkanie-warszawa-mokotow-ul-bukowinska.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/f4/00/46234465_1627823061_mieszkanie-warszawa-mokotow-ul-bukowinska.jpg"
+   ],
    "pets": null,
    "pets_evidence": null,
-   "commission": null,
-   "commission_evidence": null,
-   "detail_ok": false,
+   "commission": true,
+   "commission_evidence": "…ieramy wynagrodzenie w formie prowizji. Oferta wysłana z programu dla biur nie…",
+   "detail_ok": true,
    "label": "Morizon",
-   "status": "stara",
-   "reason": "dodana ponad 2 mies. temu",
+   "total": 5500.0,
+   "area_label": null,
+   "zone": null,
+   "star": false,
+   "approx": true,
+   "stations": [
+    "🚇 Wilanowska ~110 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "odrzucona",
+   "reason": "poza lokalizacjami: Ksawerów, Mokotów, Warszawa",
    "first_seen": "2026-11-08T13:10:49+01:00",
-   "last_seen": "2026-11-08T13:29:38+01:00",
+   "group": null,
+   "price_before": 4650.0,
+   "last_seen": "2026-12-02T15:05:05+01:00",
    "missing": 0,
    "active": true
   },
@@ -34036,8 +34078,8 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true,
+   "missing": 2,
+   "active": false,
    "group": "otodom-ID4DSgH",
    "photos": [
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/fa/d0/49575497_1644066697_mieszkanie-warszawa-ursynow-ul-symfonii.jpg",
@@ -34046,7 +34088,8 @@
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/fa/d0/49575497_1644066707_mieszkanie-warszawa-ursynow-ul-symfonii.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/fa/d0/49575497_1644066711_mieszkanie-warszawa-ursynow-ul-symfonii.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/fa/d0/49575497_1644066721_mieszkanie-warszawa-ursynow-ul-symfonii.jpg"
-   ]
+   ],
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048337723": {
    "source": "morizon",
@@ -34233,8 +34276,8 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true,
+   "missing": 2,
+   "active": false,
    "group": "otodom-ID4DPWF",
    "photos": [
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/ee/19/49545547_1641852213_mieszkanie-warszawa-ursynow-ul-belgradzka.jpg",
@@ -34247,7 +34290,8 @@
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/ee/19/49545547_1641852239_mieszkanie-warszawa-ursynow-ul-belgradzka.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/ee/19/49545547_1641852241_mieszkanie-warszawa-ursynow-ul-belgradzka.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/ee/19/49545547_1641852257_mieszkanie-warszawa-ursynow-ul-belgradzka.jpg"
-   ]
+   ],
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048328422": {
    "source": "morizon",
@@ -34504,8 +34548,9 @@
    "group": null,
    "price_before": 4000.0,
    "last_seen": "2026-11-24T15:05:05+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048318449": {
    "source": "morizon",
@@ -34660,8 +34705,8 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true,
+   "missing": 2,
+   "active": false,
    "group": "otodom-ID4DMlA",
    "photos": [
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/1e/7c/49492603_1638743323_mieszkanie-warszawa-natolin-ul-jana-wasilkowskiego.jpg",
@@ -34674,7 +34719,8 @@
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/1e/7c/49492603_1638743373_mieszkanie-warszawa-natolin-ul-jana-wasilkowskiego.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/1e/7c/49492603_1638743383_mieszkanie-warszawa-natolin-ul-jana-wasilkowskiego.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/1e/7c/49492603_1638743389_mieszkanie-warszawa-natolin-ul-jana-wasilkowskiego.jpg"
-   ]
+   ],
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048302911": {
    "source": "morizon",
@@ -34987,8 +35033,8 @@
    "status": "odrzucona",
    "reason": "Ursynów: cała ul. Stryjeńskich ≥ 567 m od metra",
    "first_seen": "2026-11-08T13:10:49+01:00",
-   "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
+   "last_seen": "2026-12-02T15:05:05+01:00",
+   "missing": 0,
    "active": true,
    "group": "morizon-mzn2048297254"
   },
@@ -35865,8 +35911,8 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true,
+   "missing": 2,
+   "active": false,
    "group": "otodom-ID4DALO",
    "photos": [
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/70/01/49290283_1619327549_mieszkanie-warszawa-ursynow-ul-wawozowa.jpg",
@@ -35879,7 +35925,8 @@
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/70/01/49290283_1619327675_mieszkanie-warszawa-ursynow-ul-wawozowa.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/70/01/49290283_1619327685_mieszkanie-warszawa-ursynow-ul-wawozowa.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/70/01/49290283_1619327713_mieszkanie-warszawa-ursynow-ul-wawozowa.jpg"
-   ]
+   ],
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048206464": {
    "source": "morizon",
@@ -35921,8 +35968,8 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true,
+   "missing": 2,
+   "active": false,
    "group": "morizon-mzn2048206464",
    "photos": [
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/75/31/49289841_1642959401_mieszkanie-warszawa-ursynow-ul-wawozowa.jpg",
@@ -35935,7 +35982,8 @@
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/75/31/49289841_1642959447_mieszkanie-warszawa-ursynow-ul-wawozowa.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/75/31/49289841_1642959453_mieszkanie-warszawa-ursynow-ul-wawozowa.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/75/31/49289841_1642959459_mieszkanie-warszawa-ursynow-ul-wawozowa.jpg"
-   ]
+   ],
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048202128": {
    "source": "morizon",
@@ -36100,8 +36148,9 @@
    "group": "otodom-ID4DQ9B",
    "price_before": 3200.0,
    "last_seen": "2026-11-18T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048186910": {
    "source": "morizon",
@@ -36187,8 +36236,8 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true,
+   "missing": 2,
+   "active": false,
    "group": "morizon-mzn2048182688",
    "photos": [
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/d7/c7/49238949_1642095921_mieszkanie-warszawa-ursynow-ul-przy-bazantarni.jpg",
@@ -36201,7 +36250,8 @@
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/d7/c7/49238949_1642096123_mieszkanie-warszawa-ursynow-ul-przy-bazantarni.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/d7/c7/49238949_1642096153_mieszkanie-warszawa-ursynow-ul-przy-bazantarni.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/d7/c7/49238949_1642096157_mieszkanie-warszawa-ursynow-ul-przy-bazantarni.jpg"
-   ]
+   ],
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048169905": {
    "source": "morizon",
@@ -36300,9 +36350,10 @@
    "reason": "Ursynów: cała ul. Kłobucka ≥ 1980 m od metra",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true,
-   "group": "morizon-mzn2048169491"
+   "missing": 2,
+   "active": false,
+   "group": "morizon-mzn2048169491",
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048168275": {
    "source": "morizon",
@@ -36691,8 +36742,8 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true,
+   "missing": 2,
+   "active": false,
    "group": "otodom-ID4DgUh",
    "photos": [
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/2b/4d/49099859_1596796311.jpg",
@@ -36704,7 +36755,8 @@
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/2b/4d/49099859_1596796321.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/2b/4d/49099859_1596796319.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/2b/4d/49099859_1596796317.jpg"
-   ]
+   ],
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048078333": {
    "source": "morizon",
@@ -36859,7 +36911,7 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "morizon-mzn2048069489",
    "photos": [
@@ -37041,8 +37093,9 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2047933613": {
    "source": "morizon",
@@ -37142,8 +37195,9 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2047916911": {
    "source": "morizon",
@@ -37441,8 +37495,9 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2047781644": {
    "source": "morizon",
@@ -37641,7 +37696,7 @@
    "source_id": "mzn2047131328",
    "url": "https://www.morizon.pl/oferta/wynajem-mieszkanie-warszawa-ursynow-alternatywy-74m2-mzn2047131328",
    "title": "Przestronne 3 pokoje, ogród zimowy, balkon",
-   "price": 4290.0,
+   "price": 4200.0,
    "rent": null,
    "rent_evidence": null,
    "area": 74.0,
@@ -37674,7 +37729,7 @@
    "commission_evidence": "…Oferta biura nieruchomości, prowizja płatna dopiero po podpisaniu umowy najm…",
    "detail_ok": true,
    "label": "Morizon",
-   "total": 4290.0,
+   "total": 4200.0,
    "area_label": null,
    "zone": null,
    "star": false,
@@ -37688,8 +37743,8 @@
    "reason": "Ursynów: cała ul. Alternatywy ≥ 849 m od metra",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "group": null,
-   "price_before": 4500.0,
-   "last_seen": "2026-11-24T15:05:05+01:00",
+   "price_before": 4290.0,
+   "last_seen": "2026-12-02T15:05:05+01:00",
    "missing": 0,
    "active": true
   },
@@ -38778,7 +38833,7 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID4DPwY",
    "photos": [
@@ -39243,8 +39298,8 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true,
+   "missing": 2,
+   "active": false,
    "group": "otodom-ID4DEu7",
    "photos": [
     "https://galeria.domiporta.pl/pictures/big/19/a0/4e/4ea093798b2c8ab9421800433e216fa3b00e4741/wynajme-mieszkanie-warszawa-praga-poludnie.jpg",
@@ -39257,7 +39312,8 @@
     "https://galeria.domiporta.pl/pictures/big/13/02/b1/b102c2b104704f12b1d5d0dafe20a53c9ad3aae9/wynajme-mieszkanie-warszawa-praga-poludnie.jpg",
     "https://galeria.domiporta.pl/pictures/big/15/5b/c1/c15beef6198ec7f968271069d59bac702c5ec09b/wynajme-mieszkanie-warszawa-praga-poludnie.jpg",
     "https://galeria.domiporta.pl/pictures/big/10/3b/0d/0d3b0638cda762a2154c2fca6c640d4622dd5d7c/wynajme-mieszkanie-warszawa-praga-poludnie.jpg"
-   ]
+   ],
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "domiporta-156973813": {
    "source": "domiporta",
@@ -39405,8 +39461,9 @@
    "group": "domiporta-156965511",
    "price_before": 3400.0,
    "last_seen": "2026-11-17T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "domiporta-156961843": {
    "source": "domiporta",
@@ -40969,7 +41026,7 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-11T20:36:45+01:00",
    "last_seen": "2026-11-11T20:36:45+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "domiporta-156991122": {
@@ -43114,8 +43171,9 @@
    "reason": "poza lokalizacjami: Ksawerów, Mokotów, Warszawa",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "domiporta-156972775": {
    "source": "domiporta",
@@ -44485,8 +44543,9 @@
    "reason": "poza lokalizacjami: Mokotów, Stary Mokotów, Warszawa",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "domiporta-156919845": {
    "source": "domiporta",
@@ -44529,7 +44588,7 @@
    "reason": "poza lokalizacjami: Mokotów, Warszawa, Warszawa",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "domiporta-156917454": {
@@ -45503,7 +45562,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "domiporta-156570824": {
@@ -45765,32 +45824,35 @@
    "source": "domiporta",
    "source_id": "156390687",
    "url": "https://www.domiporta.pl/nieruchomosci/wynajme-mieszkanie-trzypokojowe-warszawa-mokotow-bukowinska-70m2/156390687",
-   "title": "Wynajmę komfortowe 3-pokojowe mieszkanie z tarasem i garażem mieszkanie Warszawa, Mokotów, Bukowińska",
-   "price": 4650.0,
-   "rent": null,
-   "rent_evidence": null,
+   "title": "mieszkanie na wynajem 70m2 mieszkanie Warszawa, Mokotów, Bukowińska",
+   "price": 4000.0,
+   "rent": 1800.0,
+   "rent_evidence": "pole „czynsz” w Domiporcie",
    "area": 70.0,
    "rooms": 3,
    "floor": null,
    "street": "Bukowińska",
    "district_hint": "Mokotów",
-   "lat": 52.1830107,
-   "lng": 21.0251619,
-   "approx_m": 1500,
-   "date_created": "2026-03-05",
-   "agency": "OPTYMIST NIERUCHOMOŚCI",
-   "private_owner": false,
-   "photo": "https://galeria.domiporta.pl/pictures/small/18/72/2d/2d7288efc2cf9d1b25813f419b68b445db696d85/wynajme_komfortowe_3-pokojowe_mieszkanie_z_tarasem_i_garazem.jpg",
+   "lat": null,
+   "lng": null,
+   "approx_m": null,
+   "date_created": null,
+   "agency": null,
+   "private_owner": null,
+   "photo": "https://galeria.domiporta.pl/pictures/small/17/93/54/549378773ee79b5dbe8aa2ac84d465356f303990/wynajme-mieszkanie-warszawa-mokotow.jpg",
+   "photos": [
+    "https://galeria.domiporta.pl/pictures/small/17/93/54/549378773ee79b5dbe8aa2ac84d465356f303990/wynajme-mieszkanie-warszawa-mokotow.jpg"
+   ],
    "pets": null,
    "pets_evidence": null,
    "commission": null,
    "commission_evidence": null,
-   "detail_ok": true,
+   "detail_ok": false,
    "label": "Domiporta",
-   "status": "stara",
-   "reason": "dodana ponad 2 mies. temu",
-   "first_seen": "2026-11-08T13:10:49+01:00",
-   "last_seen": "2026-11-08T13:29:38+01:00",
+   "status": "odrzucona",
+   "reason": "cena/metraż z listy",
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "last_seen": "2026-12-02T15:05:05+01:00",
    "missing": 0,
    "active": true
   },
@@ -46965,8 +47027,8 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true,
+   "missing": 2,
+   "active": false,
    "group": "otodom-ID4DPWF",
    "photos": [
     "https://galeria.domiporta.pl/pictures/big/18/81/a2/a281833ce96f08a79f5a9a3cd2211afdecad8787/wynajme-mieszkanie-warszawa-ursynow.jpg",
@@ -46979,7 +47041,8 @@
     "https://galeria.domiporta.pl/pictures/big/10/7e/59/597e0aa1a7f43a2596cf6d3dd339e57eb9c21d37/wynajme-mieszkanie-warszawa-ursynow.jpg",
     "https://galeria.domiporta.pl/pictures/big/11/d3/70/70d3a0587399091e9043dad2580967f71e227f91/wynajme-mieszkanie-warszawa-ursynow.jpg",
     "https://galeria.domiporta.pl/pictures/big/11/61/95/9561a94631214f531fa5c3dc70776ed5f5154f97/wynajme-mieszkanie-warszawa-ursynow.jpg"
-   ]
+   ],
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "domiporta-156996034": {
    "source": "domiporta",
@@ -47631,8 +47694,8 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true,
+   "missing": 2,
+   "active": false,
    "group": "otodom-ID4DDTJ",
    "photos": [
     "https://galeria.domiporta.pl/pictures/big/16/29/cc/cc29f5659f4d112fe76aa8aa8c2b8329c9772d30/wynajme-mieszkanie-warszawa-ursynow.jpg",
@@ -47645,7 +47708,8 @@
     "https://galeria.domiporta.pl/pictures/big/15/ee/10/10ee57db3187a22a1c7e997cee0558b64d17b81e/wynajme-mieszkanie-warszawa-ursynow.jpg",
     "https://galeria.domiporta.pl/pictures/big/14/e0/ae/aee0497721dffdd25558cffd68350ee920fa4937/wynajme-mieszkanie-warszawa-ursynow.jpg",
     "https://galeria.domiporta.pl/pictures/big/17/95/44/44957a83fb23a3fd542f59639bf59690d74b9151/wynajme-mieszkanie-warszawa-ursynow.jpg"
-   ]
+   ],
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "domiporta-156973781": {
    "source": "domiporta",
@@ -48195,9 +48259,10 @@
    "reason": "Ursynów: cała ul. Kłobucka ≥ 1980 m od metra",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true,
-   "group": "morizon-mzn2048169491"
+   "missing": 2,
+   "active": false,
+   "group": "morizon-mzn2048169491",
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "domiporta-156948796": {
    "source": "domiporta",
@@ -48725,7 +48790,7 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "morizon-mzn2048069489",
    "photos": [
@@ -50446,7 +50511,7 @@
    "reason": null,
    "first_seen": "2026-11-09T15:05:05+01:00",
    "last_seen": "2026-11-09T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID4Dtny"
   },
@@ -53007,7 +53072,7 @@
    "reason": null,
    "first_seen": "2026-11-11T20:36:45+01:00",
    "last_seen": "2026-11-11T20:36:45+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "morizon-mzn2047864014"
   },
@@ -53119,7 +53184,7 @@
    "reason": "Targówek (nie Mieszkaniowy): stacja Zacisze-Wilno 3032 m",
    "first_seen": "2026-11-11T20:36:45+01:00",
    "last_seen": "2026-11-11T20:36:45+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048378827": {
@@ -53285,8 +53350,9 @@
    "reason": "poza lokalizacjami: Mokotów, Osiedle Wierzbno, Wierzbno",
    "first_seen": "2026-11-11T20:36:45+01:00",
    "last_seen": "2026-11-11T20:36:45+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048377105": {
    "source": "morizon",
@@ -53340,8 +53406,9 @@
    "reason": "poza lokalizacjami: Ksawerów, Mokotów, Warszawa",
    "first_seen": "2026-11-11T20:36:45+01:00",
    "last_seen": "2026-11-11T20:36:45+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2047665069": {
    "source": "morizon",
@@ -53669,9 +53736,10 @@
    "reason": null,
    "first_seen": "2026-11-11T20:36:45+01:00",
    "last_seen": "2026-11-11T20:36:45+01:00",
-   "missing": 1,
-   "active": true,
-   "group": "domiporta-156762296"
+   "missing": 2,
+   "active": false,
+   "group": "domiporta-156762296",
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "domiporta-157003403": {
    "source": "domiporta",
@@ -55337,8 +55405,9 @@
    "group": null,
    "price_before": 5180.0,
    "last_seen": "2026-11-24T15:05:05+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048387566": {
    "source": "morizon",
@@ -55807,7 +55876,7 @@
    "source_id": "ID4DXBf",
    "url": "https://www.otodom.pl/pl/oferta/targowek-3-pokoje-61m2-park-brodnowski-ID4DXBf",
    "title": "Targówek | 3 pokoje | 61m2 | Park Bródnowski",
-   "price": 2900.0,
+   "price": 2600.0,
    "rent": 1100.0,
    "rent_evidence": "pole „czynsz” w Otodom",
    "area": 61.0,
@@ -55829,7 +55898,7 @@
    "commission_evidence": "ogłoszenie biura: M2Rent",
    "detail_ok": true,
    "label": "Otodom",
-   "total": 4000.0,
+   "total": 3700.0,
    "area_label": null,
    "zone": null,
    "star": false,
@@ -55844,8 +55913,8 @@
    "reason": "Targówek (nie Mieszkaniowy): stacja Zacisze-Wilno 3377 m",
    "first_seen": "2026-11-13T15:05:05+01:00",
    "group": null,
-   "price_before": 3000.0,
-   "last_seen": "2026-11-30T15:05:05+01:00",
+   "price_before": 2900.0,
+   "last_seen": "2026-12-02T15:05:05+01:00",
    "missing": 0,
    "active": true
   },
@@ -57220,7 +57289,7 @@
    "reason": null,
    "first_seen": "2026-11-16T15:05:06+01:00",
    "last_seen": "2026-11-16T15:05:06+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID4DZvH"
   },
@@ -59921,7 +59990,7 @@
    "source_id": "ID4E0LY",
    "url": "https://www.otodom.pl/pl/oferta/kamienica-sloneczne-parkiet-wysoki-standard-bezposrednio-ID4E0LY",
    "title": "KAMIENICA / SŁONECZNE / PARKIET / WYSOKI STANDARD /BEZPOSREDNIO",
-   "price": 3700.0,
+   "price": 3500.0,
    "rent": 800.0,
    "rent_evidence": "pole „czynsz” w Otodom",
    "area": 58.0,
@@ -59935,23 +60004,15 @@
    "date_created": "2026-11-17T07:07:32+00:00",
    "agency": "DREAM OFFICE & home",
    "private_owner": false,
-   "photo": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ind2azRzanBvdG9ndDItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.CC7J-a6Ggy2TfcIO-dbGMu_pi-rdcqd2Fv98TAcXWFY/image;s=655x491;q=80",
-   "photos": [
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ind2azRzanBvdG9ndDItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.CC7J-a6Ggy2TfcIO-dbGMu_pi-rdcqd2Fv98TAcXWFY/image;s=655x491;q=80",
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ijgzanc5cHEyeDl6bi1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.bSIbWUKHYZGVKG_gtPJrUjA8NWpryOVACX1sdDoVJ4s/image;s=655x491;q=80",
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjU1MTBnd2tqYTdrczEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.4W8FdLrv5P85nc5TKW9qQH6ujeGvWLU7qthq96b87CY/image;s=655x491;q=80",
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImZoNzI4ZGxwbTRwcjMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.AiWMyDyPFs4-rfSPaCvD9utRD4KV-TmDKOZ4xc7237E/image;s=655x491;q=80",
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjRxb2UzbDlhZzBsejItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.c19HxQyFHAXS811WuFiNG01rC-L73XSDh22EnfPRgAc/image;s=655x491;q=80",
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InNodWRmNnNncmo0NzItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.8SfbK_TsOu_zYiKNpKQC4neYunctO1P5FtuvWNKaqkQ/image;s=655x491;q=80",
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImhhYmUwN2FtZjBydS1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.VjS6bJQ_MmMd6AK8NuNVR0qqNyKO6Jk1s6OYsEYz9X4/image;s=655x491;q=80"
-   ],
+   "photo": null,
+   "photos": [],
    "pets": null,
    "pets_evidence": null,
    "commission": true,
    "commission_evidence": "ogłoszenie biura: DREAM OFFICE & home",
    "detail_ok": true,
    "label": "Otodom",
-   "total": 4500.0,
+   "total": 4300.0,
    "area_label": "Praga-Południe · Saska Kępa",
    "zone": "praga_poludnie",
    "star": false,
@@ -59964,10 +60025,11 @@
    "status": "ok",
    "reason": null,
    "first_seen": "2026-11-17T15:05:06+01:00",
-   "last_seen": "2026-11-17T15:05:06+01:00",
+   "group": "otodom-ID4E0LY",
+   "price_before": 3700.0,
+   "last_seen": "2026-12-02T15:05:05+01:00",
    "missing": 0,
-   "active": true,
-   "group": "otodom-ID4E0LY"
+   "active": true
   },
   "otodom-ID4E0Io": {
    "source": "otodom",
@@ -60152,10 +60214,9 @@
    "status": "odrzucona",
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-17T15:05:06+01:00",
-   "last_seen": "2026-11-17T15:05:06+01:00",
-   "missing": 2,
-   "active": false,
-   "gone_at": "2026-11-20T15:05:06+01:00"
+   "last_seen": "2026-12-02T15:05:05+01:00",
+   "missing": 0,
+   "active": true
   },
   "otodom-ID4AkMa": {
    "source": "otodom",
@@ -61970,9 +62031,10 @@
    "reason": null,
    "first_seen": "2026-11-18T15:05:06+01:00",
    "last_seen": "2026-11-18T15:05:06+01:00",
-   "missing": 1,
-   "active": true,
-   "group": "domiporta-156965511"
+   "missing": 2,
+   "active": false,
+   "group": "domiporta-156965511",
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048404214": {
    "source": "morizon",
@@ -62138,8 +62200,9 @@
    "reason": "koszt 6150 zł",
    "first_seen": "2026-11-18T15:05:06+01:00",
    "last_seen": "2026-11-18T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048405243": {
    "source": "morizon",
@@ -62304,8 +62367,9 @@
    "reason": "poza lokalizacjami: Sadyba, Osiedle Sadyba, Mokotów",
    "first_seen": "2026-11-18T15:05:06+01:00",
    "last_seen": "2026-11-18T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048404266": {
    "source": "morizon",
@@ -62632,7 +62696,7 @@
    "reason": null,
    "first_seen": "2026-11-18T15:05:06+01:00",
    "last_seen": "2026-11-18T15:05:06+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "morizon-mzn2048399700"
   },
@@ -63056,8 +63120,9 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-18T20:05:28+01:00",
    "last_seen": "2026-11-18T20:05:28+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "domiporta-157015696": {
    "source": "domiporta",
@@ -63796,8 +63861,9 @@
    "reason": "Targówek (nie Mieszkaniowy): stacja Zacisze-Wilno 2231 m",
    "first_seen": "2026-11-19T20:08:31+01:00",
    "last_seen": "2026-11-19T20:08:31+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "otodom-ID4E3jI": {
    "source": "otodom",
@@ -66908,9 +66974,9 @@
    "source_id": "157019918",
    "url": "https://www.domiporta.pl/nieruchomosci/wynajme-mieszkanie-trzypokojowe-warszawa-ursynow-filipiny-plaskowickiej-44-56m2/157019918",
    "title": "mieszkanie na wynajem 56m2 mieszkanie Warszawa, Ursynów, Olimpia 2, Filipiny Płaskowickiej 44",
-   "price": 5000.0,
-   "rent": null,
-   "rent_evidence": null,
+   "price": 3800.0,
+   "rent": 680.0,
+   "rent_evidence": "pole „czynsz” w Domiporcie",
    "area": 56.1,
    "rooms": 3,
    "floor": null,
@@ -66941,7 +67007,7 @@
    "commission_evidence": "ogłoszenie biura: Marcin Tumanow",
    "detail_ok": true,
    "label": "Domiporta",
-   "total": 5000.0,
+   "total": 4480.0,
    "area_label": "Ursynów · Wysoki Ursynów",
    "zone": "ursynow",
    "star": false,
@@ -66954,10 +67020,11 @@
    "status": "ok",
    "reason": null,
    "first_seen": "2026-11-23T15:05:05+01:00",
-   "last_seen": "2026-11-23T15:05:05+01:00",
+   "group": "domiporta-157019918",
+   "price_before": 5000.0,
+   "last_seen": "2026-12-02T15:05:05+01:00",
    "missing": 0,
-   "active": true,
-   "group": "domiporta-157019918"
+   "active": true
   },
   "domiporta-157019782": {
    "source": "domiporta",
@@ -67325,7 +67392,7 @@
    "source_id": "ID4xfR7",
    "url": "https://www.otodom.pl/pl/oferta/klimatyczne-mieszkanie-minska-9-3-pokoje-ID4xfR7",
    "title": "Klimatyczne mieszkanie | Mińska 9 | 3 pokoje",
-   "price": 4200.0,
+   "price": 3950.0,
    "rent": 928.0,
    "rent_evidence": "pole „czynsz” w Otodom",
    "area": 54.0,
@@ -67347,7 +67414,7 @@
    "commission_evidence": "ogłoszenie prywatne",
    "detail_ok": true,
    "label": "Otodom",
-   "total": 5128.0,
+   "total": 4878.0,
    "area_label": "Praga-Południe · Kamionek",
    "zone": "praga_poludnie",
    "star": true,
@@ -67362,8 +67429,8 @@
    "reason": null,
    "first_seen": "2026-11-26T08:07:26+01:00",
    "group": "otodom-ID4xfR7",
-   "price_before": 4600.0,
-   "last_seen": "2026-11-30T15:05:05+01:00",
+   "price_before": 4200.0,
+   "last_seen": "2026-12-02T15:05:05+01:00",
    "missing": 0,
    "active": true
   },
@@ -67534,7 +67601,7 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-24T15:05:05+01:00",
    "last_seen": "2026-11-24T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID4E811": {
@@ -68137,8 +68204,9 @@
    "reason": "koszt 5800 zł",
    "first_seen": "2026-11-24T15:05:05+01:00",
    "last_seen": "2026-11-24T15:05:05+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048412948": {
    "source": "morizon",
@@ -68192,7 +68260,7 @@
    "reason": "koszt 5950 zł",
    "first_seen": "2026-11-24T15:05:05+01:00",
    "last_seen": "2026-11-24T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048409175": {
@@ -68302,9 +68370,10 @@
    "reason": null,
    "first_seen": "2026-11-24T15:05:05+01:00",
    "last_seen": "2026-11-24T15:05:05+01:00",
-   "missing": 1,
-   "active": true,
-   "group": "morizon-mzn2048408978"
+   "missing": 2,
+   "active": false,
+   "group": "morizon-mzn2048408978",
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048408757": {
    "source": "morizon",
@@ -68700,7 +68769,7 @@
    "group": "morizon-mzn2048433615",
    "price_before": 3500.0,
    "last_seen": "2026-12-01T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048413526": {
@@ -68755,7 +68824,7 @@
    "reason": "Targówek (nie Mieszkaniowy): stacja Zacisze-Wilno 3363 m",
    "first_seen": "2026-11-24T15:05:05+01:00",
    "last_seen": "2026-11-24T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048413156": {
@@ -68810,7 +68879,7 @@
    "reason": "Targówek (nie Mieszkaniowy): stacja Zacisze-Wilno 2496 m",
    "first_seen": "2026-11-24T15:05:05+01:00",
    "last_seen": "2026-11-24T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048412355": {
@@ -68865,8 +68934,9 @@
    "reason": "Targówek (nie Mieszkaniowy): stacja Zacisze-Wilno 2170 m",
    "first_seen": "2026-11-24T15:05:05+01:00",
    "last_seen": "2026-11-24T15:05:05+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048186730": {
    "source": "morizon",
@@ -68921,9 +68991,10 @@
    "reason": null,
    "first_seen": "2026-11-24T15:05:05+01:00",
    "last_seen": "2026-11-24T15:05:05+01:00",
-   "missing": 1,
-   "active": true,
-   "group": "otodom-ID4E4Ap"
+   "missing": 2,
+   "active": false,
+   "group": "otodom-ID4E4Ap",
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048186727": {
    "source": "morizon",
@@ -68978,7 +69049,7 @@
    "reason": null,
    "first_seen": "2026-11-24T15:05:05+01:00",
    "last_seen": "2026-11-24T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "domiporta-157018115"
   },
@@ -69032,7 +69103,7 @@
    "reason": "Targówek (nie Mieszkaniowy): stacja Zacisze-Wilno 2745 m",
    "first_seen": "2026-11-24T15:05:05+01:00",
    "last_seen": "2026-11-24T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048437198": {
@@ -69087,8 +69158,9 @@
    "reason": "poza lokalizacjami: Ksawerów, Mokotów, Warszawa",
    "first_seen": "2026-11-24T15:05:05+01:00",
    "last_seen": "2026-11-24T15:05:05+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048436485": {
    "source": "morizon",
@@ -69527,8 +69599,9 @@
    "reason": "poza lokalizacjami: Mokotów, Sielce, Warszawa",
    "first_seen": "2026-11-24T15:05:05+01:00",
    "last_seen": "2026-11-24T15:05:05+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048409255": {
    "source": "morizon",
@@ -70360,8 +70433,9 @@
    "reason": "poza lokalizacjami: Ksawerów, Mokotów, Warszawa",
    "first_seen": "2026-11-24T15:05:05+01:00",
    "last_seen": "2026-11-24T15:05:05+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "domiporta-157021734": {
    "source": "domiporta",
@@ -70492,7 +70566,7 @@
    "reason": null,
    "first_seen": "2026-11-25T15:05:05+01:00",
    "last_seen": "2026-11-25T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID4E9aL"
   },
@@ -70751,7 +70825,7 @@
    "reason": null,
    "first_seen": "2026-11-25T15:05:05+01:00",
    "last_seen": "2026-11-25T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID4E8cY"
   },
@@ -70918,7 +70992,7 @@
    "source_id": "ID4E90T",
    "url": "https://www.otodom.pl/pl/oferta/piekne-mieszkanie-po-remoncie-blisko-metra-imielin-ID4E90T",
    "title": "Piękne Mieszkanie PO Remoncie Blisko Metra Imielin",
-   "price": 5300.0,
+   "price": 4999.0,
    "rent": 0.0,
    "rent_evidence": "pole „czynsz” w Otodom",
    "area": 61.7,
@@ -70940,7 +71014,7 @@
    "commission_evidence": "…ieramy wynagrodzenie w formie prowizji. —————————————— CONTACT: Franciszek…",
    "detail_ok": true,
    "label": "Otodom",
-   "total": 5300.0,
+   "total": 4999.0,
    "area_label": null,
    "zone": null,
    "star": false,
@@ -70953,7 +71027,9 @@
    "status": "odrzucona",
    "reason": "Ursynów: metro 762 m (limit 500 m)",
    "first_seen": "2026-11-25T15:05:05+01:00",
-   "last_seen": "2026-11-25T15:05:05+01:00",
+   "group": null,
+   "price_before": 5300.0,
+   "last_seen": "2026-12-02T15:05:05+01:00",
    "missing": 0,
    "active": true
   },
@@ -70998,9 +71074,10 @@
    "reason": null,
    "first_seen": "2026-11-25T15:05:05+01:00",
    "last_seen": "2026-11-25T15:05:05+01:00",
-   "missing": 1,
-   "active": true,
-   "group": "otodom-ID4DSgH"
+   "missing": 2,
+   "active": false,
+   "group": "otodom-ID4DSgH",
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "otodom-ID4E8x5": {
    "source": "otodom",
@@ -71571,7 +71648,7 @@
    "source_id": "157022732",
    "url": "https://www.domiporta.pl/nieruchomosci/wynajme-mieszkanie-dwupokojowe-warszawa-ursynow-nugat-62m2/157022732",
    "title": "mieszkanie na wynajem 62m2 mieszkanie Warszawa, Ursynów, Nugat",
-   "price": 5300.0,
+   "price": 4999.0,
    "rent": null,
    "rent_evidence": null,
    "area": 61.7,
@@ -71585,12 +71662,12 @@
    "date_created": "2026-11-24",
    "agency": "Partners International",
    "private_owner": false,
-   "photo": "https://galeria.domiporta.pl/pictures/small/11/bb/57/57bbaff4e30270f6e87418bd26a28651802f848f/wynajme-mieszkanie-warszawa-ursynow.jpg",
+   "photo": "https://galeria.domiporta.pl/pictures/small/13/e7/7f/7fe7cfb4286ee6db00a970584729df4702b265fe/wynajme-mieszkanie-warszawa-ursynow.jpg",
    "photos": [
-    "https://galeria.domiporta.pl/pictures/big/11/bb/57/57bbaff4e30270f6e87418bd26a28651802f848f/wynajme-mieszkanie-warszawa-ursynow.jpg",
     "https://galeria.domiporta.pl/pictures/big/13/e7/7f/7fe7cfb4286ee6db00a970584729df4702b265fe/wynajme-mieszkanie-warszawa-ursynow.jpg",
-    "https://galeria.domiporta.pl/pictures/big/13/f9/a3/a3f9c291da1d96ff14c7e76ec969b819f3ec89f8/wynajme-mieszkanie-warszawa-ursynow.jpg",
     "https://galeria.domiporta.pl/pictures/big/15/6b/b4/b46b5708426355d6f9f75afc0ceb711bdd0a53de/wynajme-mieszkanie-warszawa-ursynow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/11/bb/57/57bbaff4e30270f6e87418bd26a28651802f848f/wynajme-mieszkanie-warszawa-ursynow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/13/f9/a3/a3f9c291da1d96ff14c7e76ec969b819f3ec89f8/wynajme-mieszkanie-warszawa-ursynow.jpg",
     "https://galeria.domiporta.pl/pictures/big/14/1f/36/361fda19cf89aa3375b8323ef8aadaeb165d649f/wynajme-mieszkanie-warszawa-ursynow.jpg",
     "https://galeria.domiporta.pl/pictures/big/12/a5/65/65a52bc90091cb60db0263a5edc35b5b0be629b5/wynajme-mieszkanie-warszawa-ursynow.jpg",
     "https://galeria.domiporta.pl/pictures/big/13/ad/a4/a4ad324e4ac18fb8e2073d528d7a6a2b421fd217/wynajme-mieszkanie-warszawa-ursynow.jpg",
@@ -71604,7 +71681,7 @@
    "commission_evidence": "…ieramy wynagrodzenie w formie prowizji. —————————————— CONTACT: Franciszek…",
    "detail_ok": true,
    "label": "Domiporta",
-   "total": 5300.0,
+   "total": 4999.0,
    "area_label": null,
    "zone": null,
    "star": false,
@@ -71617,7 +71694,9 @@
    "status": "odrzucona",
    "reason": "Ursynów: cała ul. Nugat ≥ 640 m od metra",
    "first_seen": "2026-11-25T15:05:05+01:00",
-   "last_seen": "2026-11-25T15:05:05+01:00",
+   "group": null,
+   "price_before": 5300.0,
+   "last_seen": "2026-12-02T15:05:05+01:00",
    "missing": 0,
    "active": true
   },
@@ -73045,10 +73124,10 @@
   "otodom-ID4Eazg": {
    "source": "otodom",
    "source_id": "ID4Eazg",
-   "url": "https://www.otodom.pl/pl/oferta/piekne-3-pokoje-ursynow-blisko-metra-bezposrednio-ID4Eazg",
-   "title": "PIĘKNE! 3 pokoje, Ursynów, blisko metra, bezpośrednio",
-   "price": 4300.0,
-   "rent": 1200.0,
+   "url": "https://www.otodom.pl/pl/oferta/3-pokoje-ursynow-blisko-metra-bezposrednio-ID4Eazg",
+   "title": "3 pokoje, Ursynów, blisko metra, bezpośrednio",
+   "price": 3600.0,
+   "rent": 1300.0,
    "rent_evidence": "pole „czynsz” w Otodom",
    "area": 60.0,
    "rooms": 3,
@@ -73069,7 +73148,7 @@
    "commission_evidence": "ogłoszenie prywatne",
    "detail_ok": true,
    "label": "Otodom",
-   "total": 5500.0,
+   "total": 4900.0,
    "area_label": "Ursynów · Wysoki Ursynów",
    "zone": "ursynow",
    "star": false,
@@ -73082,10 +73161,11 @@
    "status": "ok",
    "reason": null,
    "first_seen": "2026-11-27T15:17:47+01:00",
-   "last_seen": "2026-11-27T15:17:47+01:00",
+   "group": "otodom-ID4Eazg",
+   "price_before": 4300.0,
+   "last_seen": "2026-12-02T15:05:05+01:00",
    "missing": 0,
-   "active": true,
-   "group": "otodom-ID4Eazg"
+   "active": true
   },
   "otodom-ID4EalC": {
    "source": "otodom",
@@ -73217,8 +73297,9 @@
    "reason": "Ursynów: metro 1114 m (limit 500 m)",
    "first_seen": "2026-11-27T15:17:47+01:00",
    "last_seen": "2026-11-27T15:17:47+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-02T15:05:05+01:00"
   },
   "morizon-mzn2048456755": {
    "source": "morizon",
@@ -73654,7 +73735,7 @@
    "reason": "Targówek (nie Mieszkaniowy): stacja Zacisze-Wilno 2763 m",
    "first_seen": "2026-11-27T15:17:47+01:00",
    "last_seen": "2026-11-27T15:17:47+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048451021": {
@@ -73709,7 +73790,7 @@
    "reason": "Targówek (nie Mieszkaniowy): stacja Zacisze-Wilno 1775 m",
    "first_seen": "2026-11-27T15:17:47+01:00",
    "last_seen": "2026-11-27T15:17:47+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048445261": {
@@ -73767,7 +73848,7 @@
    "group": "morizon-mzn2048433615",
    "price_before": 3500.0,
    "last_seen": "2026-12-01T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048444860": {
@@ -73825,7 +73906,7 @@
    "group": null,
    "price_before": 4700.0,
    "last_seen": "2026-12-01T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2047799730": {
@@ -73880,7 +73961,7 @@
    "reason": "Targówek (nie Mieszkaniowy): stacja Zacisze-Wilno 3360 m",
    "first_seen": "2026-11-27T15:17:47+01:00",
    "last_seen": "2026-11-27T15:17:47+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048456665": {
@@ -74769,7 +74850,7 @@
    "source_id": "mzn2048438284",
    "url": "https://www.morizon.pl/oferta/wynajem-mieszkanie-warszawa-ursynow-nugat-61m2-mzn2048438284",
    "title": "PIĘKNE MIESZKANIE PO REMONCIE BLISKO METRA IMIELIN",
-   "price": 5300.0,
+   "price": 4999.0,
    "rent": null,
    "rent_evidence": null,
    "area": 61.7,
@@ -74785,16 +74866,16 @@
    "private_owner": false,
    "photo": "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/53/bd/49799901_1672196437_mieszkanie-warszawa-ul-nugat.jpg",
    "photos": [
-    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/53/bd/49799901_1672196437_mieszkanie-warszawa-ul-nugat.jpg",
-    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/53/bd/49799901_1672196441_mieszkanie-warszawa-ul-nugat.jpg",
-    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/53/bd/49799901_1672196467_mieszkanie-warszawa-ul-nugat.jpg",
-    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/53/bd/49799901_1672196485_mieszkanie-warszawa-ul-nugat.jpg",
-    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/53/bd/49799901_1672196489_mieszkanie-warszawa-ul-nugat.jpg",
-    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/53/bd/49799901_1672196493_mieszkanie-warszawa-ul-nugat.jpg",
-    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/53/bd/49799901_1672196503_mieszkanie-warszawa-ul-nugat.jpg",
-    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/53/bd/49799901_1672196509_mieszkanie-warszawa-ul-nugat.jpg",
-    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/53/bd/49799901_1672196517_mieszkanie-warszawa-ul-nugat.jpg",
-    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/53/bd/49799901_1672196531_mieszkanie-warszawa-ul-nugat.jpg"
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/53/bd/49799901_1683383799_mieszkanie-warszawa-ursynow-ul-nugat.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/53/bd/49799901_1683383801_mieszkanie-warszawa-ursynow-ul-nugat.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/53/bd/49799901_1683383803_mieszkanie-warszawa-ursynow-ul-nugat.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/53/bd/49799901_1683383805_mieszkanie-warszawa-ursynow-ul-nugat.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/53/bd/49799901_1683383807_mieszkanie-warszawa-ursynow-ul-nugat.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/53/bd/49799901_1683383809_mieszkanie-warszawa-ursynow-ul-nugat.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/53/bd/49799901_1683383813_mieszkanie-warszawa-ursynow-ul-nugat.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/53/bd/49799901_1683383815_mieszkanie-warszawa-ursynow-ul-nugat.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/53/bd/49799901_1683383821_mieszkanie-warszawa-ursynow-ul-nugat.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/53/bd/49799901_1683383823_mieszkanie-warszawa-ursynow-ul-nugat.jpg"
    ],
    "pets": null,
    "pets_evidence": null,
@@ -74802,7 +74883,7 @@
    "commission_evidence": "…ieramy wynagrodzenie w formie prowizji. —————————————— CONTACT: Franciszek Fik…",
    "detail_ok": true,
    "label": "Morizon",
-   "total": 5300.0,
+   "total": 4999.0,
    "area_label": null,
    "zone": null,
    "star": false,
@@ -74815,7 +74896,9 @@
    "status": "odrzucona",
    "reason": "Ursynów: cała ul. Nugat ≥ 640 m od metra",
    "first_seen": "2026-11-27T15:17:47+01:00",
-   "last_seen": "2026-11-27T15:17:47+01:00",
+   "group": null,
+   "price_before": 5300.0,
+   "last_seen": "2026-12-02T15:05:05+01:00",
    "missing": 0,
    "active": true
   },
@@ -74871,7 +74954,7 @@
    "reason": null,
    "first_seen": "2026-11-27T15:17:47+01:00",
    "last_seen": "2026-11-27T15:17:47+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID4DOFR"
   },
@@ -77077,7 +77160,7 @@
    "source_id": "ID4EcBP",
    "url": "https://www.otodom.pl/pl/oferta/kabaty-bezposrednio-mieszkanie-trzypokojowe-ID4EcBP",
    "title": "Kabaty - bezpośrednio - mieszkanie trzypokojowe",
-   "price": 3500.0,
+   "price": 3400.0,
    "rent": 1000.0,
    "rent_evidence": "pole „czynsz” w Otodom",
    "area": 57.0,
@@ -77099,7 +77182,7 @@
    "commission_evidence": "ogłoszenie prywatne",
    "detail_ok": true,
    "label": "Otodom",
-   "total": 4500.0,
+   "total": 4400.0,
    "area_label": "Ursynów · Kabaty",
    "zone": "ursynow",
    "star": false,
@@ -77112,10 +77195,11 @@
    "status": "ok",
    "reason": null,
    "first_seen": "2026-11-30T15:05:05+01:00",
-   "last_seen": "2026-11-30T15:05:05+01:00",
+   "group": "otodom-ID4EcBP",
+   "price_before": 3500.0,
+   "last_seen": "2026-12-02T15:05:05+01:00",
    "missing": 0,
-   "active": true,
-   "group": "otodom-ID4EcBP"
+   "active": true
   },
   "otodom-ID4Ecvm": {
    "source": "otodom",
@@ -77203,7 +77287,7 @@
    "reason": "Ursynów: metro 751 m (limit 500 m)",
    "first_seen": "2026-11-30T15:05:05+01:00",
    "last_seen": "2026-11-30T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID4EbTL": {
@@ -78606,16 +78690,16 @@
    "source_id": "ID4Ee9C",
    "url": "https://www.otodom.pl/pl/oferta/mieszkanie-do-wynajecia-3-pokoje-ursynow-natolin-5min-od-metra-ID4Ee9C",
    "title": "MIESZKANIE DO WYNAJĘCIA / 3 pokoje / Ursynow Natolin / 5min od Metra",
-   "price": 4500.0,
+   "price": 4300.0,
    "rent": 1200.0,
    "rent_evidence": "pole „czynsz” w Otodom",
    "area": 55.0,
    "rooms": 3,
    "floor": "1",
-   "street": "Belgradzka 3",
-   "district_hint": "Warszawa, Ursynów, Pyry",
-   "lat": null,
-   "lng": null,
+   "street": "ul. Belgradzka",
+   "district_hint": "Warszawa, Ursynów, Natolin",
+   "lat": 52.14027,
+   "lng": 21.058926,
    "approx_m": 0,
    "date_created": "2026-12-01T10:26:33+00:00",
    "agency": null,
@@ -78624,14 +78708,26 @@
    "photos": [],
    "pets": null,
    "pets_evidence": null,
-   "commission": null,
-   "commission_evidence": null,
-   "detail_ok": false,
+   "commission": false,
+   "commission_evidence": "ogłoszenie prywatne",
+   "detail_ok": true,
    "label": "Otodom",
-   "status": "odrzucona",
-   "reason": "cena/metraż z listy",
+   "total": 5500.0,
+   "area_label": "Ursynów · Natolin",
+   "zone": "ursynow",
+   "star": false,
+   "approx": false,
+   "stations": [
+    "🚇 Natolin 90 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "ok",
+   "reason": null,
    "first_seen": "2026-12-01T15:05:05+01:00",
-   "last_seen": "2026-12-01T15:05:05+01:00",
+   "group": "otodom-ID4Ee9C",
+   "price_before": 4500.0,
+   "last_seen": "2026-12-02T15:05:05+01:00",
    "missing": 0,
    "active": true
   },
@@ -79264,7 +79360,7 @@
    "reason": null,
    "first_seen": "2026-12-01T15:05:05+01:00",
    "last_seen": "2026-12-01T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID4EesR"
   },
@@ -79320,7 +79416,7 @@
    "reason": "Targówek (nie Mieszkaniowy): stacja Zacisze-Wilno 2168 m",
    "first_seen": "2026-12-01T15:05:05+01:00",
    "last_seen": "2026-12-01T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048457714": {
@@ -79375,7 +79471,7 @@
    "reason": "Targówek (nie Mieszkaniowy): stacja Zacisze-Wilno 3541 m",
    "first_seen": "2026-12-01T15:05:05+01:00",
    "last_seen": "2026-12-01T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048471173": {
@@ -80033,7 +80129,7 @@
    "reason": null,
    "first_seen": "2026-12-01T15:05:05+01:00",
    "last_seen": "2026-12-01T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "morizon-mzn2048301822"
   },
@@ -80086,7 +80182,7 @@
    "reason": "poza lokalizacjami: Służew, Osiedle Służewiec Południowy, Mokotów",
    "first_seen": "2026-12-01T15:05:05+01:00",
    "last_seen": "2026-12-01T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048457896": {
@@ -80472,7 +80568,7 @@
    "source_id": "mzn2048457923",
    "url": "https://www.morizon.pl/oferta/wynajem-mieszkanie-warszawa-ursynow-polnej-rozy-57m2-mzn2048457923",
    "title": "Kabaty - bezpośrenio - mieszkanie trzypokojowe",
-   "price": 3500.0,
+   "price": 3400.0,
    "rent": 1000.0,
    "rent_evidence": "…zwrotna po zakończeniu najmu Czynsz: ok. 1000 zł",
    "area": 57.0,
@@ -80486,18 +80582,18 @@
    "date_created": "2026-11-27",
    "agency": null,
    "private_owner": null,
-   "photo": "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/c8/89/49835819_1677527607.jpg",
+   "photo": "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/c8/89/49835819_1684325229_kabaty-bezposrenio-mieszkanie-trzypokojowe.jpg",
    "photos": [
-    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/c8/89/49835819_1677527607.jpg",
-    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/c8/89/49835819_1677527587.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/c8/89/49835819_1684325229_kabaty-bezposrenio-mieszkanie-trzypokojowe.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/c8/89/49835819_1684325235_kabaty-bezposrenio-mieszkanie-trzypokojowe.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/c8/89/49835819_1684325387_kabaty-bezposrenio-mieszkanie-trzypokojowe.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/c8/89/49835819_1684325305_kabaty-bezposrenio-mieszkanie-trzypokojowe.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/c8/89/49835819_1684325315_kabaty-bezposrenio-mieszkanie-trzypokojowe.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/c8/89/49835819_1684325231_kabaty-bezposrenio-mieszkanie-trzypokojowe.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/c8/89/49835819_1677528265.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/c8/89/49835819_1684325233_kabaty-bezposrenio-mieszkanie-trzypokojowe.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/c8/89/49835819_1677528195.jpg",
-    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/c8/89/49835819_1677527733.jpg",
-    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/c8/89/49835819_1677527783.jpg",
-    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/c8/89/49835819_1677527887.jpg",
-    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/c8/89/49835819_1677527577.jpg",
-    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/c8/89/49835819_1677527759.jpg",
-    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/c8/89/49835819_1677528513.jpg"
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/c8/89/49835819_1677527733.jpg"
    ],
    "pets": null,
    "pets_evidence": null,
@@ -80505,7 +80601,7 @@
    "commission_evidence": null,
    "detail_ok": true,
    "label": "Morizon",
-   "total": 4500.0,
+   "total": 4400.0,
    "area_label": "Ursynów · Kabaty",
    "zone": "ursynow",
    "star": false,
@@ -80518,10 +80614,11 @@
    "status": "ok",
    "reason": null,
    "first_seen": "2026-12-01T15:05:05+01:00",
-   "last_seen": "2026-12-01T15:05:05+01:00",
+   "group": "otodom-ID4EcBP",
+   "price_before": 3500.0,
+   "last_seen": "2026-12-02T15:05:05+01:00",
    "missing": 0,
-   "active": true,
-   "group": "otodom-ID4EcBP"
+   "active": true
   },
   "morizon-mzn2048457351": {
    "source": "morizon",
@@ -80631,7 +80728,7 @@
    "reason": "Ursynów: cała ul. Alternatywy ≥ 849 m od metra",
    "first_seen": "2026-12-01T15:05:05+01:00",
    "last_seen": "2026-12-01T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048465974": {
@@ -81257,6 +81354,1182 @@
    "reason": "Wawer: cała ul. Wał Miedzeszyński 466B ≥ 1945 m od stacji",
    "first_seen": "2026-12-01T15:05:05+01:00",
    "last_seen": "2026-12-01T15:05:05+01:00",
+   "missing": 0,
+   "active": true
+  },
+  "otodom-ID4EfF8": {
+   "source": "otodom",
+   "source_id": "ID4EfF8",
+   "url": "https://www.otodom.pl/pl/oferta/jasne-3-pokojowe-mieszkanie-61-m-praga-poludnie-ID4EfF8",
+   "title": "Jasne 3-pokojowe mieszkanie 61 m² | Praga-Południe",
+   "price": 3100.0,
+   "rent": 940.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 61.0,
+   "rooms": 3,
+   "floor": "6",
+   "street": "ul. Komorska",
+   "district_hint": "Warszawa, Praga-Południe, Gocławek",
+   "lat": 52.238506,
+   "lng": 21.101688,
+   "approx_m": 0,
+   "date_created": "2026-12-02T13:50:53+00:00",
+   "agency": "PokojeWCentrum",
+   "private_owner": false,
+   "photo": null,
+   "photos": [],
+   "pets": "tak",
+   "pets_evidence": "…omunikacja z centrum Warszawy Zwierzęta mile widziane 3-pokojowe mieszkanie 61 m² – Praga-Po…",
+   "commission": true,
+   "commission_evidence": "ogłoszenie biura: PokojeWCentrum",
+   "detail_ok": true,
+   "label": "Otodom",
+   "total": 4040.0,
+   "area_label": "Praga-Południe · Grochów-Południowy",
+   "zone": "praga_poludnie",
+   "star": false,
+   "approx": false,
+   "stations": [
+    "🚆 Olszynka Grochowska 1300 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "ok",
+   "reason": null,
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "last_seen": "2026-12-02T15:05:05+01:00",
+   "missing": 0,
+   "active": true,
+   "group": "otodom-ID4EfF8"
+  },
+  "otodom-ID4EfCa": {
+   "source": "otodom",
+   "source_id": "ID4EfCa",
+   "url": "https://www.otodom.pl/pl/oferta/3-pokoje-balkon-warszawa-praga-poludnie-bez-prowizji-ID4EfCa",
+   "title": "3 POKOJE BALKON WARSZAWA PRAGA-POŁUDNIE BEZ PROWIZJI",
+   "price": 5000.0,
+   "rent": 1000.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 86.09,
+   "rooms": 3,
+   "floor": "4",
+   "street": "ul. Kwatery Głównej",
+   "district_hint": "Warszawa, Praga-Południe, Gocławek",
+   "lat": null,
+   "lng": null,
+   "approx_m": 0,
+   "date_created": "2026-12-02T13:18:57+00:00",
+   "agency": "Bezpieczny Wynajem Prosta Spółka Akcyjna",
+   "private_owner": false,
+   "photo": null,
+   "photos": [],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": null,
+   "commission_evidence": null,
+   "detail_ok": false,
+   "label": "Otodom",
+   "status": "odrzucona",
+   "reason": "cena/metraż z listy",
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "last_seen": "2026-12-02T15:05:05+01:00",
+   "missing": 0,
+   "active": true
+  },
+  "otodom-ID4Efos": {
+   "source": "otodom",
+   "source_id": "ID4Efos",
+   "url": "https://www.otodom.pl/pl/oferta/mieszkanie-55-m-warszawa-ID4Efos",
+   "title": "Mieszkanie, 55 m², Warszawa",
+   "price": 4600.0,
+   "rent": 1200.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 55.0,
+   "rooms": 2,
+   "floor": "2",
+   "street": "Lipska",
+   "district_hint": "Warszawa, Praga-Południe, Saska Kępa",
+   "lat": null,
+   "lng": null,
+   "approx_m": 0,
+   "date_created": "2026-12-02T11:31:15+00:00",
+   "agency": "Market Mieszkaniowy Sp. z o.o.",
+   "private_owner": false,
+   "photo": null,
+   "photos": [],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": null,
+   "commission_evidence": null,
+   "detail_ok": false,
+   "label": "Otodom",
+   "status": "odrzucona",
+   "reason": "cena/metraż z listy",
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "last_seen": "2026-12-02T15:05:05+01:00",
+   "missing": 0,
+   "active": true
+  },
+  "otodom-ID4Eeyd": {
+   "source": "otodom",
+   "source_id": "ID4Eeyd",
+   "url": "https://www.otodom.pl/pl/oferta/praga-poludnie-piekne-mieszkanie-ciche-taras-ID4Eeyd",
+   "title": "Praga Południe Piękne mieszkanie Ciche Taras",
+   "price": 3000.0,
+   "rent": null,
+   "rent_evidence": null,
+   "area": 58.0,
+   "rooms": 2,
+   "floor": "6",
+   "street": "Dęblińska",
+   "district_hint": "Warszawa, Praga-Południe, Gocławek",
+   "lat": 52.2368,
+   "lng": 21.1142,
+   "approx_m": 0,
+   "date_created": "2026-12-01T14:15:11+00:00",
+   "agency": "Agnes Nieruchomości",
+   "private_owner": false,
+   "photo": null,
+   "photos": [],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": true,
+   "commission_evidence": "ogłoszenie biura: Agnes Nieruchomości",
+   "detail_ok": true,
+   "label": "Otodom",
+   "total": 3000.0,
+   "area_label": "Praga-Południe · Grochów-Południowy",
+   "zone": "praga_poludnie",
+   "star": false,
+   "approx": false,
+   "stations": [
+    "🚆 Gocławek 1270 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "ok",
+   "reason": null,
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "last_seen": "2026-12-02T15:05:05+01:00",
+   "missing": 0,
+   "active": true,
+   "group": "otodom-ID4EcZN"
+  },
+  "otodom-ID46EYH": {
+   "source": "otodom",
+   "source_id": "ID46EYH",
+   "url": "https://www.otodom.pl/pl/oferta/saska-kepa-lokal-wylacznie-na-biuro-studio-agencje-ID46EYH",
+   "title": "SASKA KĘPA lokal wyłącznie na biuro studio agencję",
+   "price": 4000.0,
+   "rent": null,
+   "rent_evidence": null,
+   "area": 74.0,
+   "rooms": 4,
+   "floor": "1",
+   "street": "ul. Zakopiańska",
+   "district_hint": "Warszawa, Praga-Południe, Saska Kępa",
+   "lat": 52.22967,
+   "lng": 21.054747,
+   "approx_m": 0,
+   "date_created": "2020-07-07T10:53:22+00:00",
+   "agency": null,
+   "private_owner": false,
+   "photo": null,
+   "photos": [],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": true,
+   "commission_evidence": "ogłoszenie biura",
+   "detail_ok": true,
+   "label": "Otodom",
+   "total": 4000.0,
+   "area_label": "Praga-Południe · Saska Kępa",
+   "zone": "praga_poludnie",
+   "star": false,
+   "approx": false,
+   "stations": [
+    "🚆 Stadion 1830 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "ok",
+   "reason": null,
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "last_seen": "2026-12-02T15:05:05+01:00",
+   "missing": 0,
+   "active": true,
+   "group": "otodom-ID46EYH"
+  },
+  "otodom-ID4Efdp": {
+   "source": "otodom",
+   "source_id": "ID4Efdp",
+   "url": "https://www.otodom.pl/pl/oferta/apartament-55m2-na-pradze-polnoc-stalowa-27-ID4Efdp",
+   "title": "!!! Apartament (55m2) na Pradze Północ, Stalowa 27",
+   "price": 3300.0,
+   "rent": 800.0,
+   "rent_evidence": "…KOSZTY: czynsz najmu: 3300 zł czynsz administracyjny: 800 zł media: wg. liczników zwrotna kaucja 500…",
+   "area": 55.0,
+   "rooms": 3,
+   "floor": "4",
+   "street": "Stalowa",
+   "district_hint": "Warszawa, Praga-Północ, Nowa Praga",
+   "lat": 52.259903,
+   "lng": 21.040037,
+   "approx_m": 0,
+   "date_created": "2026-12-02T10:05:04+00:00",
+   "agency": "FIESTA Nieruchomości",
+   "private_owner": false,
+   "photo": null,
+   "photos": [],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": true,
+   "commission_evidence": "…27 OFERTA AGENCJI, POBIERAMY PROWIZJĘ OD NAJEMCY. Oferujemy do najmu trzypoko…",
+   "detail_ok": true,
+   "label": "Otodom",
+   "total": 4100.0,
+   "area_label": "Praga-Północ · Nowa Praga",
+   "zone": "praga_polnoc",
+   "star": false,
+   "approx": false,
+   "stations": [
+    "🚆 Wileńska 460 m",
+    "🚇 Szwedzka 470 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "ok",
+   "reason": null,
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "last_seen": "2026-12-02T15:05:05+01:00",
+   "missing": 0,
+   "active": true,
+   "group": "otodom-ID4Efdp"
+  },
+  "otodom-ID4EfcZ": {
+   "source": "otodom",
+   "source_id": "ID4EfcZ",
+   "url": "https://www.otodom.pl/pl/oferta/praga-polnoc-ul-letnia-55-m-2-pokoje-balkon-parking-metro-ID4EfcZ",
+   "title": "Praga-Północ, ul.Letnia, 55 m²,2 Pokoje,Balkon,Parking,Metro",
+   "price": 2200.0,
+   "rent": 1100.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 55.0,
+   "rooms": 2,
+   "floor": "2",
+   "street": "ul. Letnia",
+   "district_hint": "Warszawa, Praga-Północ, Nowa Praga",
+   "lat": 52.26584,
+   "lng": 21.039522,
+   "approx_m": 0,
+   "date_created": "2026-12-02T09:59:23+00:00",
+   "agency": "Braun Place Dariusz Braun",
+   "private_owner": false,
+   "photo": null,
+   "photos": [],
+   "pets": "tak",
+   "pets_evidence": "…entów. Dodatkowym atutem jest możliwość zamieszkania ze zwierzętami. WARUNKI NAJMU: Czynsz Najmu: 2 20…",
+   "commission": true,
+   "commission_evidence": "ogłoszenie biura: Braun Place Dariusz Braun",
+   "detail_ok": true,
+   "label": "Otodom",
+   "total": 3300.0,
+   "area_label": "Praga-Północ · Nowa Praga",
+   "zone": "praga_polnoc",
+   "star": false,
+   "approx": false,
+   "stations": [
+    "🚇 Szwedzka 450 m",
+    "🚆 Targówek 850 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "ok",
+   "reason": null,
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "last_seen": "2026-12-02T15:05:05+01:00",
+   "missing": 0,
+   "active": true,
+   "group": "otodom-ID4EfcZ"
+  },
+  "otodom-ID4vdSh": {
+   "source": "otodom",
+   "source_id": "ID4vdSh",
+   "url": "https://www.otodom.pl/pl/oferta/przestronne-3-pokojowe-mieszkanie-w-sercu-starej-pragi-ID4vdSh",
+   "title": "Przestronne 3 pokojowe mieszkanie w sercu starej pragi",
+   "price": 4500.0,
+   "rent": 1300.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 71.0,
+   "rooms": 3,
+   "floor": "6",
+   "street": "ul. Ząbkowska",
+   "district_hint": "Warszawa, Praga-Północ, Stara Praga",
+   "lat": null,
+   "lng": null,
+   "approx_m": 0,
+   "date_created": "2025-05-04T20:47:17+00:00",
+   "agency": null,
+   "private_owner": true,
+   "photo": null,
+   "photos": [],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": null,
+   "commission_evidence": null,
+   "detail_ok": false,
+   "label": "Otodom",
+   "status": "odrzucona",
+   "reason": "cena/metraż z listy",
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "last_seen": "2026-12-02T15:05:05+01:00",
+   "missing": 0,
+   "active": true
+  },
+  "otodom-ID4q8g1": {
+   "source": "otodom",
+   "source_id": "ID4q8g1",
+   "url": "https://www.otodom.pl/pl/oferta/klimatyczne-mieszkanie-w-kamienicy-przy-zabkowskie-ID4q8g1",
+   "title": "Klimatyczne mieszkanie w kamienicy przy Ząbkowskie",
+   "price": 4200.0,
+   "rent": 520.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 57.0,
+   "rooms": 2,
+   "floor": "2",
+   "street": null,
+   "district_hint": "Warszawa, Praga-Północ, Stara Praga",
+   "lat": 52.254223,
+   "lng": 21.043705,
+   "approx_m": 0,
+   "date_created": "2024-04-15T11:56:14+00:00",
+   "agency": null,
+   "private_owner": true,
+   "photo": null,
+   "photos": [],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": false,
+   "commission_evidence": "ogłoszenie prywatne",
+   "detail_ok": true,
+   "label": "Otodom",
+   "total": 4720.0,
+   "area_label": "Praga-Północ · Stara Praga",
+   "zone": "praga_polnoc",
+   "star": false,
+   "approx": false,
+   "stations": [
+    "🚆 Wileńska 390 m",
+    "🚇 Dworzec Wileński 510 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "ok",
+   "reason": null,
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "last_seen": "2026-12-02T15:05:05+01:00",
+   "missing": 0,
+   "active": true,
+   "group": "otodom-ID4q8g1"
+  },
+  "otodom-ID47eWx": {
+   "source": "otodom",
+   "source_id": "ID47eWx",
+   "url": "https://www.otodom.pl/pl/oferta/apartament-3-pokoje-garaz-port-praski-ID47eWx",
+   "title": "Apartament 3-pokoje | garaż | Port Praski |",
+   "price": 5500.0,
+   "rent": 1200.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 64.0,
+   "rooms": 3,
+   "floor": "1",
+   "street": "Port Praski",
+   "district_hint": "Warszawa, Praga-Północ, Stara Praga",
+   "lat": null,
+   "lng": null,
+   "approx_m": 500,
+   "date_created": "2020-08-15T12:06:05+00:00",
+   "agency": null,
+   "private_owner": true,
+   "photo": null,
+   "photos": [],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": null,
+   "commission_evidence": null,
+   "detail_ok": false,
+   "label": "Otodom",
+   "status": "odrzucona",
+   "reason": "cena/metraż z listy",
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "last_seen": "2026-12-02T15:05:05+01:00",
+   "missing": 0,
+   "active": true
+  },
+  "otodom-ID4ynNf": {
+   "source": "otodom",
+   "source_id": "ID4ynNf",
+   "url": "https://www.otodom.pl/pl/oferta/przestronne-mieszkanie-po-remoncie-3-pokojowe-60m-ID4ynNf",
+   "title": "Przestronne mieszkanie po remoncie 3-pokojowe * 60m²",
+   "price": 3600.0,
+   "rent": 1200.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 60.0,
+   "rooms": 3,
+   "floor": "5",
+   "street": "ul. Krasnobrodzka",
+   "district_hint": "Warszawa, Targówek, Bródno-Podgrodzie",
+   "lat": 52.299835,
+   "lng": 21.041489,
+   "approx_m": 0,
+   "date_created": "2025-10-01T09:29:42+00:00",
+   "agency": null,
+   "private_owner": true,
+   "photo": null,
+   "photos": [],
+   "pets": "nie",
+   "pets_evidence": "…rotna: jednomiesięczny czynsz Nie akceptujemy zwierząt, palenie w mieszkaniu zabronione Pros…",
+   "commission": false,
+   "commission_evidence": "ogłoszenie prywatne",
+   "detail_ok": true,
+   "label": "Otodom",
+   "total": 4800.0,
+   "area_label": null,
+   "zone": null,
+   "star": false,
+   "approx": false,
+   "stations": [
+    "🚇 Kondratowicza 940 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "odrzucona",
+   "reason": "Targówek (nie Mieszkaniowy): stacja Zacisze-Wilno 3581 m",
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "last_seen": "2026-12-02T15:05:05+01:00",
+   "missing": 0,
+   "active": true
+  },
+  "otodom-ID4EfG6": {
+   "source": "otodom",
+   "source_id": "ID4EfG6",
+   "url": "https://www.otodom.pl/pl/oferta/przestronne-mieszkanie-z-balkonem-metro-imielin-ID4EfG6",
+   "title": "Przestronne mieszkanie z balkonem Metro Imielin",
+   "price": 4000.0,
+   "rent": 1060.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 66.0,
+   "rooms": 2,
+   "floor": "1",
+   "street": "Al. Komisji Edukacji Narodowej",
+   "district_hint": "Warszawa, Ursynów, Ursynów-Centrum",
+   "lat": 52.146774,
+   "lng": 21.050081,
+   "approx_m": 0,
+   "date_created": "2026-12-02T14:02:40+00:00",
+   "agency": "MAXON Nieruchomości",
+   "private_owner": false,
+   "photo": null,
+   "photos": [],
+   "pets": "nie",
+   "pets_evidence": "…epalących preferowani najemcy bez zwierząt Mieszkanie mieści się na Osiedlu \"Pod…",
+   "commission": true,
+   "commission_evidence": "ogłoszenie biura: MAXON Nieruchomości",
+   "detail_ok": true,
+   "label": "Otodom",
+   "total": 5060.0,
+   "area_label": "Ursynów · Wysoki Ursynów",
+   "zone": "ursynow",
+   "star": false,
+   "approx": false,
+   "stations": [
+    "🚇 Imielin 280 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "ok",
+   "reason": null,
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "last_seen": "2026-12-02T15:05:05+01:00",
+   "missing": 0,
+   "active": true,
+   "group": "otodom-ID4EfG6"
+  },
+  "otodom-ID4EfEH": {
+   "source": "otodom",
+   "source_id": "ID4EfEH",
+   "url": "https://www.otodom.pl/pl/oferta/apartament-teodorowicza-wilanow-ID4EfEH",
+   "title": "Apartament Teodorowicza Wilanów",
+   "price": 4200.0,
+   "rent": 1200.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 60.5,
+   "rooms": 3,
+   "floor": "2",
+   "street": "abp. Józefa Teodorowicza",
+   "district_hint": "Warszawa, Ursynów, Las Kabacki",
+   "lat": 52.121727,
+   "lng": 21.037073,
+   "approx_m": 0,
+   "date_created": "2026-12-02T13:46:17+00:00",
+   "agency": "WESTATE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+   "private_owner": false,
+   "photo": null,
+   "photos": [],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": true,
+   "commission_evidence": "ogłoszenie biura: WESTATE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+   "detail_ok": true,
+   "label": "Otodom",
+   "total": 5400.0,
+   "area_label": null,
+   "zone": null,
+   "star": false,
+   "approx": false,
+   "stations": [
+    "🚇 Kabaty 2200 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "odrzucona",
+   "reason": "Ursynów: metro 2204 m (limit 500 m)",
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "last_seen": "2026-12-02T15:05:05+01:00",
+   "missing": 0,
+   "active": true
+  },
+  "otodom-ID4EfpZ": {
+   "source": "otodom",
+   "source_id": "ID4EfpZ",
+   "url": "https://www.otodom.pl/pl/oferta/ursynow-3-pokoje-z-tarasem-klimatyzacja-i-miejscem-w-garazu-ID4EfpZ",
+   "title": "Ursynów – 3 pokoje z tarasem, klimatyzacją i miejscem w garażu",
+   "price": 3800.0,
+   "rent": 680.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 56.1,
+   "rooms": 3,
+   "floor": "2",
+   "street": "ul. Filipiny Płaskowickiej",
+   "district_hint": "Warszawa, Ursynów, Natolin",
+   "lat": 52.14147,
+   "lng": 21.042053,
+   "approx_m": 0,
+   "date_created": "2026-12-02T11:44:10+00:00",
+   "agency": null,
+   "private_owner": true,
+   "photo": null,
+   "photos": [],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": false,
+   "commission_evidence": "ogłoszenie prywatne",
+   "detail_ok": true,
+   "label": "Otodom",
+   "total": 4480.0,
+   "area_label": null,
+   "zone": null,
+   "star": false,
+   "approx": false,
+   "stations": [
+    "🚇 Imielin 850 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "odrzucona",
+   "reason": "Ursynów: metro 852 m (limit 500 m)",
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "last_seen": "2026-12-02T15:05:05+01:00",
+   "missing": 0,
+   "active": true
+  },
+  "otodom-ID4Efer": {
+   "source": "otodom",
+   "source_id": "ID4Efer",
+   "url": "https://www.otodom.pl/pl/oferta/3-pokojowe-mieszkanie-klobucka-ursynow-mokotow-garaz-ID4Efer",
+   "title": "3-pokojowe mieszkanie | Kłobucka, Ursynów / Mokotów | Garaż",
+   "price": 4400.0,
+   "rent": 1200.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 58.0,
+   "rooms": 3,
+   "floor": "4",
+   "street": "ul. Kłobucka",
+   "district_hint": "Warszawa, Ursynów, Wyczółki",
+   "lat": null,
+   "lng": null,
+   "approx_m": 0,
+   "date_created": "2026-12-02T10:12:29+00:00",
+   "agency": null,
+   "private_owner": true,
+   "photo": null,
+   "photos": [],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": null,
+   "commission_evidence": null,
+   "detail_ok": false,
+   "label": "Otodom",
+   "status": "odrzucona",
+   "reason": "cena/metraż z listy",
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "last_seen": "2026-12-02T15:05:05+01:00",
+   "missing": 0,
+   "active": true
+  },
+  "otodom-ID4Eeyv": {
+   "source": "otodom",
+   "source_id": "ID4Eeyv",
+   "url": "https://www.otodom.pl/pl/oferta/wynajem-atrakcyjne-3-pokoje-na-natolinie-ID4Eeyv",
+   "title": "Wynajem, atrakcyjne 3 pokoje na Natolinie",
+   "price": 4400.0,
+   "rent": null,
+   "rent_evidence": null,
+   "area": 75.0,
+   "rooms": 3,
+   "floor": "1",
+   "street": "ul. Stryjeńskich",
+   "district_hint": "Warszawa, Ursynów, Kabaty",
+   "lat": 52.13376,
+   "lng": 21.055838,
+   "approx_m": 0,
+   "date_created": "2026-12-01T14:17:40+00:00",
+   "agency": "Mościcki Nieruchomości",
+   "private_owner": false,
+   "photo": null,
+   "photos": [],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": true,
+   "commission_evidence": "ogłoszenie biura: Mościcki Nieruchomości",
+   "detail_ok": true,
+   "label": "Otodom",
+   "total": 4400.0,
+   "area_label": null,
+   "zone": null,
+   "star": false,
+   "approx": false,
+   "stations": [
+    "🚇 Kabaty 570 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "odrzucona",
+   "reason": "Ursynów: metro 572 m (limit 500 m)",
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "last_seen": "2026-12-02T15:05:05+01:00",
+   "missing": 0,
+   "active": true
+  },
+  "otodom-ID4EevT": {
+   "source": "otodom",
+   "source_id": "ID4EevT",
+   "url": "https://www.otodom.pl/pl/oferta/2-pokoje-z-oddzielna-kuchnia-klimatyzacja-panorama-warszawy-garaz-ID4EevT",
+   "title": "2 pokoje z oddzielną kuchnią| Klimatyzacja | Panorama Warszawy | Garaż",
+   "price": 3800.0,
+   "rent": 1377.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 55.0,
+   "rooms": 2,
+   "floor": "10",
+   "street": null,
+   "district_hint": "Warszawa, Ursynów, Pyry",
+   "lat": 52.13785,
+   "lng": 21.02912,
+   "approx_m": 0,
+   "date_created": "2026-12-01T14:01:11+00:00",
+   "agency": null,
+   "private_owner": true,
+   "photo": null,
+   "photos": [],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": false,
+   "commission_evidence": "ogłoszenie prywatne",
+   "detail_ok": true,
+   "label": "Otodom",
+   "total": 5177.0,
+   "area_label": null,
+   "zone": null,
+   "star": false,
+   "approx": false,
+   "stations": [
+    "🚇 Imielin 1700 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "odrzucona",
+   "reason": "Ursynów: metro 1697 m (limit 500 m)",
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "last_seen": "2026-12-02T15:05:05+01:00",
+   "missing": 0,
+   "active": true
+  },
+  "otodom-ID4EeU6": {
+   "source": "otodom",
+   "source_id": "ID4EeU6",
+   "url": "https://www.otodom.pl/pl/oferta/praga-poludnie-54m2-2-oddzielne-pokoje-wolne-od-stycznia-ID4EeU6",
+   "title": "Praga Południe-54m2-2 oddzielne pokoje-wolne od stycznia",
+   "price": 3000.0,
+   "rent": 1060.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 54.0,
+   "rooms": 2,
+   "floor": "2",
+   "street": "ul. Korkowa",
+   "district_hint": "Warszawa, Wawer, Marysin Wawerski",
+   "lat": 52.23649,
+   "lng": 21.138191,
+   "approx_m": 0,
+   "date_created": "2026-12-01T19:41:30+00:00",
+   "agency": "Damian Żygoń InSpace",
+   "private_owner": false,
+   "photo": null,
+   "photos": [],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": true,
+   "commission_evidence": "…ieramy od Najemcy jednorazową prowizję w wysokości 50% jednomiesięcznego całeg…",
+   "detail_ok": true,
+   "label": "Otodom",
+   "total": 4060.0,
+   "area_label": "Wawer · Marysin Wawerski",
+   "zone": "kolej",
+   "star": false,
+   "approx": false,
+   "stations": [
+    "🚆 Gocławek 450 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "ok",
+   "reason": null,
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "last_seen": "2026-12-02T15:05:05+01:00",
+   "missing": 0,
+   "active": true,
+   "group": "otodom-ID4EeU6"
+  },
+  "otodom-ID4tgx6": {
+   "source": "otodom",
+   "source_id": "ID4tgx6",
+   "url": "https://www.otodom.pl/pl/oferta/5-pokoi-jasne-po-remoncie-10-min-od-stacji-pkp-ID4tgx6",
+   "title": "5 pokoi / jasne / po remoncie / 10 min od stacji PKP",
+   "price": 5500.0,
+   "rent": 770.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 113.5,
+   "rooms": 5,
+   "floor": "3",
+   "street": "Polna 42c",
+   "district_hint": "otwocki, Józefów",
+   "lat": null,
+   "lng": null,
+   "approx_m": 0,
+   "date_created": "2024-11-02T10:23:10+00:00",
+   "agency": null,
+   "private_owner": false,
+   "photo": null,
+   "photos": [],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": null,
+   "commission_evidence": null,
+   "detail_ok": false,
+   "label": "Otodom",
+   "status": "odrzucona",
+   "reason": "cena/metraż z listy",
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "last_seen": "2026-12-02T15:05:05+01:00",
+   "missing": 0,
+   "active": true
+  },
+  "morizon-mzn2048475216": {
+   "source": "morizon",
+   "source_id": "mzn2048475216",
+   "url": "https://www.morizon.pl/oferta/wynajem-mieszkanie-warszawa-praga-polnoc-stalowa-55m2-mzn2048475216",
+   "title": "!!! Apartament (55m2) na Pradze Północ, Stalowa 27",
+   "price": 3300.0,
+   "rent": 800.0,
+   "rent_evidence": "…KOSZTY: czynsz najmu: 3300 zł czynsz administracyjny: 800 zł media: wg. liczników zwrotna kaucja 500…",
+   "area": 55.0,
+   "rooms": 3,
+   "floor": "4/6",
+   "street": "Stalowa",
+   "district_hint": "Warszawa, Praga-Północ",
+   "lat": 52.26184816096699,
+   "lng": 21.044883110230558,
+   "approx_m": 1500,
+   "date_created": "2026-12-02",
+   "agency": "FIESTA ZN Sp. z o.o.",
+   "private_owner": false,
+   "photo": "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/5e/08/49881959_1684404329_mieszkanie-warszawa-praga-polnoc-ul-stalowa.jpg",
+   "photos": [
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/5e/08/49881959_1684404329_mieszkanie-warszawa-praga-polnoc-ul-stalowa.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/5e/08/49881959_1684404335_mieszkanie-warszawa-praga-polnoc-ul-stalowa.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/5e/08/49881959_1684404343_mieszkanie-warszawa-praga-polnoc-ul-stalowa.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/5e/08/49881959_1684404351_mieszkanie-warszawa-praga-polnoc-ul-stalowa.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/5e/08/49881959_1684404359_mieszkanie-warszawa-praga-polnoc-ul-stalowa.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/5e/08/49881959_1684404365_mieszkanie-warszawa-praga-polnoc-ul-stalowa.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/5e/08/49881959_1684404371_mieszkanie-warszawa-praga-polnoc-ul-stalowa.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/5e/08/49881959_1684404381_mieszkanie-warszawa-praga-polnoc-ul-stalowa.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/5e/08/49881959_1684404383_mieszkanie-warszawa-praga-polnoc-ul-stalowa.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/5e/08/49881959_1684404387_mieszkanie-warszawa-praga-polnoc-ul-stalowa.jpg"
+   ],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": true,
+   "commission_evidence": "…27 OFERTA AGENCJI, POBIERAMY PROWIZJĘ OD NAJEMCY. Oferujemy do najmu trzypoko…",
+   "detail_ok": true,
+   "label": "Morizon",
+   "total": 4100.0,
+   "area_label": "Praga-Północ · Nowa Praga",
+   "zone": "praga_polnoc",
+   "star": false,
+   "approx": true,
+   "stations": [
+    "🚇 Szwedzka ~140 m",
+    "🚆 Targówek ~540 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "ok",
+   "reason": null,
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "last_seen": "2026-12-02T15:05:05+01:00",
+   "missing": 0,
+   "active": true,
+   "group": "otodom-ID4Efdp"
+  },
+  "morizon-mzn2048475356": {
+   "source": "morizon",
+   "source_id": "mzn2048475356",
+   "url": "https://www.morizon.pl/oferta/wynajem-mieszkanie-warszawa-mokotow-rajska-58m2-mzn2048475356",
+   "title": "Przepiękne mieszkanie na Marinie Mokotów",
+   "price": 4110.0,
+   "rent": 1390.0,
+   "rent_evidence": "…e. Miejsce postojowe w cenie! Czynsz administracyjny 1.390 PLN Atuty nieruchomości: - świetna lokaliza…",
+   "area": 58.0,
+   "rooms": 2,
+   "floor": "3/3",
+   "street": "Rajska",
+   "district_hint": "Warszawa, Mokotów",
+   "lat": 52.19196250243076,
+   "lng": 20.98912476444158,
+   "approx_m": 1500,
+   "date_created": "2026-12-02",
+   "agency": "Hampton Home Nieruchomości",
+   "private_owner": false,
+   "photo": "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/67/87/49882413_1684452119_mieszkanie-warszawa-mokotow-ul-rajska.jpg",
+   "photos": [
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/67/87/49882413_1684452119_mieszkanie-warszawa-mokotow-ul-rajska.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/67/87/49882413_1684452125_mieszkanie-warszawa-mokotow-ul-rajska.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/67/87/49882413_1684452133_mieszkanie-warszawa-mokotow-ul-rajska.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/67/87/49882413_1684452137_mieszkanie-warszawa-mokotow-ul-rajska.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/67/87/49882413_1684452143_mieszkanie-warszawa-mokotow-ul-rajska.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/67/87/49882413_1684452147_mieszkanie-warszawa-mokotow-ul-rajska.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/67/87/49882413_1684452153_mieszkanie-warszawa-mokotow-ul-rajska.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/67/87/49882413_1684452157_mieszkanie-warszawa-mokotow-ul-rajska.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/67/87/49882413_1684452161_mieszkanie-warszawa-mokotow-ul-rajska.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/67/87/49882413_1684452165_mieszkanie-warszawa-mokotow-ul-rajska.jpg"
+   ],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": true,
+   "commission_evidence": "…obiera wynagrodzenie w formie prowizji. Dla Państwa wygody odbieramy telefony…",
+   "detail_ok": true,
+   "label": "Morizon",
+   "total": 5500.0,
+   "area_label": null,
+   "zone": null,
+   "star": false,
+   "approx": true,
+   "stations": [
+    "🚆 Żwirki i Wigury ~620 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "odrzucona",
+   "reason": "poza lokalizacjami: Mokotów, Warszawa, Warszawa",
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "last_seen": "2026-12-02T15:05:05+01:00",
+   "missing": 0,
+   "active": true
+  },
+  "morizon-mzn2048471646": {
+   "source": "morizon",
+   "source_id": "mzn2048471646",
+   "url": "https://www.morizon.pl/oferta/wynajem-mieszkanie-warszawa-ursynow-ekologiczna-76m2-mzn2048471646",
+   "title": "Miejsce w garażu podziemnym w cenie",
+   "price": 4370.0,
+   "rent": 1870.0,
+   "rent_evidence": "…z najmu 2500 zł miesięcznie - czynsz administracyjny 1870 zł - prąd i gaz rozliczany na podstawie f…",
+   "area": 76.8,
+   "rooms": 3,
+   "floor": "1/4",
+   "street": "Ekologiczna",
+   "district_hint": "Warszawa, Ursynów, Kabaty",
+   "lat": 52.12981838738821,
+   "lng": 21.059977100468984,
+   "approx_m": 1500,
+   "date_created": "2026-12-01",
+   "agency": "KORAB Biuro Nieruchomości Warszawa Łomianki",
+   "private_owner": false,
+   "photo": "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/5d/5d/49872825_1683321009_mieszkanie-warszawa-kabaty-ul-ekologiczna.jpg",
+   "photos": [
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/5d/5d/49872825_1683321009_mieszkanie-warszawa-kabaty-ul-ekologiczna.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/5d/5d/49872825_1683321041_mieszkanie-warszawa-kabaty-ul-ekologiczna.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/5d/5d/49872825_1683321057_mieszkanie-warszawa-kabaty-ul-ekologiczna.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/5d/5d/49872825_1683321061_mieszkanie-warszawa-kabaty-ul-ekologiczna.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/5d/5d/49872825_1683321063_mieszkanie-warszawa-kabaty-ul-ekologiczna.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/5d/5d/49872825_1683321065_mieszkanie-warszawa-kabaty-ul-ekologiczna.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/5d/5d/49872825_1683321073_mieszkanie-warszawa-kabaty-ul-ekologiczna.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/5d/5d/49872825_1683321095_mieszkanie-warszawa-kabaty-ul-ekologiczna.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/5d/5d/49872825_1683321107_mieszkanie-warszawa-kabaty-ul-ekologiczna.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/5d/5d/49872825_1683321133_mieszkanie-warszawa-kabaty-ul-ekologiczna.jpg"
+   ],
+   "pets": "nie",
+   "pets_evidence": "…od zaraz! - dla niepalących - bez zwierząt Zapraszam na prezentację. Zadzwoń, za…",
+   "commission": true,
+   "commission_evidence": "ogłoszenie biura: KORAB Biuro Nieruchomości Warszawa Łomianki",
+   "detail_ok": true,
+   "label": "Morizon",
+   "total": 6240.0,
+   "area_label": "Ursynów · Kabaty",
+   "zone": "ursynow",
+   "star": false,
+   "approx": true,
+   "stations": [
+    "🚇 Kabaty ~410 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "odrzucona",
+   "reason": "koszt 6240 zł",
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "last_seen": "2026-12-02T15:05:05+01:00",
+   "missing": 0,
+   "active": true
+  },
+  "domiporta-157030749": {
+   "source": "domiporta",
+   "source_id": "157030749",
+   "url": "https://www.domiporta.pl/nieruchomosci/wynajme-mieszkanie-dwupokojowe-warszawa-praga-poludnie-grochowska-55m2/157030749",
+   "title": "mieszkanie na wynajem 55m2 mieszkanie Warszawa, Praga-Południe, Grochowska",
+   "price": 3850.0,
+   "rent": 870.0,
+   "rent_evidence": "pole „czynsz” w Domiporcie",
+   "area": 55.0,
+   "rooms": 2,
+   "floor": null,
+   "street": "Grochowska",
+   "district_hint": "Praga-Południe",
+   "lat": 52.2462625,
+   "lng": 21.0560374,
+   "approx_m": 1500,
+   "date_created": "2026-12-01",
+   "agency": "OPTYMIST NIERUCHOMOŚCI",
+   "private_owner": false,
+   "photo": "https://galeria.domiporta.pl/pictures/small/15/76/05/0576e0071a2a7ec024f8e8f97ecb5612f9f45635/wynajme-mieszkanie-warszawa-praga-poludnie.jpg",
+   "photos": [
+    "https://galeria.domiporta.pl/pictures/big/15/76/05/0576e0071a2a7ec024f8e8f97ecb5612f9f45635/wynajme-mieszkanie-warszawa-praga-poludnie.jpg",
+    "https://galeria.domiporta.pl/pictures/big/11/45/a8/a845a5f08db0aeecca9f0f73baed83bfae387e41/wynajme-mieszkanie-warszawa-praga-poludnie.jpg",
+    "https://galeria.domiporta.pl/pictures/big/14/0d/92/920d4dd821f8fc524b4b944c2a404845fbf49e64/wynajme-mieszkanie-warszawa-praga-poludnie.jpg",
+    "https://galeria.domiporta.pl/pictures/big/18/14/49/4914813925b83422c37b8e4fac35d4f0caa0eeff/wynajme-mieszkanie-warszawa-praga-poludnie.jpg",
+    "https://galeria.domiporta.pl/pictures/big/15/13/7b/7b13e9a1d26ca4b1ff7a59fd4e8a01fc55022014/wynajme-mieszkanie-warszawa-praga-poludnie.jpg",
+    "https://galeria.domiporta.pl/pictures/big/11/af/a8/a8af1f358eabcb78cc651406ba74d7f4018c17dc/wynajme-mieszkanie-warszawa-praga-poludnie.jpg",
+    "https://galeria.domiporta.pl/pictures/big/16/c9/23/23c9f12072bba081272ed4705f7ecff8c8b98dd2/wynajme-mieszkanie-warszawa-praga-poludnie.jpg",
+    "https://galeria.domiporta.pl/pictures/big/15/72/5b/5b7257618417d0158163b2dc44871370c67e986a/wynajme-mieszkanie-warszawa-praga-poludnie.jpg"
+   ],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": true,
+   "commission_evidence": "…ieramy wynagrodzenie w formie prowizji. Oferta wysłana z programu dla biur ni…",
+   "detail_ok": true,
+   "label": "Domiporta",
+   "total": 4720.0,
+   "area_label": "Praga-Południe · Kamionek",
+   "zone": "praga_poludnie",
+   "star": true,
+   "approx": true,
+   "stations": [
+    "🚆 Wschodnia ~640 m",
+    "🚇 Stadion Narodowy ~860 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "ok",
+   "reason": null,
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "last_seen": "2026-12-02T15:05:05+01:00",
+   "missing": 0,
+   "active": true,
+   "group": "otodom-ID4DZpK"
+  },
+  "domiporta-157031627": {
+   "source": "domiporta",
+   "source_id": "157031627",
+   "url": "https://www.domiporta.pl/nieruchomosci/wynajme-mieszkanie-trzypokojowe-warszawa-praga-polnoc-stalowa-55m2/157031627",
+   "title": "mieszkanie na wynajem 55m2 mieszkanie Warszawa, Praga-Północ, Stalowa",
+   "price": 3300.0,
+   "rent": 800.0,
+   "rent_evidence": "…KOSZTY: czynsz najmu: 3300 zł czynsz administracyjny: 800 zł media: wg. liczników zwrotna kaucja 500…",
+   "area": 55.0,
+   "rooms": 3,
+   "floor": null,
+   "street": "Stalowa",
+   "district_hint": "Praga-Północ",
+   "lat": 52.26184816096699,
+   "lng": 21.044883110230558,
+   "approx_m": 1500,
+   "date_created": "2026-12-02",
+   "agency": "Fiesta Nieruchomości",
+   "private_owner": false,
+   "photo": "https://galeria.domiporta.pl/pictures/small/11/ac/a0/a0ac13271a9e128e6b46ee7dc1e616a905097afb/wynajme-mieszkanie-warszawa-praga-polnoc.jpg",
+   "photos": [
+    "https://galeria.domiporta.pl/pictures/big/11/ac/a0/a0ac13271a9e128e6b46ee7dc1e616a905097afb/wynajme-mieszkanie-warszawa-praga-polnoc.jpg",
+    "https://galeria.domiporta.pl/pictures/big/11/26/1f/1f26a0fadfedaeebcc862137113b8ede9f9369c3/wynajme-mieszkanie-warszawa-praga-polnoc.jpg",
+    "https://galeria.domiporta.pl/pictures/big/11/53/ed/ed53aeaa2be466151594b04a24260bfa34f3e03a/wynajme-mieszkanie-warszawa-praga-polnoc.jpg",
+    "https://galeria.domiporta.pl/pictures/big/14/25/d5/d525df973975d69747756ad87efc2b82d9105497/wynajme-mieszkanie-warszawa-praga-polnoc.jpg",
+    "https://galeria.domiporta.pl/pictures/big/19/90/c9/c9909b692924a4c42e75f9c74b6898a2b0420d76/wynajme-mieszkanie-warszawa-praga-polnoc.jpg",
+    "https://galeria.domiporta.pl/pictures/big/14/b4/45/45b4da0e56a0418ddbe97b3233b44ab828f43e1f/wynajme-mieszkanie-warszawa-praga-polnoc.jpg",
+    "https://galeria.domiporta.pl/pictures/big/12/db/9a/9adbbe3e708458ec18b13e4ff5dfe0a6fdc8ecff/wynajme-mieszkanie-warszawa-praga-polnoc.jpg",
+    "https://galeria.domiporta.pl/pictures/big/13/8d/d3/d38dc0dd9d74680b3d7bd7c9f20733d361d7cab9/wynajme-mieszkanie-warszawa-praga-polnoc.jpg",
+    "https://galeria.domiporta.pl/pictures/big/12/1e/bb/bb1e292a243de26510592c7f3fedeb32b1acad1e/wynajme-mieszkanie-warszawa-praga-polnoc.jpg",
+    "https://galeria.domiporta.pl/pictures/big/12/16/ed/ed16b9752f757d7004f35a0f37dafe92d2d89ec2/wynajme-mieszkanie-warszawa-praga-polnoc.jpg"
+   ],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": true,
+   "commission_evidence": "…owa OFERTA AGENCJI, POBIERAMY PROWIZJĘ OD NAJEMCY. Oferujemy do najmu trzypoko…",
+   "detail_ok": true,
+   "label": "Domiporta",
+   "total": 4100.0,
+   "area_label": "Praga-Północ · Nowa Praga",
+   "zone": "praga_polnoc",
+   "star": false,
+   "approx": true,
+   "stations": [
+    "🚇 Szwedzka ~140 m",
+    "🚆 Targówek ~540 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "ok",
+   "reason": null,
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "last_seen": "2026-12-02T15:05:05+01:00",
+   "missing": 0,
+   "active": true,
+   "group": "otodom-ID4Efdp"
+  },
+  "domiporta-157031263": {
+   "source": "domiporta",
+   "source_id": "157031263",
+   "url": "https://www.domiporta.pl/nieruchomosci/wynajme-mieszkanie-dwupokojowe-warszawa-mokotow-jana-pawla-woronicza-59m2/157031263",
+   "title": "mieszkanie na wynajem 59m2 mieszkanie Warszawa, Mokotów, Jana Pawła Woronicza",
+   "price": 4400.0,
+   "rent": 900.0,
+   "rent_evidence": "pole „czynsz” w Domiporcie",
+   "area": 59.0,
+   "rooms": 2,
+   "floor": null,
+   "street": "Jana Pawła Woronicza",
+   "district_hint": "Mokotów",
+   "lat": 52.1891779,
+   "lng": 21.0176652,
+   "approx_m": 1500,
+   "date_created": "2026-12-02",
+   "agency": "Randall Investments",
+   "private_owner": false,
+   "photo": "https://galeria.domiporta.pl/pictures/small/16/aa/9e/9eaa68517acbac45ec1d3f544a98468e97686075/wynajme-mieszkanie-warszawa-mokotow.jpg",
+   "photos": [
+    "https://galeria.domiporta.pl/pictures/big/16/aa/9e/9eaa68517acbac45ec1d3f544a98468e97686075/wynajme-mieszkanie-warszawa-mokotow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/15/1c/35/351ce527fc9792e2503264cba56476ae57425a10/wynajme-mieszkanie-warszawa-mokotow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/11/4a/19/194a1e5df52fd2cc486e499e64447a2888f8201a/wynajme-mieszkanie-warszawa-mokotow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/11/cd/a6/a6cda9ae228d9ca468670d3a67a79ad77996960b/wynajme-mieszkanie-warszawa-mokotow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/12/de/f7/f7de23eb68829473d4c7468d354e336ebcc13a5c/wynajme-mieszkanie-warszawa-mokotow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/19/73/e9/e9739b92d309d4c1e3f6f7d1f3700ddd8d6b93a5/wynajme-mieszkanie-warszawa-mokotow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/15/43/30/30435d3c8fb488807ab77aa8281f864761afbeac/wynajme-mieszkanie-warszawa-mokotow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/12/dc/e8/e8dc21976d71d6430d548437c54a432cc6e4aa85/wynajme-mieszkanie-warszawa-mokotow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/10/a5/f0/f0a501646d18d2f709ccaad643830460e88b8e28/wynajme-mieszkanie-warszawa-mokotow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/17/66/e1/e16676695fa2282a7a96c100e969fc12bcd0d109/wynajme-mieszkanie-warszawa-mokotow.jpg"
+   ],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": true,
+   "commission_evidence": "ogłoszenie biura: Randall Investments",
+   "detail_ok": true,
+   "label": "Domiporta",
+   "total": 5300.0,
+   "area_label": null,
+   "zone": null,
+   "star": false,
+   "approx": true,
+   "stations": [
+    "🚇 Wierzbno ~10 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "odrzucona",
+   "reason": "poza lokalizacjami: Ksawerów, Mokotów, Warszawa",
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "last_seen": "2026-12-02T15:05:05+01:00",
+   "missing": 0,
+   "active": true
+  },
+  "domiporta-157030809": {
+   "source": "domiporta",
+   "source_id": "157030809",
+   "url": "https://www.domiporta.pl/nieruchomosci/wynajme-mieszkanie-trzypokojowe-warszawa-ursynow-stryjenskich-75m2/157030809",
+   "title": "mieszkanie na wynajem 75m2 mieszkanie Warszawa, Ursynów, Natolin, Stryjeńskich",
+   "price": 4400.0,
+   "rent": null,
+   "rent_evidence": null,
+   "area": 75.0,
+   "rooms": 3,
+   "floor": null,
+   "street": "Stryjeńskich",
+   "district_hint": "Ursynów, Natolin",
+   "lat": 52.13692545636146,
+   "lng": 21.05031883394726,
+   "approx_m": 1500,
+   "date_created": "2026-12-01",
+   "agency": "Mościcki Nieruchomości Ursynów",
+   "private_owner": false,
+   "photo": "https://galeria.domiporta.pl/pictures/small/15/fc/9b/9bfce291011eb6aa01ebfdb22afb7cd502cbb951/wynajme-mieszkanie-warszawa-ursynow.jpg",
+   "photos": [
+    "https://galeria.domiporta.pl/pictures/big/15/fc/9b/9bfce291011eb6aa01ebfdb22afb7cd502cbb951/wynajme-mieszkanie-warszawa-ursynow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/10/ac/46/46ac0304f552f6e8c1c2d7ce5cdb08804ff46599/wynajme-mieszkanie-warszawa-ursynow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/15/48/44/44485a7ccf029b41c2b7fe814f6a353d9bc738e3/wynajme-mieszkanie-warszawa-ursynow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/13/ae/23/23aec0bae6ac10bafbc65851e66c5cd098e9f3f2/wynajme-mieszkanie-warszawa-ursynow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/13/de/db/dbde3d29486145b679d594ec96a3d5e8c548415a/wynajme-mieszkanie-warszawa-ursynow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/13/53/4a/4a533cd9694793e3f6e4c047aadcfe7b46e12905/wynajme-mieszkanie-warszawa-ursynow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/17/dc/5f/5fdc7d67c938c0c01217abcc87707399a2cc80e5/wynajme-mieszkanie-warszawa-ursynow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/16/43/d5/d5436a721c5c18e2268f1acdffdc23c24032ab62/wynajme-mieszkanie-warszawa-ursynow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/11/49/f6/f64918dbbf41bd5ffc72bdb74b44dce2afe362e4/wynajme-mieszkanie-warszawa-ursynow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/11/26/d8/d8261ff0d5e479b76504491bae9704d88a08f5e4/wynajme-mieszkanie-warszawa-ursynow.jpg"
+   ],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": true,
+   "commission_evidence": "ogłoszenie biura: Mościcki Nieruchomości Ursynów",
+   "detail_ok": true,
+   "label": "Domiporta",
+   "total": 4400.0,
+   "area_label": null,
+   "zone": null,
+   "star": false,
+   "approx": true,
+   "stations": [
+    "🚇 Natolin ~580 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "odrzucona",
+   "reason": "Ursynów: cała ul. Stryjeńskich ≥ 567 m od metra",
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "last_seen": "2026-12-02T15:05:05+01:00",
    "missing": 0,
    "active": true
   }
@@ -82929,46 +84202,81 @@
   "domiporta-157030145": {
    "first_seen": "2026-12-01T15:05:05+01:00",
    "notified": true
+  },
+  "otodom-ID4Ee9C": {
+   "first_seen": "2026-12-01T15:05:05+01:00",
+   "notified": true
+  },
+  "otodom-ID4EfF8": {
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "notified": true
+  },
+  "otodom-ID46EYH": {
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "notified": true
+  },
+  "otodom-ID4Efdp": {
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "notified": true
+  },
+  "otodom-ID4EfcZ": {
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "notified": true
+  },
+  "otodom-ID4q8g1": {
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "notified": true
+  },
+  "otodom-ID4EfG6": {
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "notified": true
+  },
+  "otodom-ID4EeU6": {
+   "first_seen": "2026-12-02T15:05:05+01:00",
+   "notified": true
   }
  },
  "sources": {
   "otodom": {
    "label": "Otodom",
-   "failures": 2,
+   "failures": 0,
    "alerted": false,
-   "ok": false,
-   "error": "otodom.pl: błąd połączenia (RemoteProtocolError)",
-   "last_ok": "2026-12-01T15:05:05+01:00",
-   "last_try": "2026-12-02T08:07:24+01:00",
-   "count": 210,
-   "found": 456,
+   "ok": true,
+   "error": null,
+   "last_ok": "2026-12-02T15:05:05+01:00",
+   "last_try": "2026-12-02T15:05:05+01:00",
+   "count": 213,
+   "found": 458,
    "problems": []
   },
   "morizon": {
    "label": "Morizon",
-   "failures": 2,
+   "failures": 0,
    "alerted": false,
-   "ok": false,
-   "error": "morizon.pl: błąd połączenia (RemoteProtocolError)",
-   "last_ok": "2026-12-01T15:05:05+01:00",
-   "last_try": "2026-12-02T08:07:24+01:00",
-   "count": 134,
-   "found": 377,
-   "problems": []
+   "ok": true,
+   "error": null,
+   "last_ok": "2026-12-02T15:05:05+01:00",
+   "last_try": "2026-12-02T15:05:05+01:00",
+   "count": 117,
+   "found": 302,
+   "problems": [
+    "warszawa/praga-poludnie str. 2: HTTP 503",
+    "warszawa/targowek str. 1: HTTP 503"
+   ]
   },
   "domiporta": {
    "label": "Domiporta",
-   "failures": 2,
+   "failures": 0,
    "alerted": false,
-   "ok": false,
-   "error": "domiporta.pl: błąd połączenia (RemoteProtocolError)",
-   "last_ok": "2026-12-01T15:05:05+01:00",
-   "last_try": "2026-12-02T08:07:24+01:00",
-   "count": 71,
-   "found": 251,
+   "ok": true,
+   "error": null,
+   "last_ok": "2026-12-02T15:05:05+01:00",
+   "last_try": "2026-12-02T15:05:05+01:00",
+   "count": 68,
+   "found": 249,
    "problems": []
   }
  },
- "last_run": "2026-12-02T08:07:24+01:00",
- "last_run_seconds": 3854
+ "last_run": "2026-12-02T15:05:05+01:00",
+ "last_run_seconds": 248
 }
