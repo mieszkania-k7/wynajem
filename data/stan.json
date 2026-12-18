@@ -54606,8 +54606,9 @@
    "group": "otodom-ID4DUqi",
    "price_before": 3000.0,
    "last_seen": "2026-11-23T15:05:05+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-18T20:07:54+01:00"
   },
   "domiporta-157002954": {
    "source": "domiporta",
@@ -61425,8 +61426,9 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-17T15:05:06+01:00",
    "last_seen": "2026-11-17T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-18T20:07:54+01:00"
   },
   "domiporta-157010100": {
    "source": "domiporta",
@@ -63800,8 +63802,9 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-18T20:05:28+01:00",
    "last_seen": "2026-11-18T20:05:28+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-18T20:07:54+01:00"
   },
   "otodom-ID4E49n": {
    "source": "otodom",
@@ -64867,7 +64870,7 @@
    "reason": "Ursynów: metro 854 m (limit 500 m)",
    "first_seen": "2026-11-19T20:08:31+01:00",
    "last_seen": "2026-11-19T20:08:31+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID4E4C2": {
@@ -76192,8 +76195,9 @@
    "group": null,
    "price_before": 4000.0,
    "last_seen": "2026-11-30T15:05:05+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-18T20:07:54+01:00"
   },
   "domiporta-157024388": {
    "source": "domiporta",
@@ -85945,9 +85949,10 @@
    "reason": null,
    "first_seen": "2026-12-04T15:05:06+01:00",
    "last_seen": "2026-12-04T15:05:06+01:00",
-   "missing": 1,
-   "active": true,
-   "group": "morizon-mzn2048488532"
+   "missing": 2,
+   "active": false,
+   "group": "morizon-mzn2048488532",
+   "gone_at": "2026-12-18T20:07:54+01:00"
   },
   "domiporta-157034080": {
    "source": "domiporta",
@@ -90416,9 +90421,10 @@
    "reason": null,
    "first_seen": "2026-12-08T15:05:06+01:00",
    "last_seen": "2026-12-08T15:05:06+01:00",
-   "missing": 1,
-   "active": true,
-   "group": "domiporta-157030145"
+   "missing": 2,
+   "active": false,
+   "group": "domiporta-157030145",
+   "gone_at": "2026-12-18T20:07:54+01:00"
   },
   "domiporta-157035272": {
    "source": "domiporta",
@@ -101617,6 +101623,62 @@
    "missing": 0,
    "active": true,
    "group": "otodom-ID4EeU6"
+  },
+  "domiporta-157050515": {
+   "source": "domiporta",
+   "source_id": "157050515",
+   "url": "https://www.domiporta.pl/nieruchomosci/wynajme-mieszkanie-dwupokojowe-warszawa-praga-poludnie-sulejkowska-59m2/157050515",
+   "title": "mieszkanie na wynajem 59m2 mieszkanie Warszawa, Praga Południe, Sulejkowska",
+   "price": 3500.0,
+   "rent": 300.0,
+   "rent_evidence": "…arażu w budynku, za dodatkową opłatą 300 zł miesięcznie. >> Najważniejsze atuty nie…",
+   "area": 58.76,
+   "rooms": 2,
+   "floor": null,
+   "street": "Sulejkowska",
+   "district_hint": "Praga Południe",
+   "lat": 52.23959728972616,
+   "lng": 21.101095781176525,
+   "approx_m": 1500,
+   "date_created": "2026-12-18",
+   "agency": "Metrohouse",
+   "private_owner": false,
+   "photo": "https://galeria.domiporta.pl/pictures/small/14/12/60/60124a68a2e73a32d097b2405e4a11a312d9ff24/wynajme-mieszkanie-warszawa-praga_poludnie.jpg",
+   "photos": [
+    "https://galeria.domiporta.pl/pictures/big/14/12/60/60124a68a2e73a32d097b2405e4a11a312d9ff24/wynajme-mieszkanie-warszawa-praga_poludnie.jpg",
+    "https://galeria.domiporta.pl/pictures/big/18/1e/f2/f21e826a32e1fc4b08cd4e0e2654437dc6941b43/wynajme-mieszkanie-warszawa-praga_poludnie.jpg",
+    "https://galeria.domiporta.pl/pictures/big/16/a8/2a/2aa86faffa6e4abc3fc3aeb14ba99983cbbddf11/wynajme-mieszkanie-warszawa-praga_poludnie.jpg",
+    "https://galeria.domiporta.pl/pictures/big/16/37/81/81376c396464efd96be34594cb9b8e14db33ca60/wynajme-mieszkanie-warszawa-praga_poludnie.jpg",
+    "https://galeria.domiporta.pl/pictures/big/18/cd/46/46cd8b51fab08e1f8c4cfea565524aa4b86a4440/wynajme-mieszkanie-warszawa-praga_poludnie.jpg",
+    "https://galeria.domiporta.pl/pictures/big/10/09/68/6809019b19595d9a5148721b484931a74931fb1d/wynajme-mieszkanie-warszawa-praga_poludnie.jpg",
+    "https://galeria.domiporta.pl/pictures/big/13/43/cf/cf433c121168c81a4b6e872d809f171f9ecb0283/wynajme-mieszkanie-warszawa-praga_poludnie.jpg",
+    "https://galeria.domiporta.pl/pictures/big/13/30/15/15303736306102de36acee8de3a0a4ab9b5d12a3/wynajme-mieszkanie-warszawa-praga_poludnie.jpg",
+    "https://galeria.domiporta.pl/pictures/big/12/53/08/08532fbde6cc8a058637f57736f86af0c197021d/wynajme-mieszkanie-warszawa-praga_poludnie.jpg",
+    "https://galeria.domiporta.pl/pictures/big/10/11/bd/bd1102d027fa66144ee0b0bbc2e599b430b42fe1/wynajme-mieszkanie-warszawa-praga_poludnie.jpg"
+   ],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": true,
+   "commission_evidence": "ogłoszenie biura: Metrohouse",
+   "detail_ok": true,
+   "label": "Domiporta",
+   "total": 3800.0,
+   "area_label": "Praga-Południe · Grochów-Południowy",
+   "zone": "praga_poludnie",
+   "star": false,
+   "approx": true,
+   "stations": [
+    "🚆 Olszynka Grochowska ~1200 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "ok",
+   "reason": null,
+   "first_seen": "2026-12-18T20:07:54+01:00",
+   "last_seen": "2026-12-18T20:07:54+01:00",
+   "missing": 0,
+   "active": true,
+   "group": "domiporta-157030145"
   }
  },
  "groups": {
@@ -103676,24 +103738,24 @@
  "sources": {
   "otodom": {
    "label": "Otodom",
-   "failures": 3,
+   "failures": 4,
    "alerted": true,
    "ok": false,
-   "error": "otodom.pl: błąd połączenia (RemoteProtocolError)",
+   "error": "otodom.pl: błąd połączenia (ReadTimeout)",
    "last_ok": "2026-12-17T15:05:05+01:00",
-   "last_try": "2026-12-18T15:05:41+01:00",
+   "last_try": "2026-12-18T20:07:54+01:00",
    "count": 209,
    "found": 451,
    "problems": []
   },
   "morizon": {
    "label": "Morizon",
-   "failures": 0,
+   "failures": 1,
    "alerted": false,
-   "ok": true,
-   "error": null,
+   "ok": false,
+   "error": "morizon.pl: błąd połączenia (ReadTimeout)",
    "last_ok": "2026-12-18T15:05:41+01:00",
-   "last_try": "2026-12-18T15:05:41+01:00",
+   "last_try": "2026-12-18T20:07:54+01:00",
    "count": 121,
    "found": 385,
    "problems": []
@@ -103704,13 +103766,13 @@
    "alerted": false,
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-18T15:05:41+01:00",
-   "last_try": "2026-12-18T15:05:41+01:00",
-   "count": 72,
+   "last_ok": "2026-12-18T20:07:54+01:00",
+   "last_try": "2026-12-18T20:07:54+01:00",
+   "count": 70,
    "found": 257,
    "problems": []
   }
  },
- "last_run": "2026-12-18T15:05:41+01:00",
- "last_run_seconds": 812
+ "last_run": "2026-12-18T20:07:54+01:00",
+ "last_run_seconds": 1842
 }
