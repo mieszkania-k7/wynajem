@@ -132,8 +132,8 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true,
+   "missing": 2,
+   "active": false,
    "group": "otodom-ID4DSNb",
    "photos": [
     "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjF2dG1oN3diNW9hMDEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.5o6yeEWJHTldSiZihjcBFrYn9i7_jxpZqmySGa35ufE/image;s=655x491;q=80",
@@ -144,7 +144,8 @@
     "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im5wNG83Yml2ZWNjNi1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.iC7x9r-BLSY34EPdHR-sMjZgrApXraZO10KpNdJLV8Y/image;s=655x491;q=80",
     "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImZvbHJ2ZjN5dW1hNTItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.6AKPOkuKWjLwrJppQVuKAu9x9K7Cm1QccYHBgUSjhf8/image;s=655x491;q=80",
     "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjczaTdieXppcWZrMTEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.guM0MDvTjoJM-DmOhjIPottBKbAoqn_hdVMxr6Nf1t0/image;s=655x491;q=80"
-   ]
+   ],
+   "gone_at": "2026-12-23T20:05:16+01:00"
   },
   "otodom-ID4DSKW": {
    "source": "otodom",
@@ -2303,8 +2304,8 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true,
+   "missing": 2,
+   "active": false,
    "group": "otodom-ID4DGWC",
    "photos": [
     "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImcyMW9sY2c1cmp2bzEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.IsXG820slzMOhHN1bffweLwciaq9d1ZEgDKx_1d82dE/image;s=655x491;q=80",
@@ -2317,7 +2318,8 @@
     "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImhpYnRjcDA4aXo1YzMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.M7wIqiDNdiwyhmNzRzjyLw2HMiJuVlfQoQtxFaGlHiA/image;s=655x491;q=80",
     "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImpyY3A3N29oNnh3ajItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.KByTRdfPE8BJCLofdskHaxbS23ZHjoXP0XlpDOBD2aI/image;s=655x491;q=80",
     "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjMzYjVkN2Y2MmQ1OTEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.ezlqweUbAJXYeMusp0os6TQ6W6HXzNd-cvQZbPGk3N8/image;s=655x491;q=80"
-   ]
+   ],
+   "gone_at": "2026-12-23T20:05:16+01:00"
   },
   "otodom-ID4DGKp": {
    "source": "otodom",
@@ -6245,8 +6247,9 @@
    "group": "otodom-ID4Djcf",
    "price_before": 4150.0,
    "last_seen": "2026-11-12T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-23T20:05:16+01:00"
   },
   "otodom-ID4COFd": {
    "source": "otodom",
@@ -12209,8 +12212,9 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-18T15:05:06+01:00",
    "last_seen": "2026-11-18T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-23T20:05:16+01:00"
   },
   "otodom-ID4DO4U": {
    "source": "otodom",
@@ -12641,7 +12645,7 @@
    "group": "otodom-ID4e0TO",
    "price_before": 4300.0,
    "last_seen": "2026-12-11T15:05:06+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID4DSWg": {
@@ -15450,8 +15454,9 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-23T20:05:16+01:00"
   },
   "otodom-ID4DCs5": {
    "source": "otodom",
@@ -17952,8 +17957,9 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-12-04T15:05:06+01:00",
    "last_seen": "2026-12-04T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-23T20:05:16+01:00"
   },
   "otodom-ID4D4yv": {
    "source": "otodom",
@@ -50424,7 +50430,7 @@
    "reason": null,
    "first_seen": "2026-11-09T15:05:05+01:00",
    "last_seen": "2026-11-09T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID4DTnq"
   },
@@ -65178,8 +65184,9 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-20T15:05:06+01:00",
    "last_seen": "2026-11-20T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-23T20:05:16+01:00"
   },
   "otodom-ID4E4Ap": {
    "source": "otodom",
@@ -66277,8 +66284,9 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-12-19T08:05:06+01:00",
    "last_seen": "2026-12-19T08:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-23T20:05:16+01:00"
   },
   "otodom-ID4E5Zl": {
    "source": "otodom",
@@ -66357,8 +66365,9 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-23T15:05:05+01:00",
    "last_seen": "2026-11-23T15:05:05+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-23T20:05:16+01:00"
   },
   "otodom-ID4zcwQ": {
    "source": "otodom",
@@ -66516,8 +66525,9 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-23T15:05:05+01:00",
    "last_seen": "2026-11-23T15:05:05+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-23T20:05:16+01:00"
   },
   "otodom-ID4E6TN": {
    "source": "otodom",
@@ -66585,8 +66595,9 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-23T15:05:05+01:00",
    "last_seen": "2026-11-23T15:05:05+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-23T20:05:16+01:00"
   },
   "otodom-ID4ymPJ": {
    "source": "otodom",
@@ -66837,8 +66848,9 @@
    "reason": "Ursynów: metro 964 m (limit 500 m)",
    "first_seen": "2026-11-23T15:05:05+01:00",
    "last_seen": "2026-11-23T15:05:05+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-23T20:05:16+01:00"
   },
   "otodom-ID4E6h2": {
    "source": "otodom",
@@ -66928,8 +66940,9 @@
    "group": "otodom-ID4E67d",
    "price_before": 3300.0,
    "last_seen": "2026-12-08T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-23T20:05:16+01:00"
   },
   "otodom-ID4E66w": {
    "source": "otodom",
@@ -67051,8 +67064,9 @@
    "reason": "Ursynów: metro 1062 m (limit 500 m)",
    "first_seen": "2026-11-23T15:05:05+01:00",
    "last_seen": "2026-11-23T15:05:05+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-23T20:05:16+01:00"
   },
   "otodom-ID4ov0u": {
    "source": "otodom",
@@ -67085,8 +67099,9 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-30T15:05:05+01:00",
    "last_seen": "2026-11-30T15:05:05+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-23T20:05:16+01:00"
   },
   "otodom-ID4E6Qk": {
    "source": "otodom",
@@ -67129,8 +67144,9 @@
    "reason": "Wawer: stacja 1205 m (limit 600 m)",
    "first_seen": "2026-11-23T15:05:05+01:00",
    "last_seen": "2026-11-23T15:05:05+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-23T20:05:16+01:00"
   },
   "otodom-ID4uFFd": {
    "source": "otodom",
@@ -67874,9 +67890,10 @@
    "reason": null,
    "first_seen": "2026-11-24T15:05:05+01:00",
    "last_seen": "2026-11-24T15:05:05+01:00",
-   "missing": 1,
-   "active": true,
-   "group": "otodom-ID4DDI1"
+   "missing": 2,
+   "active": false,
+   "group": "otodom-ID4DDI1",
+   "gone_at": "2026-12-23T20:05:16+01:00"
   },
   "otodom-ID4E7FV": {
    "source": "otodom",
@@ -72476,9 +72493,10 @@
    "reason": null,
    "first_seen": "2026-11-26T08:07:26+01:00",
    "last_seen": "2026-11-26T08:07:26+01:00",
-   "missing": 1,
-   "active": true,
-   "group": "otodom-ID4E9wS"
+   "missing": 2,
+   "active": false,
+   "group": "otodom-ID4E9wS",
+   "gone_at": "2026-12-23T20:05:16+01:00"
   },
   "otodom-ID4E9ti": {
    "source": "otodom",
@@ -96116,8 +96134,9 @@
    "reason": "Sulejówek: stacja 2903 m (limit 600 m)",
    "first_seen": "2026-12-14T15:09:07+01:00",
    "last_seen": "2026-12-14T15:09:07+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-23T20:05:16+01:00"
   },
   "morizon-mzn2048551366": {
    "source": "morizon",
@@ -98153,8 +98172,9 @@
    "reason": "Wawer: stacja 1001 m (limit 600 m)",
    "first_seen": "2026-12-15T15:05:03+01:00",
    "last_seen": "2026-12-15T15:05:03+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-23T20:05:16+01:00"
   },
   "otodom-ID4Epgf": {
    "source": "otodom",
@@ -101976,8 +101996,9 @@
    "reason": "Targówek (nie Mieszkaniowy): stacja Zacisze-Wilno 3837 m",
    "first_seen": "2026-12-19T08:05:06+01:00",
    "last_seen": "2026-12-19T08:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-23T20:05:16+01:00"
   },
   "otodom-ID46DjK": {
    "source": "otodom",
@@ -108103,37 +108124,37 @@
    "alerted": false,
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-23T15:05:05+01:00",
-   "last_try": "2026-12-23T15:05:05+01:00",
-   "count": 199,
-   "found": 427,
+   "last_ok": "2026-12-23T20:05:16+01:00",
+   "last_try": "2026-12-23T20:05:16+01:00",
+   "count": 193,
+   "found": 425,
    "problems": []
   },
   "morizon": {
    "label": "Morizon",
-   "failures": 0,
+   "failures": 1,
    "alerted": false,
-   "ok": true,
-   "error": null,
+   "ok": false,
+   "error": "morizon.pl: błąd połączenia (RemoteProtocolError)",
    "last_ok": "2026-12-23T15:05:05+01:00",
-   "last_try": "2026-12-23T15:05:05+01:00",
+   "last_try": "2026-12-23T20:05:16+01:00",
    "count": 127,
    "found": 388,
    "problems": []
   },
   "domiporta": {
    "label": "Domiporta",
-   "failures": 0,
+   "failures": 1,
    "alerted": false,
-   "ok": true,
-   "error": null,
+   "ok": false,
+   "error": "domiporta.pl: błąd połączenia (ReadTimeout)",
    "last_ok": "2026-12-23T15:05:05+01:00",
-   "last_try": "2026-12-23T15:05:05+01:00",
+   "last_try": "2026-12-23T20:05:16+01:00",
    "count": 72,
    "found": 261,
    "problems": []
   }
  },
- "last_run": "2026-12-23T15:05:05+01:00",
- "last_run_seconds": 185
+ "last_run": "2026-12-23T20:05:16+01:00",
+ "last_run_seconds": 1228
 }
