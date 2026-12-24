@@ -12645,8 +12645,9 @@
    "group": "otodom-ID4e0TO",
    "price_before": 4300.0,
    "last_seen": "2026-12-11T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-24T08:05:39+01:00"
   },
   "otodom-ID4DSWg": {
    "source": "otodom",
@@ -21509,8 +21510,9 @@
    "group": "morizon-mzn2048311085",
    "price_before": 4400.0,
    "last_seen": "2026-12-15T15:05:03+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-24T08:05:39+01:00"
   },
   "morizon-mzn2048310661": {
    "source": "morizon",
@@ -21874,8 +21876,8 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-12-03T15:05:06+01:00",
-   "missing": 1,
-   "active": true,
+   "missing": 2,
+   "active": false,
    "group": "otodom-ID4DGWC",
    "photos": [
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/16/cf/49415649_1634042711_mieszkanie-warszawa-goclaw-ul-stanislawa-mikolajczyka.jpg",
@@ -21888,7 +21890,8 @@
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/16/cf/49415649_1634042835_mieszkanie-warszawa-goclaw-ul-stanislawa-mikolajczyka.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/16/cf/49415649_1634042847_mieszkanie-warszawa-goclaw-ul-stanislawa-mikolajczyka.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/16/cf/49415649_1634042855_mieszkanie-warszawa-goclaw-ul-stanislawa-mikolajczyka.jpg"
-   ]
+   ],
+   "gone_at": "2026-12-24T08:05:39+01:00"
   },
   "morizon-mzn2048255857": {
    "source": "morizon",
@@ -27461,8 +27464,9 @@
    "reason": "poza lokalizacjami: Sadyba, Osiedle Sadyba, Mokotów",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-24T08:05:39+01:00"
   },
   "morizon-mzn2048326645": {
    "source": "morizon",
@@ -28203,8 +28207,9 @@
    "reason": "poza lokalizacjami: Mokotów, Osiedle Wierzbno, Wierzbno",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-24T08:05:39+01:00"
   },
   "morizon-mzn2048297641": {
    "source": "morizon",
@@ -30685,8 +30690,9 @@
    "reason": "poza lokalizacjami: Mokotów, Sielce, Warszawa",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-24T08:05:39+01:00"
   },
   "morizon-mzn2048141859": {
    "source": "morizon",
@@ -32309,8 +32315,9 @@
    "group": null,
    "price_before": 4000.0,
    "last_seen": "2026-11-11T20:36:45+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-24T08:05:39+01:00"
   },
   "morizon-mzn2047963296": {
    "source": "morizon",
@@ -40366,8 +40373,8 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true,
+   "missing": 2,
+   "active": false,
    "group": "otodom-ID4DkQZ",
    "photos": [
     "https://galeria.domiporta.pl/pictures/big/12/7a/c4/c47ab34ccf1f77fa336dcceb5d342adbfbe9f032/nowoczesne_3-pokojowe_mieszkanie_z_duzym_tarasem_-_goclaw.jpg",
@@ -40380,7 +40387,8 @@
     "https://galeria.domiporta.pl/pictures/big/14/11/aa/aa1146f031d2896bd3fd5cac0beeedd78d38420f/nowoczesne_3-pokojowe_mieszkanie_z_duzym_tarasem_-_goclaw.jpg",
     "https://galeria.domiporta.pl/pictures/big/10/db/12/12db09bf337df5f850d5fb8beeac9844260d0d7f/nowoczesne_3-pokojowe_mieszkanie_z_duzym_tarasem_-_goclaw.jpg",
     "https://galeria.domiporta.pl/pictures/big/17/63/a2/a2637577a56884113fe94d0d318f731e87e2f877/nowoczesne_3-pokojowe_mieszkanie_z_duzym_tarasem_-_goclaw.jpg"
-   ]
+   ],
+   "gone_at": "2026-12-24T08:05:39+01:00"
   },
   "domiporta-156912534": {
    "source": "domiporta",
@@ -50430,9 +50438,10 @@
    "reason": null,
    "first_seen": "2026-11-09T15:05:05+01:00",
    "last_seen": "2026-11-09T15:05:05+01:00",
-   "missing": 1,
-   "active": true,
-   "group": "otodom-ID4DTnq"
+   "missing": 2,
+   "active": false,
+   "group": "otodom-ID4DTnq",
+   "gone_at": "2026-12-24T08:05:39+01:00"
   },
   "otodom-ID4DTk6": {
    "source": "otodom",
@@ -58938,8 +58947,9 @@
    "reason": "poza lokalizacjami: Stegny, Mokotów, Warszawa",
    "first_seen": "2026-11-16T15:05:06+01:00",
    "last_seen": "2026-11-16T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-24T08:05:39+01:00"
   },
   "morizon-mzn2048399031": {
    "source": "morizon",
@@ -59102,8 +59112,9 @@
    "reason": "poza lokalizacjami: Mokotów, Czerniaków, Warszawa",
    "first_seen": "2026-11-16T15:05:06+01:00",
    "last_seen": "2026-11-16T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-24T08:05:39+01:00"
   },
   "morizon-mzn2048396920": {
    "source": "morizon",
@@ -63149,8 +63160,9 @@
    "reason": "koszt 6750 zł",
    "first_seen": "2026-11-18T15:05:06+01:00",
    "last_seen": "2026-11-18T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-24T08:05:39+01:00"
   },
   "morizon-mzn2048403999": {
    "source": "morizon",
@@ -65491,10 +65503,9 @@
    "status": "odrzucona",
    "reason": "Wesoła: stacja 3873 m (limit 600 m)",
    "first_seen": "2026-11-20T15:05:06+01:00",
-   "last_seen": "2026-11-20T15:05:06+01:00",
-   "missing": 2,
-   "active": false,
-   "gone_at": "2026-11-24T15:05:05+01:00"
+   "last_seen": "2026-12-24T08:05:39+01:00",
+   "missing": 0,
+   "active": true
   },
   "domiporta-157018097": {
    "source": "domiporta",
@@ -67970,7 +67981,7 @@
    "reason": null,
    "first_seen": "2026-11-24T15:05:05+01:00",
    "last_seen": "2026-11-24T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID4DO4a"
   },
@@ -68715,9 +68726,10 @@
    "reason": null,
    "first_seen": "2026-11-24T15:05:05+01:00",
    "last_seen": "2026-11-24T15:05:05+01:00",
-   "missing": 1,
-   "active": true,
-   "group": "morizon-mzn2048418822"
+   "missing": 2,
+   "active": false,
+   "group": "morizon-mzn2048418822",
+   "gone_at": "2026-12-24T08:05:39+01:00"
   },
   "morizon-mzn2048417319": {
    "source": "morizon",
@@ -69164,8 +69176,9 @@
    "reason": "koszt 5955 zł",
    "first_seen": "2026-11-24T15:05:05+01:00",
    "last_seen": "2026-11-24T15:05:05+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-24T08:05:39+01:00"
   },
   "morizon-mzn2048416153": {
    "source": "morizon",
@@ -70677,7 +70690,7 @@
    "reason": null,
    "first_seen": "2026-11-24T15:05:05+01:00",
    "last_seen": "2026-11-24T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "morizon-mzn2048431169"
   },
@@ -74863,8 +74876,9 @@
    "reason": "poza lokalizacjami: Mokotów, Sielce, Warszawa",
    "first_seen": "2026-11-27T15:17:47+01:00",
    "last_seen": "2026-11-27T15:17:47+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-24T08:05:39+01:00"
   },
   "morizon-mzn2048440076": {
    "source": "morizon",
@@ -75193,8 +75207,9 @@
    "reason": "poza lokalizacjami: Stegny, Mokotów, Warszawa",
    "first_seen": "2026-11-27T15:17:47+01:00",
    "last_seen": "2026-11-27T15:17:47+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-24T08:05:39+01:00"
   },
   "morizon-mzn2048274464": {
    "source": "morizon",
@@ -76216,8 +76231,9 @@
    "reason": "poza lokalizacjami: Mokotów, Sielce, Warszawa",
    "first_seen": "2026-11-27T15:17:47+01:00",
    "last_seen": "2026-11-27T15:17:47+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-24T08:05:39+01:00"
   },
   "domiporta-157024496": {
    "source": "domiporta",
@@ -79702,8 +79718,9 @@
    "group": "morizon-mzn2048471345",
    "price_before": 3000.0,
    "last_seen": "2026-12-04T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-24T08:05:39+01:00"
   },
   "morizon-mzn2048467657": {
    "source": "morizon",
@@ -86934,7 +86951,7 @@
    "reason": null,
    "first_seen": "2026-12-08T15:05:06+01:00",
    "last_seen": "2026-12-08T15:05:06+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID4gokd"
   },
@@ -94194,7 +94211,7 @@
    "reason": "Targówek (nie Mieszkaniowy): stacja Zacisze-Wilno 651 m",
    "first_seen": "2026-12-11T15:05:06+01:00",
    "last_seen": "2026-12-11T15:05:06+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID4EmK6": {
@@ -96305,8 +96322,9 @@
    "group": null,
    "price_before": 4000.0,
    "last_seen": "2026-12-17T15:05:05+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-24T08:05:39+01:00"
   },
   "morizon-mzn2048551431": {
    "source": "morizon",
@@ -103959,7 +103977,7 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-12-21T20:10:13+01:00",
    "last_seen": "2026-12-21T20:10:13+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048578542": {
@@ -105995,6 +106013,196 @@
    "reason": "Wawer: stacja 1060 m (limit 600 m)",
    "first_seen": "2026-12-23T15:05:05+01:00",
    "last_seen": "2026-12-23T15:05:05+01:00",
+   "missing": 0,
+   "active": true
+  },
+  "otodom-ID4jIhi": {
+   "source": "otodom",
+   "source_id": "ID4jIhi",
+   "url": "https://www.otodom.pl/pl/oferta/mieszkanie-z-ogrodkiem-i-sauna-os-park-lesny-blisko-metra-3pokoje-ID4jIhi",
+   "title": "Mieszkanie z ogródkiem i SAUNĄ – os.Park Leśny, blisko Metra (3pokoje)",
+   "price": 4350.0,
+   "rent": 1150.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 63.0,
+   "rooms": 3,
+   "floor": "parter",
+   "street": "ul. Ludwika Kondratowicza",
+   "district_hint": "Warszawa, Targówek, Bródno-Podgrodzie",
+   "lat": 52.292953,
+   "lng": 21.056437,
+   "approx_m": 0,
+   "date_created": "2022-12-29T01:02:52+00:00",
+   "agency": null,
+   "private_owner": true,
+   "photo": null,
+   "photos": [],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": false,
+   "commission_evidence": "…ci zaliczek: 5 500 zł. Oferta bezpośrednio od właściciela – bez prowizji dla pośrednika. Zaprasza…",
+   "detail_ok": true,
+   "label": "Otodom",
+   "total": 5500.0,
+   "area_label": null,
+   "zone": null,
+   "star": false,
+   "approx": false,
+   "stations": [
+    "🚇 Kondratowicza 340 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "odrzucona",
+   "reason": "Targówek (nie Mieszkaniowy): stacja Zacisze-Wilno 2319 m",
+   "first_seen": "2026-12-24T08:05:39+01:00",
+   "last_seen": "2026-12-24T08:05:39+01:00",
+   "missing": 0,
+   "active": true
+  },
+  "morizon-mzn2048589352": {
+   "source": "morizon",
+   "source_id": "mzn2048589352",
+   "url": "https://www.morizon.pl/oferta/wynajem-mieszkanie-warszawa-ursynow-xawerego-dunikowskiego-63m2-mzn2048589352",
+   "title": "wynajem mieszkanie 3.pokjojowe garaż Ursynów",
+   "price": 4600.0,
+   "rent": null,
+   "rent_evidence": null,
+   "area": 63.0,
+   "rooms": 3,
+   "floor": "5/7",
+   "street": "Xawerego Dunikowskiego",
+   "district_hint": "Warszawa, Ursynów",
+   "lat": 52.152190177933456,
+   "lng": 21.024544542968265,
+   "approx_m": 1500,
+   "date_created": "2026-12-23",
+   "agency": "Akces Nieruchomości S.C.",
+   "private_owner": false,
+   "photo": "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/fc/be/50072565_1714513363_mieszkanie-warszawa-ursynow-ul-dunikowskiego-xawerego.jpg",
+   "photos": [
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/fc/be/50072565_1714513363_mieszkanie-warszawa-ursynow-ul-dunikowskiego-xawerego.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/fc/be/50072565_1714513389_mieszkanie-warszawa-ursynow-ul-dunikowskiego-xawerego.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/fc/be/50072565_1714513407_mieszkanie-warszawa-ursynow-ul-dunikowskiego-xawerego.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/fc/be/50072565_1714513413_mieszkanie-warszawa-ursynow-ul-dunikowskiego-xawerego.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/fc/be/50072565_1714513427_mieszkanie-warszawa-ursynow-ul-dunikowskiego-xawerego.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/fc/be/50072565_1714513439_mieszkanie-warszawa-ursynow-ul-dunikowskiego-xawerego.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/fc/be/50072565_1714513447_mieszkanie-warszawa-ursynow-ul-dunikowskiego-xawerego.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/fc/be/50072565_1714513455_mieszkanie-warszawa-ursynow-ul-dunikowskiego-xawerego.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/fc/be/50072565_1714513469_mieszkanie-warszawa-ursynow-ul-dunikowskiego-xawerego.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/fc/be/50072565_1714513487_mieszkanie-warszawa-ursynow-ul-dunikowskiego-xawerego.jpg"
+   ],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": true,
+   "commission_evidence": "ogłoszenie biura: Akces Nieruchomości S.C.",
+   "detail_ok": true,
+   "label": "Morizon",
+   "total": 4600.0,
+   "area_label": null,
+   "zone": null,
+   "star": false,
+   "approx": false,
+   "stations": [
+    "🚇 Stokłosy 760 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "odrzucona",
+   "reason": "Ursynów: metro 760 m (limit 500 m)",
+   "first_seen": "2026-12-24T08:05:39+01:00",
+   "last_seen": "2026-12-24T08:05:39+01:00",
+   "missing": 0,
+   "active": true
+  },
+  "morizon-mzn2048413667": {
+   "source": "morizon",
+   "source_id": "mzn2048413667",
+   "url": "https://www.morizon.pl/oferta/wynajem-mieszkanie-warszawa-wesola-fiolkow-92m2-mzn2048413667",
+   "title": "Wesoła | Stara Miłosna | 92 m2 | 4 pokoje,",
+   "price": 3900.0,
+   "rent": null,
+   "rent_evidence": null,
+   "area": 92.0,
+   "rooms": 4,
+   "floor": "2/3",
+   "street": "Fiołków",
+   "district_hint": "Warszawa, Wesoła",
+   "lat": 52.21765222959503,
+   "lng": 21.247293419543418,
+   "approx_m": 1500,
+   "date_created": "2026-11-20",
+   "agency": "Concierge House Sp. z o.o.",
+   "private_owner": false,
+   "photo": "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/24/bd/49741765_1714929961_mieszkanie-warszawa-wesola-ul-fiolkow.jpg",
+   "photos": [
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/24/bd/49741765_1714929961_mieszkanie-warszawa-wesola-ul-fiolkow.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/24/bd/49741765_1714929985_mieszkanie-warszawa-wesola-ul-fiolkow.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/24/bd/49741765_1714930005_mieszkanie-warszawa-wesola-ul-fiolkow.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/24/bd/49741765_1714930023_mieszkanie-warszawa-wesola-ul-fiolkow.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/24/bd/49741765_1714930035_mieszkanie-warszawa-wesola-ul-fiolkow.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/24/bd/49741765_1714930043_mieszkanie-warszawa-wesola-ul-fiolkow.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/24/bd/49741765_1714930053_mieszkanie-warszawa-wesola-ul-fiolkow.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/24/bd/49741765_1714930057_mieszkanie-warszawa-wesola-ul-fiolkow.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/24/bd/49741765_1714930067_mieszkanie-warszawa-wesola-ul-fiolkow.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/24/bd/49741765_1714930081_mieszkanie-warszawa-wesola-ul-fiolkow.jpg"
+   ],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": true,
+   "commission_evidence": "ogłoszenie biura: Concierge House Sp. z o.o.",
+   "detail_ok": true,
+   "label": "Morizon",
+   "total": 3900.0,
+   "area_label": null,
+   "zone": null,
+   "star": false,
+   "approx": true,
+   "stations": [
+    "🚆 Wola Grzybowska ~3900 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "odrzucona",
+   "reason": "Wesoła: cała ul. Fiołków ≥ 3845 m od stacji",
+   "first_seen": "2026-12-24T08:05:39+01:00",
+   "last_seen": "2026-12-24T08:05:39+01:00",
+   "missing": 0,
+   "active": true
+  },
+  "domiporta-157054416": {
+   "source": "domiporta",
+   "source_id": "157054416",
+   "url": "https://www.domiporta.pl/nieruchomosci/wynajme-mieszkanie-trzypokojowe-warszawa-ursynow-dunikowskiego-xawerego-63m2/157054416",
+   "title": "mieszkanie na wynajem 63m2 mieszkanie Warszawa, Ursynów, Stokłosy, Dunikowskiego Xawerego",
+   "price": 4600.0,
+   "rent": 1100.0,
+   "rent_evidence": "pole „czynsz” w Domiporcie",
+   "area": 63.0,
+   "rooms": 3,
+   "floor": null,
+   "street": "Dunikowskiego Xawerego",
+   "district_hint": "Ursynów, Stokłosy",
+   "lat": null,
+   "lng": null,
+   "approx_m": null,
+   "date_created": null,
+   "agency": null,
+   "private_owner": null,
+   "photo": "https://galeria.domiporta.pl/pictures/small/10/bb/82/82bb0311845f3c729687933708d416e39d514441/wynajme-mieszkanie-warszawa-ursynow.jpg",
+   "photos": [
+    "https://galeria.domiporta.pl/pictures/small/10/bb/82/82bb0311845f3c729687933708d416e39d514441/wynajme-mieszkanie-warszawa-ursynow.jpg"
+   ],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": null,
+   "commission_evidence": null,
+   "detail_ok": false,
+   "label": "Domiporta",
+   "status": "odrzucona",
+   "reason": "cena/metraż z listy",
+   "first_seen": "2026-12-24T08:05:39+01:00",
+   "last_seen": "2026-12-24T08:05:39+01:00",
    "missing": 0,
    "active": true
   }
@@ -108124,37 +108332,37 @@
    "alerted": false,
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-23T20:05:16+01:00",
-   "last_try": "2026-12-23T20:05:16+01:00",
-   "count": 193,
-   "found": 425,
+   "last_ok": "2026-12-24T08:05:39+01:00",
+   "last_try": "2026-12-24T08:05:39+01:00",
+   "count": 191,
+   "found": 423,
    "problems": []
   },
   "morizon": {
    "label": "Morizon",
-   "failures": 1,
+   "failures": 0,
    "alerted": false,
-   "ok": false,
-   "error": "morizon.pl: błąd połączenia (RemoteProtocolError)",
-   "last_ok": "2026-12-23T15:05:05+01:00",
-   "last_try": "2026-12-23T20:05:16+01:00",
-   "count": 127,
-   "found": 388,
+   "ok": true,
+   "error": null,
+   "last_ok": "2026-12-24T08:05:39+01:00",
+   "last_try": "2026-12-24T08:05:39+01:00",
+   "count": 124,
+   "found": 389,
    "problems": []
   },
   "domiporta": {
    "label": "Domiporta",
-   "failures": 1,
+   "failures": 0,
    "alerted": false,
-   "ok": false,
-   "error": "domiporta.pl: błąd połączenia (ReadTimeout)",
-   "last_ok": "2026-12-23T15:05:05+01:00",
-   "last_try": "2026-12-23T20:05:16+01:00",
-   "count": 72,
-   "found": 261,
+   "ok": true,
+   "error": null,
+   "last_ok": "2026-12-24T08:05:39+01:00",
+   "last_try": "2026-12-24T08:05:39+01:00",
+   "count": 71,
+   "found": 262,
    "problems": []
   }
  },
- "last_run": "2026-12-23T20:05:16+01:00",
- "last_run_seconds": 1228
+ "last_run": "2026-12-24T08:05:39+01:00",
+ "last_run_seconds": 703
 }
