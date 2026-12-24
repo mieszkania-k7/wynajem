@@ -8352,7 +8352,7 @@
    "source_id": "ID4DHte",
    "url": "https://www.otodom.pl/pl/oferta/wynajem-warszawa-praga-polnoc-3-niezalezne-pokoje-67-m-ID4DHte",
    "title": "Wynajem | Warszawa, Praga-Północ | 3 niezależne pokoje | 67 m² |",
-   "price": 4300.0,
+   "price": 4100.0,
    "rent": 1500.0,
    "rent_evidence": "pole „czynsz” w Otodom",
    "area": 67.0,
@@ -8376,8 +8376,8 @@
    "label": "Otodom",
    "status": "odrzucona",
    "reason": "cena/metraż z listy",
-   "first_seen": "2026-11-30T15:05:05+01:00",
-   "last_seen": "2026-11-30T15:05:05+01:00",
+   "first_seen": "2026-12-24T15:05:03+01:00",
+   "last_seen": "2026-12-24T15:05:03+01:00",
    "missing": 0,
    "active": true
   },
@@ -14935,7 +14935,7 @@
    "reason": null,
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-24T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID4DFiP",
    "photos": [
@@ -65289,7 +65289,7 @@
    "reason": null,
    "first_seen": "2026-11-20T15:05:06+01:00",
    "last_seen": "2026-11-20T15:05:06+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID4E4zV"
   },
@@ -65504,7 +65504,7 @@
    "reason": "Wesoła: stacja 3873 m (limit 600 m)",
    "first_seen": "2026-11-20T15:05:06+01:00",
    "last_seen": "2026-12-24T08:05:39+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "domiporta-157018097": {
@@ -65805,7 +65805,7 @@
    "reason": null,
    "first_seen": "2026-11-20T15:05:06+01:00",
    "last_seen": "2026-11-20T15:05:06+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "domiporta-157018115"
   },
@@ -67937,7 +67937,7 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-24T15:05:05+01:00",
    "last_seen": "2026-11-24T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID4E7vp": {
@@ -67981,9 +67981,10 @@
    "reason": null,
    "first_seen": "2026-11-24T15:05:05+01:00",
    "last_seen": "2026-11-24T15:05:05+01:00",
-   "missing": 1,
-   "active": true,
-   "group": "otodom-ID4DO4a"
+   "missing": 2,
+   "active": false,
+   "group": "otodom-ID4DO4a",
+   "gone_at": "2026-12-24T15:05:03+01:00"
   },
   "otodom-ID4E7kV": {
    "source": "otodom",
@@ -68363,7 +68364,7 @@
    "reason": null,
    "first_seen": "2026-11-24T15:05:05+01:00",
    "last_seen": "2026-11-24T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID4E7PK"
   },
@@ -69744,7 +69745,7 @@
    "reason": null,
    "first_seen": "2026-11-24T15:05:05+01:00",
    "last_seen": "2026-12-03T15:05:06+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "domiporta-157018115"
   },
@@ -70690,9 +70691,10 @@
    "reason": null,
    "first_seen": "2026-11-24T15:05:05+01:00",
    "last_seen": "2026-11-24T15:05:05+01:00",
-   "missing": 1,
-   "active": true,
-   "group": "morizon-mzn2048431169"
+   "missing": 2,
+   "active": false,
+   "group": "morizon-mzn2048431169",
+   "gone_at": "2026-12-24T15:05:03+01:00"
   },
   "morizon-mzn2048418453": {
    "source": "morizon",
@@ -74988,7 +74990,7 @@
    "reason": "poza lokalizacjami: Służew, Osiedle Służewiec Południowy, Mokotów",
    "first_seen": "2026-11-27T15:17:47+01:00",
    "last_seen": "2026-11-27T15:17:47+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048445407": {
@@ -86951,9 +86953,10 @@
    "reason": null,
    "first_seen": "2026-12-08T15:05:06+01:00",
    "last_seen": "2026-12-08T15:05:06+01:00",
-   "missing": 1,
-   "active": true,
-   "group": "otodom-ID4gokd"
+   "missing": 2,
+   "active": false,
+   "group": "otodom-ID4gokd",
+   "gone_at": "2026-12-24T15:05:03+01:00"
   },
   "otodom-ID4EjSd": {
    "source": "otodom",
@@ -87440,7 +87443,7 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-12-08T15:05:06+01:00",
    "last_seen": "2026-12-08T15:05:06+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID4CXDh": {
@@ -94211,8 +94214,9 @@
    "reason": "Targówek (nie Mieszkaniowy): stacja Zacisze-Wilno 651 m",
    "first_seen": "2026-12-11T15:05:06+01:00",
    "last_seen": "2026-12-11T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-24T15:05:03+01:00"
   },
   "otodom-ID4EmK6": {
    "source": "otodom",
@@ -103977,8 +103981,9 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-12-21T20:10:13+01:00",
    "last_seen": "2026-12-21T20:10:13+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-24T15:05:03+01:00"
   },
   "morizon-mzn2048578542": {
    "source": "morizon",
@@ -106167,7 +106172,7 @@
    "reason": "Wesoła: cała ul. Fiołków ≥ 3845 m od stacji",
    "first_seen": "2026-12-24T08:05:39+01:00",
    "last_seen": "2026-12-24T08:05:39+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "domiporta-157054416": {
@@ -106203,6 +106208,119 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-12-24T08:05:39+01:00",
    "last_seen": "2026-12-24T08:05:39+01:00",
+   "missing": 0,
+   "active": true
+  },
+  "otodom-ID4EwwI": {
+   "source": "otodom",
+   "source_id": "ID4EwwI",
+   "url": "https://www.otodom.pl/pl/oferta/gotowe-do-wprowadzenia-3-pokoje-61-m-garaz-w-cenie-najmu-ID4EwwI",
+   "title": "Gotowe do wprowadzenia: 3 pokoje, 61 m², garaż w cenie najmu",
+   "price": 4400.0,
+   "rent": 950.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 61.0,
+   "rooms": 3,
+   "floor": "2",
+   "street": "ul. Kokoryczki",
+   "district_hint": "Warszawa, Praga-Południe, Gocławek",
+   "lat": 52.234272,
+   "lng": 21.123,
+   "approx_m": 0,
+   "date_created": "2026-12-24T13:38:59+00:00",
+   "agency": "Metrohouse Biuro Wiatraczna",
+   "private_owner": false,
+   "photo": null,
+   "photos": [],
+   "pets": "tak",
+   "pets_evidence": "…owska przy ul. Kokoryczki 5A Zwierzęta mile widziane! Mieszkanie jest w pełni wyposażone i…",
+   "commission": true,
+   "commission_evidence": "ogłoszenie biura: Metrohouse Biuro Wiatraczna",
+   "detail_ok": true,
+   "label": "Otodom",
+   "total": 5350.0,
+   "area_label": "Praga-Południe · Grochów-Południowy",
+   "zone": "praga_poludnie",
+   "star": false,
+   "approx": false,
+   "stations": [
+    "🚆 Gocławek 820 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "ok",
+   "reason": null,
+   "first_seen": "2026-12-24T15:05:03+01:00",
+   "last_seen": "2026-12-24T15:05:03+01:00",
+   "missing": 0,
+   "active": true,
+   "group": "otodom-ID4EwwI"
+  },
+  "otodom-ID4Ewqh": {
+   "source": "otodom",
+   "source_id": "ID4Ewqh",
+   "url": "https://www.otodom.pl/pl/oferta/pierwszy-najem-55-m3-pokwysoki-standardgaraz-w-ceniezwierzeta-ok-ID4Ewqh",
+   "title": "Pierwszy najem| 55 m²|3 pok|Wysoki standard|Garaż w cenie|Zwięrzeta ok",
+   "price": 5000.0,
+   "rent": 1000.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 55.0,
+   "rooms": 3,
+   "floor": "4",
+   "street": "ul. Żupnicza",
+   "district_hint": "Warszawa, Praga-Południe, Kamionek",
+   "lat": null,
+   "lng": null,
+   "approx_m": 0,
+   "date_created": "2026-12-24T09:13:14+00:00",
+   "agency": "Trastum Real Estate ",
+   "private_owner": false,
+   "photo": null,
+   "photos": [],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": null,
+   "commission_evidence": null,
+   "detail_ok": false,
+   "label": "Otodom",
+   "status": "odrzucona",
+   "reason": "cena/metraż z listy",
+   "first_seen": "2026-12-24T15:05:03+01:00",
+   "last_seen": "2026-12-24T15:05:03+01:00",
+   "missing": 0,
+   "active": true
+  },
+  "otodom-ID4EwtN": {
+   "source": "otodom",
+   "source_id": "ID4EwtN",
+   "url": "https://www.otodom.pl/pl/oferta/4-pokoje-z-garazem-na-ursynowie-kabaty-ID4EwtN",
+   "title": "4 pokoje z garażem na Ursynowie - Kabaty",
+   "price": 5000.0,
+   "rent": 2000.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 98.0,
+   "rooms": 4,
+   "floor": null,
+   "street": "ul. Melchiora Wańkowicza",
+   "district_hint": "Warszawa, Ursynów, Kabaty",
+   "lat": null,
+   "lng": null,
+   "approx_m": 0,
+   "date_created": "2026-12-24T11:46:10+00:00",
+   "agency": "URSAE ",
+   "private_owner": false,
+   "photo": null,
+   "photos": [],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": null,
+   "commission_evidence": null,
+   "detail_ok": false,
+   "label": "Otodom",
+   "status": "odrzucona",
+   "reason": "cena/metraż z listy",
+   "first_seen": "2026-12-24T15:05:03+01:00",
+   "last_seen": "2026-12-24T15:05:03+01:00",
    "missing": 0,
    "active": true
   }
@@ -108323,6 +108441,10 @@
   "otodom-ID4vFgg": {
    "first_seen": "2026-12-23T15:05:05+01:00",
    "notified": true
+  },
+  "otodom-ID4EwwI": {
+   "first_seen": "2026-12-24T15:05:03+01:00",
+   "notified": true
   }
  },
  "sources": {
@@ -108332,10 +108454,10 @@
    "alerted": false,
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-24T08:05:39+01:00",
-   "last_try": "2026-12-24T08:05:39+01:00",
-   "count": 191,
-   "found": 423,
+   "last_ok": "2026-12-24T15:05:03+01:00",
+   "last_try": "2026-12-24T15:05:03+01:00",
+   "count": 190,
+   "found": 420,
    "problems": []
   },
   "morizon": {
@@ -108344,10 +108466,10 @@
    "alerted": false,
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-24T08:05:39+01:00",
-   "last_try": "2026-12-24T08:05:39+01:00",
-   "count": 124,
-   "found": 389,
+   "last_ok": "2026-12-24T15:05:03+01:00",
+   "last_try": "2026-12-24T15:05:03+01:00",
+   "count": 123,
+   "found": 386,
    "problems": []
   },
   "domiporta": {
@@ -108356,13 +108478,13 @@
    "alerted": false,
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-24T08:05:39+01:00",
-   "last_try": "2026-12-24T08:05:39+01:00",
+   "last_ok": "2026-12-24T15:05:03+01:00",
+   "last_try": "2026-12-24T15:05:03+01:00",
    "count": 71,
-   "found": 262,
+   "found": 261,
    "problems": []
   }
  },
- "last_run": "2026-12-24T08:05:39+01:00",
- "last_run_seconds": 703
+ "last_run": "2026-12-24T15:05:03+01:00",
+ "last_run_seconds": 112
 }
