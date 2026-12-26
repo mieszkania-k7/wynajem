@@ -108743,24 +108743,24 @@
  "sources": {
   "otodom": {
    "label": "Otodom",
-   "failures": 0,
+   "failures": 1,
    "alerted": false,
-   "ok": true,
-   "error": null,
+   "ok": false,
+   "error": "otodom.pl: błąd połączenia (ReadTimeout)",
    "last_ok": "2026-12-26T08:11:56+01:00",
-   "last_try": "2026-12-26T08:11:56+01:00",
+   "last_try": "2026-12-26T15:06:00+01:00",
    "count": 186,
    "found": 409,
    "problems": []
   },
   "morizon": {
    "label": "Morizon",
-   "failures": 1,
+   "failures": 2,
    "alerted": false,
    "ok": false,
-   "error": "morizon.pl: błąd połączenia (ReadTimeout)",
+   "error": "morizon.pl: błąd połączenia (RemoteProtocolError)",
    "last_ok": "2026-12-25T20:08:16+01:00",
-   "last_try": "2026-12-26T08:11:56+01:00",
+   "last_try": "2026-12-26T15:06:00+01:00",
    "count": 122,
    "found": 387,
    "problems": [
@@ -108769,17 +108769,17 @@
   },
   "domiporta": {
    "label": "Domiporta",
-   "failures": 1,
+   "failures": 2,
    "alerted": false,
    "ok": false,
-   "error": "domiporta.pl: błąd połączenia (RemoteProtocolError)",
+   "error": "domiporta.pl: błąd połączenia (ReadTimeout)",
    "last_ok": "2026-12-25T20:08:16+01:00",
-   "last_try": "2026-12-26T08:11:56+01:00",
+   "last_try": "2026-12-26T15:06:00+01:00",
    "count": 71,
    "found": 262,
    "problems": []
   }
  },
- "last_run": "2026-12-26T08:11:56+01:00",
- "last_run_seconds": 3677
+ "last_run": "2026-12-26T15:06:00+01:00",
+ "last_run_seconds": 3171
 }
