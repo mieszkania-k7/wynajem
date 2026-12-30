@@ -485,8 +485,9 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-12-23T15:05:05+01:00",
    "last_seen": "2026-12-23T15:05:05+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-30T20:13:28+01:00"
   },
   "otodom-ID4DQ5x": {
    "source": "otodom",
@@ -7311,8 +7312,9 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-30T20:13:28+01:00"
   },
   "otodom-ID4svDK": {
    "source": "otodom",
@@ -8377,8 +8379,9 @@
    "group": "otodom-ID4DJoj",
    "price_before": 5177.0,
    "last_seen": "2026-12-29T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-30T20:13:28+01:00"
   },
   "otodom-ID4DHte": {
    "source": "otodom",
@@ -9239,8 +9242,9 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-30T20:13:28+01:00"
   },
   "otodom-ID4vjbx": {
    "source": "otodom",
@@ -10130,8 +10134,9 @@
    "reason": "Targówek (nie Mieszkaniowy): stacja Zacisze-Wilno 2723 m",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-30T20:13:28+01:00"
   },
   "otodom-ID4DNWu": {
    "source": "otodom",
@@ -25632,8 +25637,9 @@
    "reason": "Targówek (nie Mieszkaniowy): stacja Zacisze-Wilno 2723 m",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-12-03T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-30T20:13:28+01:00"
   },
   "morizon-mzn2048301657": {
    "source": "morizon",
@@ -28390,7 +28396,7 @@
    "reason": "koszt 5645 zł",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-12-15T15:05:03+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048270024": {
@@ -51400,8 +51406,9 @@
    "group": null,
    "price_before": 4100.0,
    "last_seen": "2026-12-01T15:05:05+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-30T20:13:28+01:00"
   },
   "morizon-mzn2048359467": {
    "source": "morizon",
@@ -57504,7 +57511,7 @@
    "group": "otodom-ID4DZpK",
    "price_before": 4000.0,
    "last_seen": "2026-11-19T20:08:31+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID4DYX7": {
@@ -58761,9 +58768,10 @@
    "reason": null,
    "first_seen": "2026-11-16T15:05:06+01:00",
    "last_seen": "2026-11-16T15:05:06+01:00",
-   "missing": 1,
-   "active": true,
-   "group": "otodom-ID4CGzm"
+   "missing": 2,
+   "active": false,
+   "group": "otodom-ID4CGzm",
+   "gone_at": "2026-12-30T20:13:28+01:00"
   },
   "otodom-ID4DYOI": {
    "source": "otodom",
@@ -60222,7 +60230,7 @@
    "reason": "poza lokalizacjami: Mokotów, Sielce, Warszawa",
    "first_seen": "2026-11-16T15:05:06+01:00",
    "last_seen": "2026-11-16T15:05:06+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "domiporta-154502534": {
@@ -66478,7 +66486,7 @@
    "source_id": "ID4oaQ5",
    "url": "https://www.otodom.pl/pl/oferta/panorama-warszawy-87m-4-pokoje-11-pietro-pl-en-ID4oaQ5",
    "title": "Panorama Warszawy, 87m²,4 pokoje, 11 piętro, PL/EN",
-   "price": 4900.0,
+   "price": 5200.0,
    "rent": 1600.0,
    "rent_evidence": "pole „czynsz” w Otodom",
    "area": 87.0,
@@ -66502,8 +66510,8 @@
    "label": "Otodom",
    "status": "odrzucona",
    "reason": "cena/metraż z listy",
-   "first_seen": "2026-12-11T15:05:06+01:00",
-   "last_seen": "2026-12-11T15:05:06+01:00",
+   "first_seen": "2026-12-30T20:13:28+01:00",
+   "last_seen": "2026-12-30T20:13:28+01:00",
    "missing": 0,
    "active": true
   },
@@ -77031,8 +77039,9 @@
    "group": "otodom-ID4EcZN",
    "price_before": 3000.0,
    "last_seen": "2026-12-03T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-30T20:13:28+01:00"
   },
   "otodom-ID4EcY0": {
    "source": "otodom",
@@ -77077,8 +77086,9 @@
    "group": "otodom-ID4EcY0",
    "price_before": 3300.0,
    "last_seen": "2026-12-21T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-30T20:13:28+01:00"
   },
   "otodom-ID4EcQp": {
    "source": "otodom",
@@ -77192,8 +77202,9 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-30T15:05:05+01:00",
    "last_seen": "2026-11-30T15:05:05+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-30T20:13:28+01:00"
   },
   "otodom-ID4EcuO": {
    "source": "otodom",
@@ -77236,9 +77247,10 @@
    "reason": null,
    "first_seen": "2026-11-30T15:05:05+01:00",
    "last_seen": "2026-12-28T15:05:05+01:00",
-   "missing": 1,
-   "active": true,
-   "group": "otodom-ID4EcuO"
+   "missing": 2,
+   "active": false,
+   "group": "otodom-ID4EcuO",
+   "gone_at": "2026-12-30T20:13:28+01:00"
   },
   "otodom-ID4Ectd": {
    "source": "otodom",
@@ -77755,8 +77767,9 @@
    "group": null,
    "price_before": 4000.0,
    "last_seen": "2026-12-14T15:09:07+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-30T20:13:28+01:00"
   },
   "otodom-ID4E5du": {
    "source": "otodom",
@@ -78006,9 +78019,10 @@
    "reason": null,
    "first_seen": "2026-11-30T15:05:05+01:00",
    "last_seen": "2026-11-30T15:05:05+01:00",
-   "missing": 1,
-   "active": true,
-   "group": "otodom-ID4dxQX"
+   "missing": 2,
+   "active": false,
+   "group": "otodom-ID4dxQX",
+   "gone_at": "2026-12-30T20:13:28+01:00"
   },
   "otodom-ID4EcBP": {
    "source": "otodom",
@@ -78053,8 +78067,9 @@
    "group": "otodom-ID4EcBP",
    "price_before": 3400.0,
    "last_seen": "2026-12-08T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-30T20:13:28+01:00"
   },
   "otodom-ID4Ecvm": {
    "source": "otodom",
@@ -78097,9 +78112,10 @@
    "reason": null,
    "first_seen": "2026-11-30T15:05:05+01:00",
    "last_seen": "2026-11-30T15:05:05+01:00",
-   "missing": 1,
-   "active": true,
-   "group": "otodom-ID4Ecvm"
+   "missing": 2,
+   "active": false,
+   "group": "otodom-ID4Ecvm",
+   "gone_at": "2026-12-30T20:13:28+01:00"
   },
   "otodom-ID4EbUA": {
    "source": "otodom",
@@ -80192,8 +80208,9 @@
    "group": "morizon-mzn2048450115",
    "price_before": 3500.0,
    "last_seen": "2026-12-03T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-30T20:13:28+01:00"
   },
   "morizon-mzn2048471319": {
    "source": "morizon",
@@ -80581,8 +80598,9 @@
    "reason": "poza lokalizacjami: Służew, Mokotów, Warszawa",
    "first_seen": "2026-12-01T15:05:05+01:00",
    "last_seen": "2026-12-01T15:05:05+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-30T20:13:28+01:00"
   },
   "morizon-mzn2048466120": {
    "source": "morizon",
@@ -81945,8 +81963,9 @@
    "reason": "poza lokalizacjami: Służew, Mokotów, Warszawa",
    "first_seen": "2026-12-01T15:05:05+01:00",
    "last_seen": "2026-12-01T15:05:05+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-30T20:13:28+01:00"
   },
   "domiporta-157029140": {
    "source": "domiporta",
@@ -84405,7 +84424,7 @@
    "reason": "poza lokalizacjami: Mokotów, Osiedle Wierzbno, Wierzbno",
    "first_seen": "2026-12-03T15:05:06+01:00",
    "last_seen": "2026-12-03T15:05:06+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048487477": {
@@ -84854,9 +84873,10 @@
    "reason": null,
    "first_seen": "2026-12-03T15:05:06+01:00",
    "last_seen": "2026-12-03T15:05:06+01:00",
-   "missing": 1,
-   "active": true,
-   "group": "otodom-ID4EgcH"
+   "missing": 2,
+   "active": false,
+   "group": "otodom-ID4EgcH",
+   "gone_at": "2026-12-30T20:13:28+01:00"
   },
   "domiporta-157033144": {
    "source": "domiporta",
@@ -86242,7 +86262,7 @@
    "reason": "poza lokalizacjami: Mokotów, Osiedle Wierzbno, Wierzbno",
    "first_seen": "2026-12-04T15:05:06+01:00",
    "last_seen": "2026-12-04T15:05:06+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "domiporta-157034621": {
@@ -86495,9 +86515,10 @@
    "reason": null,
    "first_seen": "2026-12-08T15:05:06+01:00",
    "last_seen": "2026-12-08T15:05:06+01:00",
-   "missing": 1,
-   "active": true,
-   "group": "otodom-ID4Ekfz"
+   "missing": 2,
+   "active": false,
+   "group": "otodom-ID4Ekfz",
+   "gone_at": "2026-12-30T20:13:28+01:00"
   },
   "otodom-ID4Ekdb": {
    "source": "otodom",
@@ -91759,9 +91780,10 @@
    "reason": null,
    "first_seen": "2026-12-09T15:05:06+01:00",
    "last_seen": "2026-12-09T15:05:06+01:00",
-   "missing": 1,
-   "active": true,
-   "group": "otodom-ID4DTLN"
+   "missing": 2,
+   "active": false,
+   "group": "otodom-ID4DTLN",
+   "gone_at": "2026-12-30T20:13:28+01:00"
   },
   "otodom-ID4El9I": {
    "source": "otodom",
@@ -92901,8 +92923,9 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-12-21T15:05:06+01:00",
    "last_seen": "2026-12-21T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-30T20:13:28+01:00"
   },
   "otodom-ID4sm4I": {
    "source": "otodom",
@@ -96486,7 +96509,7 @@
    "reason": "koszt 5700 zł",
    "first_seen": "2026-12-14T15:09:07+01:00",
    "last_seen": "2026-12-14T15:09:07+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048551321": {
@@ -97147,7 +97170,7 @@
    "reason": "koszt 5700 zł",
    "first_seen": "2026-12-14T15:09:07+01:00",
    "last_seen": "2026-12-14T15:09:07+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "domiporta-157045455": {
@@ -104062,9 +104085,10 @@
    "reason": null,
    "first_seen": "2026-12-21T20:10:13+01:00",
    "last_seen": "2026-12-21T20:10:13+01:00",
-   "missing": 1,
-   "active": true,
-   "group": "otodom-ID4EtZB"
+   "missing": 2,
+   "active": false,
+   "group": "otodom-ID4EtZB",
+   "gone_at": "2026-12-30T20:13:28+01:00"
   },
   "otodom-ID4EtYX": {
    "source": "otodom",
@@ -106669,8 +106693,9 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-12-26T08:11:56+01:00",
    "last_seen": "2026-12-26T08:11:56+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-30T20:13:28+01:00"
   },
   "otodom-ID4EwGr": {
    "source": "otodom",
@@ -107081,7 +107106,7 @@
    "source_id": "ID4Ev1I",
    "url": "https://www.otodom.pl/pl/oferta/promocja-800-zl-na-start-swietna-lokalizacja-bez-prowizji-ID4Ev1I",
    "title": "Promocja 800 zł na start. Świetna lokalizacja. Bez prowizji",
-   "price": 4500.0,
+   "price": 4600.0,
    "rent": 1200.0,
    "rent_evidence": "pole „czynsz” w Otodom",
    "area": 69.0,
@@ -107105,8 +107130,8 @@
    "label": "Otodom",
    "status": "odrzucona",
    "reason": "cena/metraż z listy",
-   "first_seen": "2026-12-28T08:10:42+01:00",
-   "last_seen": "2026-12-28T08:10:42+01:00",
+   "first_seen": "2026-12-30T20:13:28+01:00",
+   "last_seen": "2026-12-30T20:13:28+01:00",
    "missing": 0,
    "active": true
   },
@@ -108461,7 +108486,7 @@
    "reason": null,
    "first_seen": "2026-12-28T20:05:07+01:00",
    "last_seen": "2026-12-28T20:05:07+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "morizon-mzn2048239312"
   },
@@ -108588,7 +108613,7 @@
    "reason": null,
    "first_seen": "2026-12-29T15:05:06+01:00",
    "last_seen": "2026-12-29T15:05:06+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID4ExnT"
   },
@@ -109172,8 +109197,9 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-12-29T15:05:06+01:00",
    "last_seen": "2026-12-29T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-30T20:13:28+01:00"
   },
   "otodom-ID4Ey0y": {
    "source": "otodom",
@@ -110502,6 +110528,51 @@
    "last_seen": "2026-12-30T15:05:05+01:00",
    "missing": 0,
    "active": true
+  },
+  "otodom-ID4Eyad": {
+   "source": "otodom",
+   "source_id": "ID4Eyad",
+   "url": "https://www.otodom.pl/pl/oferta/2-pokoje-54-m-balkon-garaz-goclaw-ID4Eyad",
+   "title": "2 pokoje | 54 m² | balkon | garaż | Gocław",
+   "price": 3700.0,
+   "rent": 994.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 54.0,
+   "rooms": 2,
+   "floor": "7",
+   "street": "Motorowa",
+   "district_hint": "Warszawa, Praga-Południe, Gocław",
+   "lat": 52.234726,
+   "lng": 21.081528,
+   "approx_m": 0,
+   "date_created": "2026-12-30T15:42:45+00:00",
+   "agency": "Lares Estates",
+   "private_owner": false,
+   "photo": null,
+   "photos": [],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": true,
+   "commission_evidence": "ogłoszenie biura: Lares Estates",
+   "detail_ok": true,
+   "label": "Otodom",
+   "total": 4694.0,
+   "area_label": "Praga-Południe · Gocław",
+   "zone": "praga_poludnie",
+   "star": false,
+   "approx": false,
+   "stations": [
+    "🚆 Grochów 2300 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "ok",
+   "reason": null,
+   "first_seen": "2026-12-30T20:13:28+01:00",
+   "last_seen": "2026-12-30T20:13:28+01:00",
+   "missing": 0,
+   "active": true,
+   "group": "otodom-ID4Eyad"
   }
  },
  "groups": {
@@ -112692,6 +112763,10 @@
   "morizon-mzn2048611151": {
    "first_seen": "2026-12-30T15:05:05+01:00",
    "notified": true
+  },
+  "otodom-ID4Eyad": {
+   "first_seen": "2026-12-30T20:13:28+01:00",
+   "notified": true
   }
  },
  "sources": {
@@ -112701,10 +112776,10 @@
    "alerted": false,
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-30T15:05:05+01:00",
-   "last_try": "2026-12-30T15:05:05+01:00",
-   "count": 182,
-   "found": 400,
+   "last_ok": "2026-12-30T20:13:28+01:00",
+   "last_try": "2026-12-30T20:13:28+01:00",
+   "count": 172,
+   "found": 399,
    "problems": []
   },
   "morizon": {
@@ -112713,10 +112788,10 @@
    "alerted": false,
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-30T15:05:05+01:00",
-   "last_try": "2026-12-30T15:05:05+01:00",
-   "count": 126,
-   "found": 387,
+   "last_ok": "2026-12-30T20:13:28+01:00",
+   "last_try": "2026-12-30T20:13:28+01:00",
+   "count": 125,
+   "found": 383,
    "problems": []
   },
   "domiporta": {
@@ -112725,13 +112800,13 @@
    "alerted": false,
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-30T15:05:05+01:00",
-   "last_try": "2026-12-30T15:05:05+01:00",
-   "count": 75,
-   "found": 270,
+   "last_ok": "2026-12-30T20:13:28+01:00",
+   "last_try": "2026-12-30T20:13:28+01:00",
+   "count": 74,
+   "found": 267,
    "problems": []
   }
  },
- "last_run": "2026-12-30T15:05:05+01:00",
- "last_run_seconds": 147
+ "last_run": "2026-12-30T20:13:28+01:00",
+ "last_run_seconds": 371
 }
