@@ -14017,7 +14017,7 @@
    "group": null,
    "price_before": 3400.0,
    "last_seen": "2026-11-26T08:07:26+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID4DLPU": {
@@ -15987,7 +15987,7 @@
    "group": "otodom-ID4DzAy",
    "price_before": 3700.0,
    "last_seen": "2026-12-08T15:05:06+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID4DykF": {
@@ -26450,7 +26450,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-12-03T15:05:06+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2047695000": {
@@ -27610,7 +27610,7 @@
    "reason": "poza lokalizacjami: Osiedle Sadyba, Mokotów, Czerniaków",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-12-03T15:05:06+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048318795": {
@@ -28396,8 +28396,9 @@
    "reason": "koszt 5645 zł",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-12-15T15:05:03+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-31T15:05:06+01:00"
   },
   "morizon-mzn2048270024": {
    "source": "morizon",
@@ -30515,7 +30516,7 @@
    "reason": "poza lokalizacjami: Stegny, Mokotów, Warszawa",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048151699": {
@@ -32475,7 +32476,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2047953358": {
@@ -35147,7 +35148,7 @@
    "group": "morizon-mzn2048302911",
    "price_before": 3400.0,
    "last_seen": "2026-11-27T15:17:47+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048302778": {
@@ -45706,7 +45707,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "domiporta-156798888": {
@@ -46446,7 +46447,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "domiporta-155874224": {
@@ -57303,7 +57304,7 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-16T15:05:06+01:00",
    "last_seen": "2026-11-16T15:05:06+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID4DZyd": {
@@ -57511,8 +57512,9 @@
    "group": "otodom-ID4DZpK",
    "price_before": 4000.0,
    "last_seen": "2026-11-19T20:08:31+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-31T15:05:06+01:00"
   },
   "otodom-ID4DYX7": {
    "source": "otodom",
@@ -60230,8 +60232,9 @@
    "reason": "poza lokalizacjami: Mokotów, Sielce, Warszawa",
    "first_seen": "2026-11-16T15:05:06+01:00",
    "last_seen": "2026-11-16T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-31T15:05:06+01:00"
   },
   "domiporta-154502534": {
    "source": "domiporta",
@@ -60885,7 +60888,7 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-17T15:05:06+01:00",
    "last_seen": "2026-12-02T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID4AkMa": {
@@ -66591,10 +66594,9 @@
    "status": "odrzucona",
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-23T15:05:05+01:00",
-   "last_seen": "2026-11-23T15:05:05+01:00",
-   "missing": 2,
-   "active": false,
-   "gone_at": "2026-12-23T20:05:16+01:00"
+   "last_seen": "2026-12-31T15:05:06+01:00",
+   "missing": 0,
+   "active": true
   },
   "otodom-ID4E6TN": {
    "source": "otodom",
@@ -79372,7 +79374,7 @@
    "reason": null,
    "first_seen": "2026-12-01T15:05:05+01:00",
    "last_seen": "2026-12-01T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID4EesR"
   },
@@ -79624,7 +79626,7 @@
    "group": "otodom-ID4Ee9C",
    "price_before": 4500.0,
    "last_seen": "2026-12-02T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID4Ee1I": {
@@ -81478,7 +81480,7 @@
    "reason": "Ursynów: cała ul. Jurajska ≥ 2090 m od metra",
    "first_seen": "2026-12-01T15:05:05+01:00",
    "last_seen": "2026-12-01T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048457923": {
@@ -82366,10 +82368,10 @@
   "otodom-ID4Efos": {
    "source": "otodom",
    "source_id": "ID4Efos",
-   "url": "https://www.otodom.pl/pl/oferta/mieszkanie-55-m-warszawa-ID4Efos",
-   "title": "Mieszkanie, 55 m², Warszawa",
-   "price": 4600.0,
-   "rent": 1200.0,
+   "url": "https://www.otodom.pl/pl/oferta/saska-kepa-56m2-apartament-w-kamienicy-w-sasiedz-ID4Efos",
+   "title": "Saska Kępa, 56m2 apartament w Kamienicy, w sąsiedz",
+   "price": 4200.0,
+   "rent": 1400.0,
    "rent_evidence": "pole „czynsz” w Otodom",
    "area": 55.0,
    "rooms": 2,
@@ -82392,8 +82394,8 @@
    "label": "Otodom",
    "status": "odrzucona",
    "reason": "cena/metraż z listy",
-   "first_seen": "2026-12-02T15:05:05+01:00",
-   "last_seen": "2026-12-02T15:05:05+01:00",
+   "first_seen": "2026-12-31T15:05:06+01:00",
+   "last_seen": "2026-12-31T15:05:06+01:00",
    "missing": 0,
    "active": true
   },
@@ -84424,8 +84426,9 @@
    "reason": "poza lokalizacjami: Mokotów, Osiedle Wierzbno, Wierzbno",
    "first_seen": "2026-12-03T15:05:06+01:00",
    "last_seen": "2026-12-03T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-31T15:05:06+01:00"
   },
   "morizon-mzn2048487477": {
    "source": "morizon",
@@ -84706,7 +84709,7 @@
    "group": "morizon-mzn2048206464",
    "price_before": 3990.0,
    "last_seen": "2026-12-23T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "domiporta-157033725": {
@@ -86262,8 +86265,9 @@
    "reason": "poza lokalizacjami: Mokotów, Osiedle Wierzbno, Wierzbno",
    "first_seen": "2026-12-04T15:05:06+01:00",
    "last_seen": "2026-12-04T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-31T15:05:06+01:00"
   },
   "domiporta-157034621": {
    "source": "domiporta",
@@ -91779,11 +91783,10 @@
    "status": "ok",
    "reason": null,
    "first_seen": "2026-12-09T15:05:06+01:00",
-   "last_seen": "2026-12-09T15:05:06+01:00",
-   "missing": 2,
-   "active": false,
-   "group": "otodom-ID4DTLN",
-   "gone_at": "2026-12-30T20:13:28+01:00"
+   "last_seen": "2026-12-31T15:05:06+01:00",
+   "missing": 0,
+   "active": true,
+   "group": "otodom-ID4DTLN"
   },
   "otodom-ID4El9I": {
    "source": "otodom",
@@ -96509,8 +96512,9 @@
    "reason": "koszt 5700 zł",
    "first_seen": "2026-12-14T15:09:07+01:00",
    "last_seen": "2026-12-14T15:09:07+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-31T15:05:06+01:00"
   },
   "morizon-mzn2048551321": {
    "source": "morizon",
@@ -97170,8 +97174,9 @@
    "reason": "koszt 5700 zł",
    "first_seen": "2026-12-14T15:09:07+01:00",
    "last_seen": "2026-12-14T15:09:07+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2026-12-31T15:05:06+01:00"
   },
   "domiporta-157045455": {
    "source": "domiporta",
@@ -103021,7 +103026,7 @@
    "reason": null,
    "first_seen": "2026-12-21T15:05:06+01:00",
    "last_seen": "2026-12-21T15:05:06+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID4zbQ4"
   },
@@ -103793,7 +103798,7 @@
    "reason": "koszt 5520 zł",
    "first_seen": "2026-12-21T15:05:06+01:00",
    "last_seen": "2026-12-21T15:05:06+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "domiporta-157051459": {
@@ -104689,7 +104694,7 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-12-23T15:05:05+01:00",
    "last_seen": "2026-12-23T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID4Eucc": {
@@ -105017,7 +105022,7 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-12-23T15:05:05+01:00",
    "last_seen": "2026-12-23T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048586998": {
@@ -106780,9 +106785,9 @@
    "source_id": "mzn2048580403",
    "url": "https://www.morizon.pl/oferta/wynajem-mieszkanie-warszawa-praga-poludnie-podskarbinska-58m2-mzn2048580403",
    "title": "3 pokoje | 58,5 m² | Podskarbińska 30 | Garaż w cenie",
-   "price": 5300.0,
+   "price": 5100.0,
    "rent": 1100.0,
-   "rent_evidence": "…a najmu: 4 200 zł miesięcznie Czynsz administracyjny: ok. 1 100 zł miesięcznie Miejsce postojowe w garażu…",
+   "rent_evidence": "…a najmu: 4 000 zł miesięcznie Czynsz administracyjny: ok. 1 100 zł miesięcznie Miejsce postojowe w garażu…",
    "area": 58.0,
    "rooms": 3,
    "floor": "4/5",
@@ -106798,14 +106803,14 @@
    "photos": [
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/d0/c4/50075049_1717712379.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/d0/c4/50075049_1717712325.jpg",
-    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/d0/c4/50075049_1717711793.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/d0/c4/50075049_1717711761.jpg",
-    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/d0/c4/50075049_1717712377.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/d0/c4/50075049_1717710017.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/d0/c4/50075049_1717709971.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/d0/c4/50075049_1717710323.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/d0/c4/50075049_1717710353.jpg",
-    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/d0/c4/50075049_1717711003.jpg"
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/d0/c4/50075049_1717711003.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/d0/c4/50075049_1717711015.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/d0/c4/50075049_1717711053.jpg"
    ],
    "pets": null,
    "pets_evidence": null,
@@ -106813,7 +106818,7 @@
    "commission_evidence": "…najem długoterminowy. Oferta bezpośrednio od właściciela – bez prowizji. Zapraszam do kontaktu i…",
    "detail_ok": true,
    "label": "Morizon",
-   "total": 6400.0,
+   "total": 6200.0,
    "area_label": "Praga-Południe · Grochów",
    "zone": "praga_poludnie",
    "star": false,
@@ -106824,11 +106829,11 @@
    "praga_agency": false,
    "institutional": false,
    "status": "odrzucona",
-   "reason": "koszt 6400 zł",
+   "reason": "koszt 6200 zł",
    "first_seen": "2026-12-26T20:12:34+01:00",
    "group": null,
-   "price_before": 5500.0,
-   "last_seen": "2026-12-28T15:05:05+01:00",
+   "price_before": 5300.0,
+   "last_seen": "2026-12-31T15:05:06+01:00",
    "missing": 0,
    "active": true
   },
@@ -108486,9 +108491,10 @@
    "reason": null,
    "first_seen": "2026-12-28T20:05:07+01:00",
    "last_seen": "2026-12-28T20:05:07+01:00",
-   "missing": 1,
-   "active": true,
-   "group": "morizon-mzn2048239312"
+   "missing": 2,
+   "active": false,
+   "group": "morizon-mzn2048239312",
+   "gone_at": "2026-12-31T15:05:06+01:00"
   },
   "domiporta-157056128": {
    "source": "domiporta",
@@ -108613,9 +108619,10 @@
    "reason": null,
    "first_seen": "2026-12-29T15:05:06+01:00",
    "last_seen": "2026-12-29T15:05:06+01:00",
-   "missing": 1,
-   "active": true,
-   "group": "otodom-ID4ExnT"
+   "missing": 2,
+   "active": false,
+   "group": "otodom-ID4ExnT",
+   "gone_at": "2026-12-31T15:05:06+01:00"
   },
   "otodom-ID4Ex04": {
    "source": "otodom",
@@ -109492,7 +109499,7 @@
    "reason": "ulica Targowa",
    "first_seen": "2026-12-30T15:05:05+01:00",
    "last_seen": "2026-12-30T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID4Ey2z": {
@@ -109526,7 +109533,7 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-12-30T15:05:05+01:00",
    "last_seen": "2026-12-30T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID4ExEx": {
@@ -109795,7 +109802,7 @@
    "reason": null,
    "first_seen": "2026-12-30T15:05:05+01:00",
    "last_seen": "2026-12-30T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "morizon-mzn2048611151"
   },
@@ -110236,7 +110243,7 @@
    "reason": "koszt 6080 zł",
    "first_seen": "2026-12-30T15:05:05+01:00",
    "last_seen": "2026-12-30T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "domiporta-157058053": {
@@ -110573,6 +110580,450 @@
    "missing": 0,
    "active": true,
    "group": "otodom-ID4Eyad"
+  },
+  "otodom-ID4Eyp8": {
+   "source": "otodom",
+   "source_id": "ID4Eyp8",
+   "url": "https://www.otodom.pl/pl/oferta/3-pokoje-60-m-balkon-i-garaz-praga-poludnie-okolice-balatonu-ID4Eyp8",
+   "title": "3 pokoje | 60 m² | Balkon i garaż | Praga-Południe, okolice Balatonu",
+   "price": 3000.0,
+   "rent": 1500.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 60.0,
+   "rooms": 3,
+   "floor": "3",
+   "street": "kard. Aleksandra Kakowskiego",
+   "district_hint": "Warszawa, Praga-Południe, Gocław",
+   "lat": 52.231052,
+   "lng": 21.08621,
+   "approx_m": 0,
+   "date_created": "2026-12-31T09:50:37+00:00",
+   "agency": "Skylight Brokers | Skylight Premium",
+   "private_owner": false,
+   "photo": null,
+   "photos": [],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": true,
+   "commission_evidence": "ogłoszenie biura: Skylight Brokers | Skylight Premium",
+   "detail_ok": true,
+   "label": "Otodom",
+   "total": 4500.0,
+   "area_label": "Praga-Południe · Gocław",
+   "zone": "praga_poludnie",
+   "star": false,
+   "approx": false,
+   "stations": [
+    "🚆 Olszynka Grochowska 2500 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "ok",
+   "reason": null,
+   "first_seen": "2026-12-31T15:05:06+01:00",
+   "last_seen": "2026-12-31T15:05:06+01:00",
+   "missing": 0,
+   "active": true,
+   "group": "otodom-ID4Eyp8"
+  },
+  "otodom-ID4Eyid": {
+   "source": "otodom",
+   "source_id": "ID4Eyid",
+   "url": "https://www.otodom.pl/pl/oferta/wynajme-3-pokojowe-mieszkanie-na-goclawiu-ID4Eyid",
+   "title": "wynajmę 3 pokojowe mieszkanie na Gocławiu",
+   "price": 2750.0,
+   "rent": 1200.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 62.0,
+   "rooms": 3,
+   "floor": "2",
+   "street": "ul. Jana Nagórskiego",
+   "district_hint": "Warszawa, Praga-Południe, Gocław",
+   "lat": 52.224472,
+   "lng": 21.089989,
+   "approx_m": 0,
+   "date_created": "2026-12-30T20:24:12+00:00",
+   "agency": null,
+   "private_owner": true,
+   "photo": null,
+   "photos": [],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": false,
+   "commission_evidence": "ogłoszenie prywatne",
+   "detail_ok": true,
+   "label": "Otodom",
+   "total": 3950.0,
+   "area_label": "Praga-Południe · Gocław",
+   "zone": "praga_poludnie",
+   "star": false,
+   "approx": false,
+   "stations": [
+    "🚆 Olszynka Grochowska 3030 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "ok",
+   "reason": null,
+   "first_seen": "2026-12-31T15:05:06+01:00",
+   "last_seen": "2026-12-31T15:05:06+01:00",
+   "missing": 0,
+   "active": true,
+   "group": "otodom-ID4Eyid"
+  },
+  "otodom-ID4Eyp9": {
+   "source": "otodom",
+   "source_id": "ID4Eyp9",
+   "url": "https://www.otodom.pl/pl/oferta/78-m-2-duze-pokoje-i-kuchnia-kamienica-metro-dworzec-wilenski-ID4Eyp9",
+   "title": "78 m² | 2 duże pokoje i kuchnia | Kamienica | Metro Dworzec Wileński",
+   "price": 4000.0,
+   "rent": 1200.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 78.0,
+   "rooms": 2,
+   "floor": "2",
+   "street": "Targowa",
+   "district_hint": "Warszawa, Praga-Północ, Stara Praga",
+   "lat": 52.253952,
+   "lng": 21.03697,
+   "approx_m": 0,
+   "date_created": "2026-12-31T09:50:44+00:00",
+   "agency": "Royalton Premium Real Estate",
+   "private_owner": false,
+   "photo": null,
+   "photos": [],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": true,
+   "commission_evidence": "ogłoszenie biura: Royalton Premium Real Estate",
+   "detail_ok": true,
+   "label": "Otodom",
+   "total": 5200.0,
+   "area_label": null,
+   "zone": null,
+   "star": false,
+   "approx": false,
+   "stations": [
+    "🚇 Dworzec Wileński 60 m",
+    "🚆 Wileńska 230 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "odrzucona",
+   "reason": "ulica Targowa",
+   "first_seen": "2026-12-31T15:05:06+01:00",
+   "last_seen": "2026-12-31T15:05:06+01:00",
+   "missing": 0,
+   "active": true
+  },
+  "otodom-ID4EyiO": {
+   "source": "otodom",
+   "source_id": "ID4EyiO",
+   "url": "https://www.otodom.pl/pl/oferta/3-pokoje-58-m-metro-trocka-loggia-od-zaraz-bezposrednio-ID4EyiO",
+   "title": "3 pokoje | 58 m² | Metro Trocka | Loggia | Od zaraz - bezpośrednio.",
+   "price": 3400.0,
+   "rent": 937.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 58.0,
+   "rooms": 3,
+   "floor": "5",
+   "street": "ul. Orłowska",
+   "district_hint": "Warszawa, Targówek, Targówek Mieszkaniowy",
+   "lat": 52.274673,
+   "lng": 21.053377,
+   "approx_m": 0,
+   "date_created": "2026-12-30T20:58:53+00:00",
+   "agency": null,
+   "private_owner": true,
+   "photo": null,
+   "photos": [],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": false,
+   "commission_evidence": "ogłoszenie prywatne",
+   "detail_ok": true,
+   "label": "Otodom",
+   "total": 4337.0,
+   "area_label": "Targówek Mieszkaniowy",
+   "zone": "targowek_mieszkaniowy",
+   "star": false,
+   "approx": false,
+   "stations": [
+    "🚇 Trocka 60 m",
+    "🚆 Targówek 1160 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "ok",
+   "reason": null,
+   "first_seen": "2026-12-31T15:05:06+01:00",
+   "last_seen": "2026-12-31T15:05:06+01:00",
+   "missing": 0,
+   "active": true,
+   "group": "otodom-ID4EyiO"
+  },
+  "otodom-ID4Eywe": {
+   "source": "otodom",
+   "source_id": "ID4Eywe",
+   "url": "https://www.otodom.pl/pl/oferta/trzypokojowe-mieszkanie-z-garazem-ul-klobucka-ID4Eywe",
+   "title": "Trzypokojowe mieszkanie z garażem ul. Kłobucka",
+   "price": 4300.0,
+   "rent": 1200.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 66.76,
+   "rooms": 3,
+   "floor": "1",
+   "street": "Kłobucka",
+   "district_hint": "Warszawa, Ursynów, Wyczółki",
+   "lat": 52.159985,
+   "lng": 20.993032,
+   "approx_m": 0,
+   "date_created": "2026-12-31T12:20:08+00:00",
+   "agency": "Skylight Brokers | Skylight Premium",
+   "private_owner": false,
+   "photo": null,
+   "photos": [],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": true,
+   "commission_evidence": "ogłoszenie biura: Skylight Brokers | Skylight Premium",
+   "detail_ok": true,
+   "label": "Otodom",
+   "total": 5500.0,
+   "area_label": null,
+   "zone": null,
+   "star": false,
+   "approx": false,
+   "stations": [
+    "🚆 Okęcie 740 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "odrzucona",
+   "reason": "Ursynów: metro 2334 m (limit 500 m)",
+   "first_seen": "2026-12-31T15:05:06+01:00",
+   "last_seen": "2026-12-31T15:05:06+01:00",
+   "missing": 0,
+   "active": true
+  },
+  "morizon-mzn2048611939": {
+   "source": "morizon",
+   "source_id": "mzn2048611939",
+   "url": "https://www.morizon.pl/oferta/wynajem-mieszkanie-warszawa-mokotow-podchorazych-74m2-mzn2048611939",
+   "title": "Łazienki królewskie 100 m I Cisza i spokój I Kameralność",
+   "price": 5500.0,
+   "rent": 1000.0,
+   "rent_evidence": "…y okres najmu: 12 miesięcy, - czynsz administracyjny: 1000 zł, - kaucja zabezpieczająca: jeden miesią…",
+   "area": 74.0,
+   "rooms": 3,
+   "floor": "1/3",
+   "street": "Podchorążych",
+   "district_hint": "Warszawa, Mokotów",
+   "lat": 52.20800168226561,
+   "lng": 21.047193698189556,
+   "approx_m": 1500,
+   "date_created": "2026-12-31",
+   "agency": "The Estate Warsaw",
+   "private_owner": false,
+   "photo": "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/c8/87/50101191_1728947911_mieszkanie-warszawa-mokotow-ul-podchorazych.jpg",
+   "photos": [
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/c8/87/50101191_1728947911_mieszkanie-warszawa-mokotow-ul-podchorazych.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/c8/87/50101191_1728947943_mieszkanie-warszawa-mokotow-ul-podchorazych.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/c8/87/50101191_1728947969_mieszkanie-warszawa-mokotow-ul-podchorazych.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/c8/87/50101191_1728948117_mieszkanie-warszawa-mokotow-ul-podchorazych.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/c8/87/50101191_1728948127_mieszkanie-warszawa-mokotow-ul-podchorazych.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/c8/87/50101191_1728948131_mieszkanie-warszawa-mokotow-ul-podchorazych.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/c8/87/50101191_1728948145_mieszkanie-warszawa-mokotow-ul-podchorazych.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/c8/87/50101191_1728948163_mieszkanie-warszawa-mokotow-ul-podchorazych.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/c8/87/50101191_1728948197_mieszkanie-warszawa-mokotow-ul-podchorazych.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/c8/87/50101191_1728948237_mieszkanie-warszawa-mokotow-ul-podchorazych.jpg"
+   ],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": true,
+   "commission_evidence": "ogłoszenie biura: The Estate Warsaw",
+   "detail_ok": true,
+   "label": "Morizon",
+   "total": 6500.0,
+   "area_label": null,
+   "zone": null,
+   "star": false,
+   "approx": true,
+   "stations": [
+    "🚇 Politechnika ~2390 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "odrzucona",
+   "reason": "koszt 6500 zł",
+   "first_seen": "2026-12-31T15:05:06+01:00",
+   "last_seen": "2026-12-31T15:05:06+01:00",
+   "missing": 0,
+   "active": true
+  },
+  "domiporta-157058635": {
+   "source": "domiporta",
+   "source_id": "157058635",
+   "url": "https://www.domiporta.pl/nieruchomosci/wynajme-mieszkanie-trzypokojowe-warszawa-mokotow-bobrowiecka-79m2/157058635",
+   "title": "mieszkanie na wynajem 79m2 mieszkanie Warszawa, Mokotów, Bobrowiecka",
+   "price": 5300.0,
+   "rent": 1700.0,
+   "rent_evidence": "pole „czynsz” w Domiporcie",
+   "area": 79.0,
+   "rooms": 3,
+   "floor": null,
+   "street": "Bobrowiecka",
+   "district_hint": "Mokotów",
+   "lat": null,
+   "lng": null,
+   "approx_m": null,
+   "date_created": null,
+   "agency": null,
+   "private_owner": null,
+   "photo": "https://galeria.domiporta.pl/pictures/small/12/13/e9/e913b1bf7dcdae26d9a9e4d0c82419e6fa6c4b09/wynajme-mieszkanie-warszawa-mokotow.jpg",
+   "photos": [
+    "https://galeria.domiporta.pl/pictures/small/12/13/e9/e913b1bf7dcdae26d9a9e4d0c82419e6fa6c4b09/wynajme-mieszkanie-warszawa-mokotow.jpg"
+   ],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": null,
+   "commission_evidence": null,
+   "detail_ok": false,
+   "label": "Domiporta",
+   "status": "odrzucona",
+   "reason": "cena/metraż z listy",
+   "first_seen": "2026-12-31T15:05:06+01:00",
+   "last_seen": "2026-12-31T15:05:06+01:00",
+   "missing": 0,
+   "active": true
+  },
+  "domiporta-157058603": {
+   "source": "domiporta",
+   "source_id": "157058603",
+   "url": "https://www.domiporta.pl/nieruchomosci/wynajme-mieszkanie-trzypokojowe-warszawa-mokotow-podchorazych-74m2/157058603",
+   "title": "mieszkanie na wynajem 74m2 mieszkanie Warszawa, Mokotów, Podchorążych",
+   "price": 5500.0,
+   "rent": 1000.0,
+   "rent_evidence": "pole „czynsz” w Domiporcie",
+   "area": 74.0,
+   "rooms": 3,
+   "floor": null,
+   "street": "Podchorążych",
+   "district_hint": "Mokotów",
+   "lat": null,
+   "lng": null,
+   "approx_m": null,
+   "date_created": null,
+   "agency": null,
+   "private_owner": null,
+   "photo": "https://galeria.domiporta.pl/pictures/small/13/82/fc/fc823bb90b46b30422a9aad9e4af7143ba0f9ef3/wynajme-mieszkanie-warszawa-mokotow.jpg",
+   "photos": [
+    "https://galeria.domiporta.pl/pictures/small/13/82/fc/fc823bb90b46b30422a9aad9e4af7143ba0f9ef3/wynajme-mieszkanie-warszawa-mokotow.jpg"
+   ],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": null,
+   "commission_evidence": null,
+   "detail_ok": false,
+   "label": "Domiporta",
+   "status": "odrzucona",
+   "reason": "cena/metraż z listy",
+   "first_seen": "2026-12-31T15:05:06+01:00",
+   "last_seen": "2026-12-31T15:05:06+01:00",
+   "missing": 0,
+   "active": true
+  },
+  "domiporta-157058645": {
+   "source": "domiporta",
+   "source_id": "157058645",
+   "url": "https://www.domiporta.pl/nieruchomosci/wynajme-mieszkanie-trzypokojowe-warszawa-ursynow-puszczyka-64m2/157058645",
+   "title": "mieszkanie na wynajem 64m2 mieszkanie Warszawa, Ursynów, Puszczyka",
+   "price": 3700.0,
+   "rent": 1200.0,
+   "rent_evidence": "pole „czynsz” w Domiporcie",
+   "area": 64.0,
+   "rooms": 3,
+   "floor": null,
+   "street": "Puszczyka",
+   "district_hint": "Ursynów",
+   "lat": 52.159118984081594,
+   "lng": 21.02238152758139,
+   "approx_m": 1500,
+   "date_created": "2026-12-31",
+   "agency": "Open Estate",
+   "private_owner": false,
+   "photo": "https://galeria.domiporta.pl/pictures/small/15/45/3b/3b45e3a772963a899edea26aa7a19f185555c1a6/wynajme-mieszkanie-warszawa-ursynow.jpg",
+   "photos": [
+    "https://galeria.domiporta.pl/pictures/big/15/45/3b/3b45e3a772963a899edea26aa7a19f185555c1a6/wynajme-mieszkanie-warszawa-ursynow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/13/a1/5e/5ea1c2cf2061c3173ef2f8afdc8fea95a87bfa9d/wynajme-mieszkanie-warszawa-ursynow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/10/3c/91/913c0b990c0e03b09e8e1041267823d0c3d06ec0/wynajme-mieszkanie-warszawa-ursynow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/13/51/02/025132a2cc0288405a6b40a91c7f969d8e652d07/wynajme-mieszkanie-warszawa-ursynow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/14/1e/0b/0b1e47d3705a700e7a652805dadb9d72b5614750/wynajme-mieszkanie-warszawa-ursynow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/12/5a/a0/a05a22c21accc1548f97680bae44e5b0a9498147/wynajme-mieszkanie-warszawa-ursynow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/19/82/9b/9b8291e4296447740efae1b1ee0773173ad5418f/wynajme-mieszkanie-warszawa-ursynow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/15/2d/c2/c22de6b133fc04cd5bf41105e7baea05c4918485/wynajme-mieszkanie-warszawa-ursynow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/14/8f/a7/a78fdbc18ee43b745e8007632c61f6744c4fbad6/wynajme-mieszkanie-warszawa-ursynow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/13/48/40/404836df2df22fc853b26bba05d2c16e2b537352/wynajme-mieszkanie-warszawa-ursynow.jpg"
+   ],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": true,
+   "commission_evidence": "ogłoszenie biura: Open Estate",
+   "detail_ok": true,
+   "label": "Domiporta",
+   "total": 4900.0,
+   "area_label": "Ursynów · Wysoki Ursynów",
+   "zone": "ursynow",
+   "star": false,
+   "approx": true,
+   "stations": [
+    "🚇 Ursynów ~430 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "ok",
+   "reason": null,
+   "first_seen": "2026-12-31T15:05:06+01:00",
+   "last_seen": "2026-12-31T15:05:06+01:00",
+   "missing": 0,
+   "active": true,
+   "group": "morizon-mzn2048239513"
+  },
+  "domiporta-157058447": {
+   "source": "domiporta",
+   "source_id": "157058447",
+   "url": "https://www.domiporta.pl/nieruchomosci/wynajme-mieszkanie-czteropokojowe-warszawa-ursynow-natolin-87m2/157058447",
+   "title": "mieszkanie na wynajem 87m2 mieszkanie Warszawa, Ursynów Natolin",
+   "price": 5200.0,
+   "rent": 1500.0,
+   "rent_evidence": "pole „czynsz” w Domiporcie",
+   "area": 87.3,
+   "rooms": 4,
+   "floor": null,
+   "street": null,
+   "district_hint": "Ursynów Natolin",
+   "lat": null,
+   "lng": null,
+   "approx_m": null,
+   "date_created": null,
+   "agency": null,
+   "private_owner": null,
+   "photo": "https://galeria.domiporta.pl/pictures/small/15/50/32/3250ecfc57f9a3970ef513dd20b12cfda4d98937/wynajme-mieszkanie-warszawa-ursynow_natolin.jpg",
+   "photos": [
+    "https://galeria.domiporta.pl/pictures/small/15/50/32/3250ecfc57f9a3970ef513dd20b12cfda4d98937/wynajme-mieszkanie-warszawa-ursynow_natolin.jpg"
+   ],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": null,
+   "commission_evidence": null,
+   "detail_ok": false,
+   "label": "Domiporta",
+   "status": "odrzucona",
+   "reason": "cena/metraż z listy",
+   "first_seen": "2026-12-31T15:05:06+01:00",
+   "last_seen": "2026-12-31T15:05:06+01:00",
+   "missing": 0,
+   "active": true
   }
  },
  "groups": {
@@ -112767,6 +113218,18 @@
   "otodom-ID4Eyad": {
    "first_seen": "2026-12-30T20:13:28+01:00",
    "notified": true
+  },
+  "otodom-ID4Eyp8": {
+   "first_seen": "2026-12-31T15:05:06+01:00",
+   "notified": true
+  },
+  "otodom-ID4Eyid": {
+   "first_seen": "2026-12-31T15:05:06+01:00",
+   "notified": true
+  },
+  "otodom-ID4EyiO": {
+   "first_seen": "2026-12-31T15:05:06+01:00",
+   "notified": true
   }
  },
  "sources": {
@@ -112776,10 +113239,10 @@
    "alerted": false,
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-30T20:13:28+01:00",
-   "last_try": "2026-12-30T20:13:28+01:00",
-   "count": 172,
-   "found": 399,
+   "last_ok": "2026-12-31T15:05:06+01:00",
+   "last_try": "2026-12-31T15:05:06+01:00",
+   "count": 174,
+   "found": 395,
    "problems": []
   },
   "morizon": {
@@ -112788,10 +113251,10 @@
    "alerted": false,
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-30T20:13:28+01:00",
-   "last_try": "2026-12-30T20:13:28+01:00",
-   "count": 125,
-   "found": 383,
+   "last_ok": "2026-12-31T15:05:06+01:00",
+   "last_try": "2026-12-31T15:05:06+01:00",
+   "count": 124,
+   "found": 375,
    "problems": []
   },
   "domiporta": {
@@ -112800,13 +113263,13 @@
    "alerted": false,
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-30T20:13:28+01:00",
-   "last_try": "2026-12-30T20:13:28+01:00",
-   "count": 74,
-   "found": 267,
+   "last_ok": "2026-12-31T15:05:06+01:00",
+   "last_try": "2026-12-31T15:05:06+01:00",
+   "count": 75,
+   "found": 268,
    "problems": []
   }
  },
- "last_run": "2026-12-30T20:13:28+01:00",
- "last_run_seconds": 371
+ "last_run": "2026-12-31T15:05:06+01:00",
+ "last_run_seconds": 118
 }
