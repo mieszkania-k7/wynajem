@@ -24322,8 +24322,9 @@
    "group": "otodom-ID4CLOX",
    "price_before": 4500.0,
    "last_seen": "2026-12-28T20:05:07+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2027-01-01T15:05:05+01:00"
   },
   "morizon-mzn2047933205": {
    "source": "morizon",
@@ -29739,8 +29740,9 @@
    "group": null,
    "price_before": 4000.0,
    "last_seen": "2026-11-27T15:17:47+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2027-01-01T15:05:05+01:00"
   },
   "morizon-mzn2048207377": {
    "source": "morizon",
@@ -40703,8 +40705,9 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-12-14T15:09:07+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2027-01-01T15:05:05+01:00"
   },
   "domiporta-156761320": {
    "source": "domiporta",
@@ -41399,8 +41402,9 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-12-14T15:09:07+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2027-01-01T15:05:05+01:00"
   },
   "domiporta-156999559": {
    "source": "domiporta",
@@ -46589,8 +46593,9 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-12-14T15:09:07+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2027-01-01T15:05:05+01:00"
   },
   "domiporta-155124274": {
    "source": "domiporta",
@@ -46622,8 +46627,9 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-12-14T15:09:07+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2027-01-01T15:05:05+01:00"
   },
   "domiporta-155117739": {
    "source": "domiporta",
@@ -46688,8 +46694,9 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-12-14T15:09:07+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2027-01-01T15:05:05+01:00"
   },
   "domiporta-154994322": {
    "source": "domiporta",
@@ -46788,8 +46795,9 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-12-14T15:09:07+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2027-01-01T15:05:05+01:00"
   },
   "domiporta-154857114": {
    "source": "domiporta",
@@ -50099,8 +50107,9 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2027-01-01T15:05:05+01:00"
   },
   "domiporta-156959719": {
    "source": "domiporta",
@@ -60755,8 +60764,9 @@
    "group": "otodom-ID4E0Io",
    "price_before": 3900.0,
    "last_seen": "2026-12-08T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2027-01-01T15:05:05+01:00"
   },
   "otodom-ID4E0zn": {
    "source": "otodom",
@@ -65410,7 +65420,7 @@
    "source_id": "ID4E4bT",
    "url": "https://www.otodom.pl/pl/oferta/3-pokoje-58-m-z-balkonem-metro-kondratowicza-2-miejsca-w-garazu-ID4E4bT",
    "title": "3 pokoje, 58 m² z balkonem | Metro Kondratowicza | 2 miejsca w garażu",
-   "price": 3500.0,
+   "price": 3100.0,
    "rent": 1200.0,
    "rent_evidence": "pole „czynsz” w Otodom",
    "area": 58.0,
@@ -65432,7 +65442,7 @@
    "commission_evidence": "ogłoszenie prywatne",
    "detail_ok": true,
    "label": "Otodom",
-   "total": 4700.0,
+   "total": 4300.0,
    "area_label": null,
    "zone": null,
    "star": false,
@@ -65445,10 +65455,11 @@
    "status": "odrzucona",
    "reason": "Targówek (nie Mieszkaniowy): stacja Zacisze-Wilno 2386 m",
    "first_seen": "2026-11-20T15:05:06+01:00",
-   "last_seen": "2026-11-20T15:05:06+01:00",
-   "missing": 2,
-   "active": false,
-   "gone_at": "2026-12-21T20:10:13+01:00"
+   "group": null,
+   "price_before": 3500.0,
+   "last_seen": "2027-01-01T15:05:05+01:00",
+   "missing": 0,
+   "active": true
   },
   "otodom-ID4E4BK": {
    "source": "otodom",
@@ -69542,7 +69553,7 @@
    "source_id": "mzn2048413526",
    "url": "https://www.morizon.pl/oferta/wynajem-mieszkanie-warszawa-targowek-ludwika-kondratowicza-58m2-mzn2048413526",
    "title": "3 pokoje, 58 m² z balkonem |  Metro Kondratowicza 200 m  |  2 miejsca w garażu",
-   "price": 3500.0,
+   "price": 3100.0,
    "rent": null,
    "rent_evidence": null,
    "area": 58.0,
@@ -69567,7 +69578,7 @@
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/e5/58/49741049_1665037533.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/e5/58/49741049_1665037555.jpg",
     "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/e5/58/49741049_1665037561.jpg",
-    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/e5/58/49741049_1665037599.jpg"
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/e5/58/49741049_1710600699_3-pokoje-58-m2-z-balkonem-metro-kondratowicza-200-m-2-miejsca-w-garazu.jpg"
    ],
    "pets": null,
    "pets_evidence": null,
@@ -69575,7 +69586,7 @@
    "commission_evidence": null,
    "detail_ok": true,
    "label": "Morizon",
-   "total": 3500.0,
+   "total": 3100.0,
    "area_label": null,
    "zone": null,
    "star": false,
@@ -69588,7 +69599,9 @@
    "status": "odrzucona",
    "reason": "Targówek (nie Mieszkaniowy): stacja Zacisze-Wilno 3363 m",
    "first_seen": "2026-11-24T15:05:05+01:00",
-   "last_seen": "2026-12-03T15:05:06+01:00",
+   "group": null,
+   "price_before": 3500.0,
+   "last_seen": "2027-01-01T15:05:05+01:00",
    "missing": 0,
    "active": true
   },
@@ -80726,8 +80739,9 @@
    "group": null,
    "price_before": 4500.0,
    "last_seen": "2026-12-14T15:09:07+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2027-01-01T15:05:05+01:00"
   },
   "morizon-mzn2048465920": {
    "source": "morizon",
@@ -82501,7 +82515,7 @@
    "reason": null,
    "first_seen": "2026-12-02T15:05:05+01:00",
    "last_seen": "2026-12-02T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID46EYH"
   },
@@ -82593,7 +82607,7 @@
    "reason": null,
    "first_seen": "2026-12-02T15:05:05+01:00",
    "last_seen": "2026-12-02T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID4EfcZ"
   },
@@ -82675,7 +82689,7 @@
    "group": "otodom-ID4q8g1",
    "price_before": 3900.0,
    "last_seen": "2026-12-28T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID47eWx": {
@@ -82756,8 +82770,9 @@
    "group": null,
    "price_before": 3600.0,
    "last_seen": "2026-12-21T20:10:13+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2027-01-01T15:05:05+01:00"
   },
   "otodom-ID4EfG6": {
    "source": "otodom",
@@ -82936,7 +82951,7 @@
    "group": null,
    "price_before": 4400.0,
    "last_seen": "2026-12-14T15:09:07+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID4Eeyv": {
@@ -91181,8 +91196,9 @@
    "reason": "poza lokalizacjami: Osiedle Służewiec Południowy, Służewiec, Mokotów",
    "first_seen": "2026-12-08T15:05:06+01:00",
    "last_seen": "2026-12-08T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2027-01-01T15:05:05+01:00"
   },
   "domiporta-157037454": {
    "source": "domiporta",
@@ -92773,9 +92789,10 @@
    "reason": null,
    "first_seen": "2026-12-09T15:05:06+01:00",
    "last_seen": "2026-12-09T15:05:06+01:00",
-   "missing": 1,
-   "active": true,
-   "group": "morizon-mzn2048532426"
+   "missing": 2,
+   "active": false,
+   "group": "morizon-mzn2048532426",
+   "gone_at": "2027-01-01T15:05:05+01:00"
   },
   "otodom-ID4Em0n": {
    "source": "otodom",
@@ -111050,6 +111067,51 @@
    "last_seen": "2026-12-31T15:05:06+01:00",
    "missing": 0,
    "active": true
+  },
+  "otodom-ID4xF04": {
+   "source": "otodom",
+   "source_id": "ID4xF04",
+   "url": "https://www.otodom.pl/pl/oferta/nowe-3-pokojowe-na-ciszewskiego-ID4xF04",
+   "title": "NOWE 3 POKOJOWE NA CISZEWSKIEGO",
+   "price": 4200.0,
+   "rent": 1100.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 64.4,
+   "rooms": 3,
+   "floor": "2",
+   "street": "ul. Józefa Feliksa Ciszewskiego",
+   "district_hint": "Warszawa, Ursynów, Ursynów-Centrum",
+   "lat": 52.153976,
+   "lng": 21.041174,
+   "approx_m": 0,
+   "date_created": "2025-08-12T08:11:00+00:00",
+   "agency": null,
+   "private_owner": true,
+   "photo": null,
+   "photos": [],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": false,
+   "commission_evidence": "ogłoszenie prywatne",
+   "detail_ok": true,
+   "label": "Otodom",
+   "total": 5300.0,
+   "area_label": "Ursynów · Wysoki Ursynów",
+   "zone": "ursynow",
+   "star": false,
+   "approx": false,
+   "stations": [
+    "🚇 Stokłosy 410 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "ok",
+   "reason": null,
+   "first_seen": "2027-01-01T15:05:05+01:00",
+   "last_seen": "2027-01-01T15:05:05+01:00",
+   "missing": 0,
+   "active": true,
+   "group": "otodom-ID4xF04"
   }
  },
  "groups": {
@@ -113256,6 +113318,10 @@
   "otodom-ID4EyiO": {
    "first_seen": "2026-12-31T15:05:06+01:00",
    "notified": true
+  },
+  "otodom-ID4xF04": {
+   "first_seen": "2027-01-01T15:05:05+01:00",
+   "notified": true
   }
  },
  "sources": {
@@ -113265,10 +113331,10 @@
    "alerted": false,
    "ok": true,
    "error": null,
-   "last_ok": "2027-01-01T08:05:03+01:00",
-   "last_try": "2027-01-01T08:05:03+01:00",
+   "last_ok": "2027-01-01T15:05:05+01:00",
+   "last_try": "2027-01-01T15:05:05+01:00",
    "count": 170,
-   "found": 392,
+   "found": 390,
    "problems": []
   },
   "morizon": {
@@ -113277,9 +113343,9 @@
    "alerted": false,
    "ok": true,
    "error": null,
-   "last_ok": "2027-01-01T08:05:03+01:00",
-   "last_try": "2027-01-01T08:05:03+01:00",
-   "count": 121,
+   "last_ok": "2027-01-01T15:05:05+01:00",
+   "last_try": "2027-01-01T15:05:05+01:00",
+   "count": 119,
    "found": 370,
    "problems": []
   },
@@ -113289,13 +113355,13 @@
    "alerted": false,
    "ok": true,
    "error": null,
-   "last_ok": "2027-01-01T08:05:03+01:00",
-   "last_try": "2027-01-01T08:05:03+01:00",
+   "last_ok": "2027-01-01T15:05:05+01:00",
+   "last_try": "2027-01-01T15:05:05+01:00",
    "count": 75,
    "found": 260,
    "problems": []
   }
  },
- "last_run": "2027-01-01T08:05:03+01:00",
- "last_run_seconds": 103
+ "last_run": "2027-01-01T15:05:05+01:00",
+ "last_run_seconds": 116
 }
