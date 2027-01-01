@@ -24322,7 +24322,7 @@
    "group": "otodom-ID4CLOX",
    "price_before": 4500.0,
    "last_seen": "2026-12-28T20:05:07+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2047933205": {
@@ -29739,7 +29739,7 @@
    "group": null,
    "price_before": 4000.0,
    "last_seen": "2026-11-27T15:17:47+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048207377": {
@@ -40703,7 +40703,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-12-14T15:09:07+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "domiporta-156761320": {
@@ -41399,7 +41399,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-12-14T15:09:07+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "domiporta-156999559": {
@@ -46589,7 +46589,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-12-14T15:09:07+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "domiporta-155124274": {
@@ -46622,7 +46622,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-12-14T15:09:07+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "domiporta-155117739": {
@@ -46688,7 +46688,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-12-14T15:09:07+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "domiporta-154994322": {
@@ -46788,7 +46788,7 @@
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-12-14T15:09:07+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "domiporta-154857114": {
@@ -50099,7 +50099,7 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "domiporta-156959719": {
@@ -60755,7 +60755,7 @@
    "group": "otodom-ID4E0Io",
    "price_before": 3900.0,
    "last_seen": "2026-12-08T15:05:06+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID4E0zn": {
@@ -61249,8 +61249,8 @@
    "status": "ok",
    "reason": null,
    "first_seen": "2026-11-17T15:05:06+01:00",
-   "last_seen": "2026-11-17T15:05:06+01:00",
-   "missing": 1,
+   "last_seen": "2027-01-01T08:05:03+01:00",
+   "missing": 0,
    "active": true,
    "group": "otodom-ID4E0y8"
   },
@@ -80502,8 +80502,9 @@
    "reason": "poza lokalizacjami: Mokotów, Osiedle Wierzbno, Wierzbno",
    "first_seen": "2026-12-01T15:05:05+01:00",
    "last_seen": "2026-12-01T15:05:05+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2027-01-01T08:05:03+01:00"
   },
   "morizon-mzn2048466431": {
    "source": "morizon",
@@ -80725,7 +80726,7 @@
    "group": null,
    "price_before": 4500.0,
    "last_seen": "2026-12-14T15:09:07+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048465920": {
@@ -81886,8 +81887,9 @@
    "reason": "poza lokalizacjami: Mokotów, Osiedle Wierzbno, Wierzbno",
    "first_seen": "2026-12-01T15:05:05+01:00",
    "last_seen": "2026-12-01T15:05:05+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2027-01-01T08:05:03+01:00"
   },
   "domiporta-157029285": {
    "source": "domiporta",
@@ -82754,7 +82756,7 @@
    "group": null,
    "price_before": 3600.0,
    "last_seen": "2026-12-21T20:10:13+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID4EfG6": {
@@ -83025,8 +83027,9 @@
    "group": null,
    "price_before": 3800.0,
    "last_seen": "2026-12-14T15:09:07+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2027-01-01T08:05:03+01:00"
   },
   "otodom-ID4EeU6": {
    "source": "otodom",
@@ -85581,8 +85584,9 @@
    "reason": "Wesoła: stacja 3871 m (limit 600 m)",
    "first_seen": "2026-12-04T15:05:06+01:00",
    "last_seen": "2026-12-04T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2027-01-01T08:05:03+01:00"
   },
   "morizon-mzn2048507042": {
    "source": "morizon",
@@ -91177,7 +91181,7 @@
    "reason": "poza lokalizacjami: Osiedle Służewiec Południowy, Służewiec, Mokotów",
    "first_seen": "2026-12-08T15:05:06+01:00",
    "last_seen": "2026-12-08T15:05:06+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "domiporta-157037454": {
@@ -92769,7 +92773,7 @@
    "reason": null,
    "first_seen": "2026-12-09T15:05:06+01:00",
    "last_seen": "2026-12-09T15:05:06+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "morizon-mzn2048532426"
   },
@@ -113261,10 +113265,10 @@
    "alerted": false,
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-31T20:18:10+01:00",
-   "last_try": "2026-12-31T20:18:10+01:00",
+   "last_ok": "2027-01-01T08:05:03+01:00",
+   "last_try": "2027-01-01T08:05:03+01:00",
    "count": 170,
-   "found": 393,
+   "found": 392,
    "problems": []
   },
   "morizon": {
@@ -113273,10 +113277,10 @@
    "alerted": false,
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-31T20:18:10+01:00",
-   "last_try": "2026-12-31T20:18:10+01:00",
+   "last_ok": "2027-01-01T08:05:03+01:00",
+   "last_try": "2027-01-01T08:05:03+01:00",
    "count": 121,
-   "found": 374,
+   "found": 370,
    "problems": []
   },
   "domiporta": {
@@ -113285,13 +113289,13 @@
    "alerted": false,
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-31T20:18:10+01:00",
-   "last_try": "2026-12-31T20:18:10+01:00",
+   "last_ok": "2027-01-01T08:05:03+01:00",
+   "last_try": "2027-01-01T08:05:03+01:00",
    "count": 75,
-   "found": 268,
+   "found": 260,
    "problems": []
   }
  },
- "last_run": "2026-12-31T20:18:10+01:00",
- "last_run_seconds": 149
+ "last_run": "2027-01-01T08:05:03+01:00",
+ "last_run_seconds": 103
 }
