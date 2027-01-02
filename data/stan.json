@@ -28924,7 +28924,7 @@
    "group": null,
    "price_before": 3700.0,
    "last_seen": "2026-12-03T15:05:06+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048253339": {
@@ -40805,7 +40805,7 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "domiporta-156527543": {
@@ -45843,7 +45843,7 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "domiporta-156695347": {
@@ -46146,7 +46146,7 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "domiporta-156532085": {
@@ -48186,7 +48186,7 @@
    "reason": "Ursynów: metro 854 m (limit 500 m)",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "domiporta-156982117": {
@@ -78835,7 +78835,7 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-30T15:05:05+01:00",
    "last_seen": "2026-11-30T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "domiporta-157026981": {
@@ -79899,7 +79899,7 @@
    "group": "morizon-mzn2048467657",
    "price_before": 3400.0,
    "last_seen": "2026-12-03T15:05:06+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048465743": {
@@ -82562,9 +82562,10 @@
    "reason": null,
    "first_seen": "2026-12-02T15:05:05+01:00",
    "last_seen": "2026-12-02T15:05:05+01:00",
-   "missing": 1,
-   "active": true,
-   "group": "otodom-ID4Efdp"
+   "missing": 2,
+   "active": false,
+   "group": "otodom-ID4Efdp",
+   "gone_at": "2027-01-02T08:10:01+01:00"
   },
   "otodom-ID4EfcZ": {
    "source": "otodom",
@@ -83184,9 +83185,10 @@
    "reason": null,
    "first_seen": "2026-12-02T15:05:05+01:00",
    "last_seen": "2026-12-02T15:05:05+01:00",
-   "missing": 1,
-   "active": true,
-   "group": "otodom-ID4Efdp"
+   "missing": 2,
+   "active": false,
+   "group": "otodom-ID4Efdp",
+   "gone_at": "2027-01-02T08:10:01+01:00"
   },
   "morizon-mzn2048475356": {
    "source": "morizon",
@@ -91145,7 +91147,7 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-12-08T15:05:06+01:00",
    "last_seen": "2026-12-08T15:05:06+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "domiporta-157037749": {
@@ -111395,6 +111397,196 @@
    "last_seen": "2027-01-01T20:05:06+01:00",
    "missing": 0,
    "active": true
+  },
+  "otodom-ID4fuow": {
+   "source": "otodom",
+   "source_id": "ID4fuow",
+   "url": "https://www.otodom.pl/pl/oferta/mieszkanie-4-pok-na-goclawiu-71m2-wyposazone-ID4fuow",
+   "title": "Mieszkanie 4 pok. na Gocławiu 71m2 WYPOSAŻONE",
+   "price": 4200.0,
+   "rent": 900.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 72.0,
+   "rooms": 4,
+   "floor": "7",
+   "street": "ul. gen. Tadeusza Bora-Komorowskiego",
+   "district_hint": "Warszawa, Praga-Południe, Gocław",
+   "lat": 52.225933,
+   "lng": 21.084093,
+   "approx_m": 500,
+   "date_created": "2022-02-21T12:39:23+00:00",
+   "agency": null,
+   "private_owner": true,
+   "photo": null,
+   "photos": [],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": false,
+   "commission_evidence": "ogłoszenie prywatne",
+   "detail_ok": true,
+   "label": "Otodom",
+   "total": 5100.0,
+   "area_label": "Praga-Południe · Gocław",
+   "zone": "praga_poludnie",
+   "star": false,
+   "approx": true,
+   "stations": [
+    "🚆 Olszynka Grochowska ~3060 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "ok",
+   "reason": null,
+   "first_seen": "2027-01-02T08:10:01+01:00",
+   "last_seen": "2027-01-02T08:10:01+01:00",
+   "missing": 0,
+   "active": true,
+   "group": "otodom-ID4fuow"
+  },
+  "otodom-ID4EySB": {
+   "source": "otodom",
+   "source_id": "ID4EySB",
+   "url": "https://www.otodom.pl/pl/oferta/3-pokoje-z-garazem-na-ursynowie-blisko-metra-ID4EySB",
+   "title": "3 pokoje z garażem na Ursynowie, blisko metra",
+   "price": 3400.0,
+   "rent": 1600.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 62.0,
+   "rooms": 3,
+   "floor": "5",
+   "street": "ul. Polnej Róży",
+   "district_hint": "Warszawa, Ursynów, Kabaty",
+   "lat": 52.128853,
+   "lng": 21.063536,
+   "approx_m": 0,
+   "date_created": "2027-01-01T21:51:41+00:00",
+   "agency": null,
+   "private_owner": true,
+   "photo": null,
+   "photos": [],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": false,
+   "commission_evidence": "ogłoszenie prywatne",
+   "detail_ok": true,
+   "label": "Otodom",
+   "total": 5000.0,
+   "area_label": "Ursynów · Kabaty",
+   "zone": "ursynow",
+   "star": false,
+   "approx": false,
+   "stations": [
+    "🚇 Kabaty 290 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "ok",
+   "reason": null,
+   "first_seen": "2027-01-02T08:10:01+01:00",
+   "last_seen": "2027-01-02T08:10:01+01:00",
+   "missing": 0,
+   "active": true,
+   "group": "otodom-ID4EySB"
+  },
+  "otodom-ID4EyRY": {
+   "source": "otodom",
+   "source_id": "ID4EyRY",
+   "url": "https://www.otodom.pl/pl/oferta/bezposrednio-2-pokoje-2-balkony-i-klimatyzacja-al-ken-47-ID4EyRY",
+   "title": "BEZPOŚREDNIO 2 pokoje, 2 balkony i klimatyzacja al.KEN 47",
+   "price": 3500.0,
+   "rent": 750.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 58.0,
+   "rooms": 2,
+   "floor": "1",
+   "street": "al. Aleja Komisji Edukacji Narodowej",
+   "district_hint": "Warszawa, Ursynów, Natolin",
+   "lat": 52.14316,
+   "lng": 21.05309,
+   "approx_m": 0,
+   "date_created": "2027-01-01T21:11:14+00:00",
+   "agency": null,
+   "private_owner": true,
+   "photo": null,
+   "photos": [],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": false,
+   "commission_evidence": "ogłoszenie prywatne",
+   "detail_ok": true,
+   "label": "Otodom",
+   "total": 4250.0,
+   "area_label": "Ursynów · Natolin",
+   "zone": "ursynow",
+   "star": false,
+   "approx": false,
+   "stations": [
+    "🚇 Natolin 230 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "ok",
+   "reason": null,
+   "first_seen": "2027-01-02T08:10:01+01:00",
+   "last_seen": "2027-01-02T08:10:01+01:00",
+   "missing": 0,
+   "active": true,
+   "group": "otodom-ID4EyRY"
+  },
+  "domiporta-157058715": {
+   "source": "domiporta",
+   "source_id": "157058715",
+   "url": "https://www.domiporta.pl/nieruchomosci/wynajme-mieszkanie-dwupokojowe-warszawa-mokotow-zbyszka-cybulskiego-78m2/157058715",
+   "title": "mieszkanie na wynajem 78m2 mieszkanie Warszawa, Mokotów, Zbyszka Cybulskiego",
+   "price": 5000.0,
+   "rent": null,
+   "rent_evidence": null,
+   "area": 78.0,
+   "rooms": 2,
+   "floor": null,
+   "street": "Zbyszka Cybulskiego",
+   "district_hint": "Mokotów",
+   "lat": 52.20135430914527,
+   "lng": 21.04155364725332,
+   "approx_m": 1500,
+   "date_created": "2026-12-31",
+   "agency": "ART SERVICE Nieruchomości",
+   "private_owner": false,
+   "photo": "https://galeria.domiporta.pl/pictures/small/14/22/f1/f12243a99d44a150e646fb923da1b57a8c0f7ba7/wynajme-mieszkanie-warszawa-mokotow.jpg",
+   "photos": [
+    "https://galeria.domiporta.pl/pictures/big/14/22/f1/f12243a99d44a150e646fb923da1b57a8c0f7ba7/wynajme-mieszkanie-warszawa-mokotow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/16/93/3a/3a9364e173bc7295de5cb54adf12fa1abda0a846/wynajme-mieszkanie-warszawa-mokotow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/11/f7/87/87f7aa2d5edc75d8a0fd1a7afc4f913da82d33c8/wynajme-mieszkanie-warszawa-mokotow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/19/7b/6f/6f7b9c692966c5c076baee155a3c883e3036ae23/wynajme-mieszkanie-warszawa-mokotow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/15/75/6e/6e75531b5b54105263041a4b61368e29f90802ab/wynajme-mieszkanie-warszawa-mokotow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/11/77/66/6677a945b206d3fd13d82cf436592d2d46f94e1c/wynajme-mieszkanie-warszawa-mokotow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/11/20/42/42201eb5901525c6a2ea3a05333cb174073aead6/wynajme-mieszkanie-warszawa-mokotow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/13/cf/75/75cfccd650eab0dc38d27ea901ea4e7c53f326a8/wynajme-mieszkanie-warszawa-mokotow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/14/15/0d/0d15d1a12102f2aff84b3b753d400d3d2d7f9472/wynajme-mieszkanie-warszawa-mokotow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/11/2c/09/092ca9c53585aeb9ab2287ad77c0fa42054e05ad/wynajme-mieszkanie-warszawa-mokotow.jpg"
+   ],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": true,
+   "commission_evidence": "ogłoszenie biura: ART SERVICE Nieruchomości",
+   "detail_ok": true,
+   "label": "Domiporta",
+   "total": 5000.0,
+   "area_label": null,
+   "zone": null,
+   "star": false,
+   "approx": true,
+   "stations": [
+    "🚇 Racławicka ~1990 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "odrzucona",
+   "reason": "poza lokalizacjami: Mokotów, Sielce, Warszawa",
+   "first_seen": "2027-01-02T08:10:01+01:00",
+   "last_seen": "2027-01-02T08:10:01+01:00",
+   "missing": 0,
+   "active": true
   }
  },
  "groups": {
@@ -113613,6 +113805,18 @@
   "otodom-ID4wKNh": {
    "first_seen": "2027-01-01T20:05:06+01:00",
    "notified": true
+  },
+  "otodom-ID4fuow": {
+   "first_seen": "2027-01-02T08:10:01+01:00",
+   "notified": true
+  },
+  "otodom-ID4EySB": {
+   "first_seen": "2027-01-02T08:10:01+01:00",
+   "notified": true
+  },
+  "otodom-ID4EyRY": {
+   "first_seen": "2027-01-02T08:10:01+01:00",
+   "notified": true
   }
  },
  "sources": {
@@ -113622,10 +113826,10 @@
    "alerted": false,
    "ok": true,
    "error": null,
-   "last_ok": "2027-01-01T20:05:06+01:00",
-   "last_try": "2027-01-01T20:05:06+01:00",
-   "count": 169,
-   "found": 393,
+   "last_ok": "2027-01-02T08:10:01+01:00",
+   "last_try": "2027-01-02T08:10:01+01:00",
+   "count": 171,
+   "found": 396,
    "problems": []
   },
   "morizon": {
@@ -113634,10 +113838,10 @@
    "alerted": false,
    "ok": true,
    "error": null,
-   "last_ok": "2027-01-01T20:05:06+01:00",
-   "last_try": "2027-01-01T20:05:06+01:00",
-   "count": 119,
-   "found": 369,
+   "last_ok": "2027-01-02T08:10:01+01:00",
+   "last_try": "2027-01-02T08:10:01+01:00",
+   "count": 118,
+   "found": 367,
    "problems": []
   },
   "domiporta": {
@@ -113646,13 +113850,13 @@
    "alerted": false,
    "ok": true,
    "error": null,
-   "last_ok": "2027-01-01T20:05:06+01:00",
-   "last_try": "2027-01-01T20:05:06+01:00",
+   "last_ok": "2027-01-02T08:10:01+01:00",
+   "last_try": "2027-01-02T08:10:01+01:00",
    "count": 75,
-   "found": 262,
+   "found": 257,
    "problems": []
   }
  },
- "last_run": "2027-01-01T20:05:06+01:00",
- "last_run_seconds": 115
+ "last_run": "2027-01-02T08:10:01+01:00",
+ "last_run_seconds": 114
 }
