@@ -28924,8 +28924,9 @@
    "group": null,
    "price_before": 3700.0,
    "last_seen": "2026-12-03T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2027-01-02T15:05:03+01:00"
   },
   "morizon-mzn2048253339": {
    "source": "morizon",
@@ -38425,10 +38426,9 @@
    "status": "stara",
    "reason": "dodana ponad 2 mies. temu",
    "first_seen": "2026-11-08T13:10:49+01:00",
-   "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 2,
-   "active": false,
-   "gone_at": "2026-12-04T15:05:06+01:00"
+   "last_seen": "2027-01-02T15:05:03+01:00",
+   "missing": 0,
+   "active": true
   },
   "morizon-mzn2048279371": {
    "source": "morizon",
@@ -40805,8 +40805,9 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2027-01-02T15:05:03+01:00"
   },
   "domiporta-156527543": {
    "source": "domiporta",
@@ -45843,8 +45844,9 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2027-01-02T15:05:03+01:00"
   },
   "domiporta-156695347": {
    "source": "domiporta",
@@ -46146,8 +46148,9 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2027-01-02T15:05:03+01:00"
   },
   "domiporta-156532085": {
    "source": "domiporta",
@@ -48186,8 +48189,9 @@
    "reason": "Ursynów: metro 854 m (limit 500 m)",
    "first_seen": "2026-11-08T13:10:49+01:00",
    "last_seen": "2026-11-08T13:29:38+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2027-01-02T15:05:03+01:00"
   },
   "domiporta-156982117": {
    "source": "domiporta",
@@ -61064,7 +61068,7 @@
    "source_id": "ID4DYRz",
    "url": "https://www.otodom.pl/pl/oferta/mokotow-58-m-2-bedrooms-green-view-2-parking-spaces-ID4DYRz",
    "title": "Mokotów | 58 m² | 2 Bedrooms | Green View | 2 Parking Spaces",
-   "price": 3800.0,
+   "price": 3700.0,
    "rent": 2000.0,
    "rent_evidence": "pole „czynsz” w Otodom",
    "area": 58.0,
@@ -61088,11 +61092,10 @@
    "label": "Otodom",
    "status": "odrzucona",
    "reason": "cena/metraż z listy",
-   "first_seen": "2026-12-08T15:05:06+01:00",
-   "last_seen": "2026-12-08T15:05:06+01:00",
-   "missing": 2,
-   "active": false,
-   "gone_at": "2026-12-16T08:05:06+01:00"
+   "first_seen": "2027-01-02T15:05:03+01:00",
+   "last_seen": "2027-01-02T15:05:03+01:00",
+   "missing": 0,
+   "active": true
   },
   "otodom-ID4E0TX": {
    "source": "otodom",
@@ -63789,7 +63792,7 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-18T20:05:28+01:00",
    "last_seen": "2026-11-18T20:05:28+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "domiporta-157015905": {
@@ -64115,7 +64118,7 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-19T20:08:31+01:00",
    "last_seen": "2026-11-19T20:08:31+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID4E2U6": {
@@ -73136,10 +73139,9 @@
    "status": "odrzucona",
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-27T15:17:47+01:00",
-   "last_seen": "2026-11-27T15:17:47+01:00",
-   "missing": 2,
-   "active": false,
-   "gone_at": "2026-12-27T08:14:23+01:00"
+   "last_seen": "2027-01-02T15:05:03+01:00",
+   "missing": 0,
+   "active": true
   },
   "otodom-ID4Ears": {
    "source": "otodom",
@@ -78835,8 +78837,9 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-11-30T15:05:05+01:00",
    "last_seen": "2026-11-30T15:05:05+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2027-01-02T15:05:03+01:00"
   },
   "domiporta-157026981": {
    "source": "domiporta",
@@ -79899,8 +79902,9 @@
    "group": "morizon-mzn2048467657",
    "price_before": 3400.0,
    "last_seen": "2026-12-03T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2027-01-02T15:05:03+01:00"
   },
   "morizon-mzn2048465743": {
    "source": "morizon",
@@ -82608,11 +82612,10 @@
    "status": "ok",
    "reason": null,
    "first_seen": "2026-12-02T15:05:05+01:00",
-   "last_seen": "2026-12-02T15:05:05+01:00",
-   "missing": 2,
-   "active": false,
-   "group": "otodom-ID4EfcZ",
-   "gone_at": "2027-01-01T20:05:06+01:00"
+   "last_seen": "2027-01-02T15:05:03+01:00",
+   "missing": 0,
+   "active": true,
+   "group": "otodom-ID4EfcZ"
   },
   "otodom-ID4vdSh": {
    "source": "otodom",
@@ -84084,7 +84087,7 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-12-03T15:05:06+01:00",
    "last_seen": "2026-12-03T15:05:06+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID4EfQ2": {
@@ -87191,7 +87194,7 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-12-28T15:05:05+01:00",
    "last_seen": "2026-12-28T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "otodom-ID4EiM4": {
@@ -88265,7 +88268,7 @@
    "reason": null,
    "first_seen": "2026-12-08T15:05:06+01:00",
    "last_seen": "2026-12-08T15:05:06+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true,
    "group": "otodom-ID4wMYr"
   },
@@ -89849,7 +89852,7 @@
    "reason": "poza lokalizacjami: Mokotów, Warszawa, Warszawa",
    "first_seen": "2026-12-08T15:05:06+01:00",
    "last_seen": "2026-12-08T15:05:06+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "morizon-mzn2048507937": {
@@ -91147,8 +91150,9 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-12-08T15:05:06+01:00",
    "last_seen": "2026-12-08T15:05:06+01:00",
-   "missing": 1,
-   "active": true
+   "missing": 2,
+   "active": false,
+   "gone_at": "2027-01-02T15:05:03+01:00"
   },
   "domiporta-157037749": {
    "source": "domiporta",
@@ -94261,7 +94265,7 @@
    "source_id": "ID4CTRd",
    "url": "https://www.otodom.pl/pl/oferta/3-oddz-pokoje-62-5-m2-w-sercu-grochowa-od-stycznia-27-ID4CTRd",
    "title": "3 oddz. pokoje | 62 5 m2 | w sercu Grochowa | od stycznia 27 |",
-   "price": 3000.0,
+   "price": 3500.0,
    "rent": 1610.0,
    "rent_evidence": "pole „czynsz” w Otodom",
    "area": 62.5,
@@ -94283,7 +94287,7 @@
    "commission_evidence": "…pośrednio przez właściciela – bez prowizji dla pośrednika. Agentom i biurom nieruc…",
    "detail_ok": true,
    "label": "Otodom",
-   "total": 4610.0,
+   "total": 5110.0,
    "area_label": "Praga-Południe · Grochów-Południowy",
    "zone": "praga_poludnie",
    "star": false,
@@ -94297,8 +94301,8 @@
    "reason": null,
    "first_seen": "2026-12-11T15:05:06+01:00",
    "group": "otodom-ID4CTRd",
-   "price_before": 3300.0,
-   "last_seen": "2026-12-23T15:05:05+01:00",
+   "price_before": 3000.0,
+   "last_seen": "2027-01-02T15:05:03+01:00",
    "missing": 0,
    "active": true
   },
@@ -95418,7 +95422,7 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-12-30T15:05:05+01:00",
    "last_seen": "2026-12-30T15:05:05+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "domiporta-157042923": {
@@ -99577,7 +99581,7 @@
    "reason": "cena/metraż z listy",
    "first_seen": "2026-12-16T08:05:06+01:00",
    "last_seen": "2026-12-16T08:05:06+01:00",
-   "missing": 0,
+   "missing": 1,
    "active": true
   },
   "domiporta-157047060": {
@@ -111587,6 +111591,284 @@
    "last_seen": "2027-01-02T08:10:01+01:00",
    "missing": 0,
    "active": true
+  },
+  "otodom-ID4EyUI": {
+   "source": "otodom",
+   "source_id": "ID4EyUI",
+   "url": "https://www.otodom.pl/pl/oferta/swiezo-po-remoncie-3-pokoje-55-m-kamienica-parking-ul-kawcza-ID4EyUI",
+   "title": "Świeżo po remoncie | 3 pokoje 55 m² | Kamienica parking | ul. Kawcza",
+   "price": 3400.0,
+   "rent": 970.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 55.0,
+   "rooms": 3,
+   "floor": "parter",
+   "street": "ul. Kawcza",
+   "district_hint": "Warszawa, Praga-Południe, Gocławek",
+   "lat": 52.237694,
+   "lng": 21.102934,
+   "approx_m": 0,
+   "date_created": "2027-01-02T08:35:40+00:00",
+   "agency": null,
+   "private_owner": true,
+   "photo": null,
+   "photos": [],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": false,
+   "commission_evidence": "ogłoszenie prywatne",
+   "detail_ok": true,
+   "label": "Otodom",
+   "total": 4370.0,
+   "area_label": "Praga-Południe · Grochów-Południowy",
+   "zone": "praga_poludnie",
+   "star": false,
+   "approx": false,
+   "stations": [
+    "🚆 Olszynka Grochowska 1370 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "ok",
+   "reason": null,
+   "first_seen": "2027-01-02T15:05:03+01:00",
+   "last_seen": "2027-01-02T15:05:03+01:00",
+   "missing": 0,
+   "active": true,
+   "group": "otodom-ID4EyUI"
+  },
+  "otodom-ID4EwCJ": {
+   "source": "otodom",
+   "source_id": "ID4EwCJ",
+   "url": "https://www.otodom.pl/pl/oferta/modern-3-room-75-m-ursynow-metro-stoklosy-a-c-direct-ID4EwCJ",
+   "title": "Modern 3-room 75 m² | Ursynów, Metro Stokłosy | A/C | Direct",
+   "price": 4500.0,
+   "rent": 1500.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 75.0,
+   "rooms": 3,
+   "floor": "4",
+   "street": "ul. Zięby",
+   "district_hint": "Warszawa, Ursynów, Stary Imielin",
+   "lat": null,
+   "lng": null,
+   "approx_m": 500,
+   "date_created": "2026-12-25T13:23:13+00:00",
+   "agency": null,
+   "private_owner": true,
+   "photo": null,
+   "photos": [],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": null,
+   "commission_evidence": null,
+   "detail_ok": false,
+   "label": "Otodom",
+   "status": "odrzucona",
+   "reason": "cena/metraż z listy",
+   "first_seen": "2027-01-02T15:05:03+01:00",
+   "last_seen": "2027-01-02T15:05:03+01:00",
+   "missing": 0,
+   "active": true
+  },
+  "otodom-ID4ycFz": {
+   "source": "otodom",
+   "source_id": "ID4ycFz",
+   "url": "https://www.otodom.pl/pl/oferta/mieszkanie-70-m-3-pokoje-18-m-balkonu-garaz-taras-na-dachu-ID4ycFz",
+   "title": "MIESZKANIE | 70 m² | 3 pokoje | 18 m² balkonu | Garaż | Taras na dachu",
+   "price": 4500.0,
+   "rent": 1100.0,
+   "rent_evidence": "pole „czynsz” w Otodom",
+   "area": 70.0,
+   "rooms": 3,
+   "floor": "1",
+   "street": "ul. Józefa Strusia",
+   "district_hint": "Warszawa, Wawer, Marysin Wawerski",
+   "lat": null,
+   "lng": null,
+   "approx_m": 0,
+   "date_created": "2025-09-18T21:31:35+00:00",
+   "agency": null,
+   "private_owner": true,
+   "photo": null,
+   "photos": [],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": null,
+   "commission_evidence": null,
+   "detail_ok": false,
+   "label": "Otodom",
+   "status": "odrzucona",
+   "reason": "cena/metraż z listy",
+   "first_seen": "2027-01-02T15:05:03+01:00",
+   "last_seen": "2027-01-02T15:05:03+01:00",
+   "missing": 0,
+   "active": true
+  },
+  "morizon-mzn2044358690": {
+   "source": "morizon",
+   "source_id": "mzn2044358690",
+   "url": "https://www.morizon.pl/oferta/wynajem-mieszkanie-warszawa-praga-poludnie-jugoslowianska-58m2-mzn2044358690",
+   "title": "BEZPOŚREDNIO Mieszkanie 58 m2, 3  pokoje+taras + garaż",
+   "price": 3800.0,
+   "rent": null,
+   "rent_evidence": null,
+   "area": 58.0,
+   "rooms": 3,
+   "floor": "parter/6",
+   "street": "Jugosłowiańska",
+   "district_hint": "Warszawa, Praga-Południe",
+   "lat": 52.22182253512941,
+   "lng": 21.09699336788414,
+   "approx_m": 1500,
+   "date_created": "2027-01-02",
+   "agency": null,
+   "private_owner": null,
+   "photo": "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/83/36/36696219_981826463_bezposrednio-mieszkanie-58-m2-3-pokojetaras-garaz.jpg",
+   "photos": [
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/83/36/36696219_981826463_bezposrednio-mieszkanie-58-m2-3-pokojetaras-garaz.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/83/36/36696219_981826459_bezposrednio-mieszkanie-58-m2-3-pokojetaras-garaz.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/83/36/36696219_981826759_bezposrednio-mieszkanie-58-m2-3-pokojetaras-garaz.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/83/36/36696219_981827059_bezposrednio-mieszkanie-58-m2-3-pokojetaras-garaz.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/83/36/36696219_981827063_bezposrednio-mieszkanie-58-m2-3-pokojetaras-garaz.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/83/36/36696219_981827067_bezposrednio-mieszkanie-58-m2-3-pokojetaras-garaz.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/83/36/36696219_981827075_bezposrednio-mieszkanie-58-m2-3-pokojetaras-garaz.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/83/36/36696219_981827081_bezposrednio-mieszkanie-58-m2-3-pokojetaras-garaz.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/83/36/36696219_981827083_bezposrednio-mieszkanie-58-m2-3-pokojetaras-garaz.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/83/36/36696219_981827107_bezposrednio-mieszkanie-58-m2-3-pokojetaras-garaz.jpg"
+   ],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": null,
+   "commission_evidence": null,
+   "detail_ok": true,
+   "label": "Morizon",
+   "total": 3800.0,
+   "area_label": "Praga-Południe · Gocław",
+   "zone": "praga_poludnie",
+   "star": false,
+   "approx": true,
+   "stations": [
+    "🚆 Gocławek ~3060 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "ok",
+   "reason": null,
+   "first_seen": "2027-01-02T15:05:03+01:00",
+   "last_seen": "2027-01-02T15:05:03+01:00",
+   "missing": 0,
+   "active": true,
+   "group": "otodom-ID4E17k"
+  },
+  "morizon-mzn2047859702": {
+   "source": "morizon",
+   "source_id": "mzn2047859702",
+   "url": "https://www.morizon.pl/oferta/wynajem-mieszkanie-warszawa-mokotow-aleja-wilanowska-60m2-mzn2047859702",
+   "title": "Nowoczesne 2-pokojowe mieszkanie na Mokotowie – wysoki standard",
+   "price": 3500.0,
+   "rent": 1200.0,
+   "rent_evidence": "…cena najmu: 3500 zł / miesiąc czynsz administracyjny: 1200 zł / miesiąc dodatkowo płatne media według…",
+   "area": 60.0,
+   "rooms": 2,
+   "floor": "2/6",
+   "street": "Aleja Wilanowska",
+   "district_hint": "Warszawa, Mokotów",
+   "lat": 52.172509,
+   "lng": 21.043602,
+   "approx_m": 1500,
+   "date_created": "2026-08-02",
+   "agency": null,
+   "private_owner": null,
+   "photo": "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/09/d4/48474213_1541120831.jpg",
+   "photos": [
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/09/d4/48474213_1541120831.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/09/d4/48474213_1541120825.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/09/d4/48474213_1541120827.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/09/d4/48474213_1541120823.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/09/d4/48474213_1541120829.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/09/d4/48474213_1541120833.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/09/d4/48474213_1541120839.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/09/d4/48474213_1541120835.jpg",
+    "https://d-gr.cdngr.pl/kadry/k/r/gr-ogl/09/d4/48474213_1541120837.jpg"
+   ],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": null,
+   "commission_evidence": null,
+   "detail_ok": true,
+   "label": "Morizon",
+   "total": 4700.0,
+   "area_label": null,
+   "zone": null,
+   "star": false,
+   "approx": true,
+   "stations": [
+    "🚇 Służew ~1160 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "odrzucona",
+   "reason": "Ursynów: cała ul. Aleja Wilanowska ≥ 1095 m od metra",
+   "first_seen": "2027-01-02T15:05:03+01:00",
+   "last_seen": "2027-01-02T15:05:03+01:00",
+   "missing": 0,
+   "active": true
+  },
+  "domiporta-157059702": {
+   "source": "domiporta",
+   "source_id": "157059702",
+   "url": "https://www.domiporta.pl/nieruchomosci/wynajme-mieszkanie-dwupokojowe-warszawa-mokotow-zbyszka-cybulskiego-78m2/157059702",
+   "title": "mieszkanie na wynajem 78m2 mieszkanie Warszawa, Mokotów, Zbyszka Cybulskiego",
+   "price": 5000.0,
+   "rent": null,
+   "rent_evidence": null,
+   "area": 78.0,
+   "rooms": 2,
+   "floor": null,
+   "street": "Zbyszka Cybulskiego",
+   "district_hint": "Mokotów",
+   "lat": 52.20135430914527,
+   "lng": 21.04155364725332,
+   "approx_m": 1500,
+   "date_created": "2027-01-02",
+   "agency": "ART SERVICE Nieruchomości",
+   "private_owner": false,
+   "photo": "https://galeria.domiporta.pl/pictures/small/14/22/f1/f12243a99d44a150e646fb923da1b57a8c0f7ba7/wynajme-mieszkanie-warszawa-mokotow.jpg",
+   "photos": [
+    "https://galeria.domiporta.pl/pictures/big/14/22/f1/f12243a99d44a150e646fb923da1b57a8c0f7ba7/wynajme-mieszkanie-warszawa-mokotow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/16/93/3a/3a9364e173bc7295de5cb54adf12fa1abda0a846/wynajme-mieszkanie-warszawa-mokotow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/11/f7/87/87f7aa2d5edc75d8a0fd1a7afc4f913da82d33c8/wynajme-mieszkanie-warszawa-mokotow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/19/7b/6f/6f7b9c692966c5c076baee155a3c883e3036ae23/wynajme-mieszkanie-warszawa-mokotow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/15/75/6e/6e75531b5b54105263041a4b61368e29f90802ab/wynajme-mieszkanie-warszawa-mokotow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/11/77/66/6677a945b206d3fd13d82cf436592d2d46f94e1c/wynajme-mieszkanie-warszawa-mokotow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/11/20/42/42201eb5901525c6a2ea3a05333cb174073aead6/wynajme-mieszkanie-warszawa-mokotow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/13/cf/75/75cfccd650eab0dc38d27ea901ea4e7c53f326a8/wynajme-mieszkanie-warszawa-mokotow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/14/15/0d/0d15d1a12102f2aff84b3b753d400d3d2d7f9472/wynajme-mieszkanie-warszawa-mokotow.jpg",
+    "https://galeria.domiporta.pl/pictures/big/11/2c/09/092ca9c53585aeb9ab2287ad77c0fa42054e05ad/wynajme-mieszkanie-warszawa-mokotow.jpg"
+   ],
+   "pets": null,
+   "pets_evidence": null,
+   "commission": true,
+   "commission_evidence": "ogłoszenie biura: ART SERVICE Nieruchomości",
+   "detail_ok": true,
+   "label": "Domiporta",
+   "total": 5000.0,
+   "area_label": null,
+   "zone": null,
+   "star": false,
+   "approx": true,
+   "stations": [
+    "🚇 Racławicka ~1990 m"
+   ],
+   "praga_agency": false,
+   "institutional": false,
+   "status": "odrzucona",
+   "reason": "poza lokalizacjami: Mokotów, Sielce, Warszawa",
+   "first_seen": "2027-01-02T15:05:03+01:00",
+   "last_seen": "2027-01-02T15:05:03+01:00",
+   "missing": 0,
+   "active": true
   }
  },
  "groups": {
@@ -113817,6 +114099,10 @@
   "otodom-ID4EyRY": {
    "first_seen": "2027-01-02T08:10:01+01:00",
    "notified": true
+  },
+  "otodom-ID4EyUI": {
+   "first_seen": "2027-01-02T15:05:03+01:00",
+   "notified": true
   }
  },
  "sources": {
@@ -113826,10 +114112,10 @@
    "alerted": false,
    "ok": true,
    "error": null,
-   "last_ok": "2027-01-02T08:10:01+01:00",
-   "last_try": "2027-01-02T08:10:01+01:00",
-   "count": 171,
-   "found": 396,
+   "last_ok": "2027-01-02T15:05:03+01:00",
+   "last_try": "2027-01-02T15:05:03+01:00",
+   "count": 173,
+   "found": 398,
    "problems": []
   },
   "morizon": {
@@ -113838,10 +114124,10 @@
    "alerted": false,
    "ok": true,
    "error": null,
-   "last_ok": "2027-01-02T08:10:01+01:00",
-   "last_try": "2027-01-02T08:10:01+01:00",
+   "last_ok": "2027-01-02T15:05:03+01:00",
+   "last_try": "2027-01-02T15:05:03+01:00",
    "count": 118,
-   "found": 367,
+   "found": 369,
    "problems": []
   },
   "domiporta": {
@@ -113850,13 +114136,13 @@
    "alerted": false,
    "ok": true,
    "error": null,
-   "last_ok": "2027-01-02T08:10:01+01:00",
-   "last_try": "2027-01-02T08:10:01+01:00",
+   "last_ok": "2027-01-02T15:05:03+01:00",
+   "last_try": "2027-01-02T15:05:03+01:00",
    "count": 75,
-   "found": 257,
+   "found": 255,
    "problems": []
   }
  },
- "last_run": "2027-01-02T08:10:01+01:00",
- "last_run_seconds": 114
+ "last_run": "2027-01-02T15:05:03+01:00",
+ "last_run_seconds": 109
 }
